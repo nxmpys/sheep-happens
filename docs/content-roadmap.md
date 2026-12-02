@@ -1,6 +1,6 @@
 # Hoja de ruta del contenido
 
-> Creado: 2026-10-12 · Revisión: 2026-11-23 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
+> Creado: 2026-10-12 · Revisión: 2026-12-02 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
 
 Lista viva de lo que falta, de lo que hay que quitar al lanzar y de lo que hay que vigilar con el tiempo, para que la guía esté siempre al día y dé a cada lector lo que busca:
 
@@ -165,6 +165,8 @@ Forma parte de cada revisión de fuentes ([maintenance.md](maintenance.md)):
 
 - [x] **Semana del 12 de octubre de 2026:** comprobar si llegan los cambios de raciales anunciados y anotarlos en la sección 1. Llegaron en las notas de la build del 15 de octubre; incorporados en la revisión del 16 de octubre.
 - Las fichas de cambios, los mapas de talentos decisivos y la tabla de builds híbridas de Talentos.
+- [ ] **Hotfix del 1 de diciembre (próxima revisión):** Frostfire Bolt ganaba el doble de Explosión Arcana; Ventisca seguía tirando Lanzamiento libre en rangos bajos y dos veces en el máximo; Dedos de Escarcha tira una vez por oleada de Ventisca; dos Pirobolas seguidas con Calentamiento; Poder gélido (Frigid Power) es mágico y se puede disipar. Comprobar fichas de Ventisca, Dedos de Escarcha, Concentración Arcana y las builds de AoE y de leveo (2026-12-02).
+- [ ] Fuentes ilegibles sin red (Wowhead, ForeverChanges): leer a mano la nota de la build 1.60.1.71139 y de los hotfixes del 24 y 25 de noviembre por si hubiera cambios del Mago que Blizzard no lista, y el fallo de la doble especialización con barras vacías (12 nov).
 - Las raciales y la recomendación de razas (sección 5), cuando existan.
 - La versión del cliente (`game-versions.json`).
 - **Farmeo AoE y bajar de rango:** es lo más inestable, porque Blizzard ya los ha frenado a propósito y puede seguir haciéndolo.

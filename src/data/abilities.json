@@ -203,6 +203,7 @@
     "role": "control",
     "level": 10,
     "changeIds": [
+      "frost-nova",
       "ice-lance",
       "shatter"
     ],
@@ -215,7 +216,8 @@
     "sources": [
       "wiki-mage-abilities-classic",
       "blizzard-deep-dive-mage-es"
-    ]
+    ],
+    "updated": "2026-12-02"
   },
   {
     "id": "counterspell",
