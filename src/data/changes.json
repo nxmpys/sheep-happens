@@ -51,6 +51,39 @@
     "updated": "2026-10-30"
   },
   {
+    "id": "frost-nova",
+    "name": "Frost Nova",
+    "tree": "baseline",
+    "category": "ability",
+    "kinds": [
+      "adjusted"
+    ],
+    "summary": {
+      "es": "Hotfix del 13 de noviembre: Nova de Escarcha ahora se rompe también con el daño de los procs y el de Ventisca.",
+      "en": "13 November hotfix: Frost Nova is now also broken by damage from procs and by Blizzard’s damage."
+    },
+    "details": [
+      {
+        "es": "Blizzard lo presenta como una corrección («ahora se rompe correctamente»), sin dar más detalles.",
+        "en": "Blizzard presents it as a fix (“now correctly broken”) and gives no further details."
+      }
+    ],
+    "notes": [
+      {
+        "status": "analysis",
+        "text": {
+          "es": "Un enemigo inmovilizado con Nova de Escarcha deja de seguir congelado en cuanto lo golpea Ventisca o un proc con daño. Para mantener la inmovilización, no la combines con Ventisca sobre el mismo objetivo.",
+          "en": "An enemy rooted by Frost Nova is freed as soon as Blizzard or a damaging proc hits it. To keep the root, do not combine it with Blizzard on the same target."
+        }
+      }
+    ],
+    "status": "verified",
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "updated": "2026-12-02"
+  },
+  {
     "id": "comprehension",
     "name": "Comprehension (Comprehend Scroll)",
     "tree": "baseline",
@@ -394,6 +427,14 @@
       {
         "es": "Misiles Arcanos puede activarlo, pero no gasta tu Lanzamiento libre mientras Tromba de misiles está activa: lo guardas para el siguiente hechizo.",
         "en": "Arcane Missiles can trigger it, but does not spend your Clearcasting while Missile Barrage is up: you keep it for the next spell."
+      },
+      {
+        "es": "Hotfix del 9 de noviembre: con Misiles Arcanos, la probabilidad se reparte entre el lanzamiento y cada misil. Antes daba un 10 % al lanzar y otro 10 % por misil.",
+        "en": "9 November hotfix: with Arcane Missiles, the chance is now split across the cast and every bolt. It used to grant 10% on the cast and 10% per bolt."
+      },
+      {
+        "es": "Hotfix del 9 de noviembre: los pulsos de Fogonazo (Flamestrike) en el suelo ya no gastan Lanzamiento libre por error.",
+        "en": "9 November hotfix: Flamestrike’s ticks on the ground no longer consume Clearcasting by mistake."
       }
     ],
     "notes": [
@@ -415,9 +456,10 @@
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-02"
   },
   {
     "id": "arcane-resilience",

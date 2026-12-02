@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-02-hotfix-review",
+    "date": "2026-12-02",
+    "type": "guide",
+    "title": {
+      "es": "Revisión de fuentes: hotfixes de noviembre",
+      "en": "Source review: November hotfixes"
+    },
+    "body": {
+      "es": "Se incorporan los hotfixes oficiales del Mago del 6 al 13 de noviembre (Concentración Arcana, Fogonazo y Nova de Escarcha). Estudiar sustituye a Investigar en Pergaminos y Profesiones, porque Blizzard confirmó que Investigar no debe existir.",
+      "en": "The official Mage hotfixes of 6 to 13 November are added (Arcane Concentration, Flamestrike and Frost Nova). Study replaces Research in Scrolls and Professions, because Blizzard confirmed Research is not meant to exist."
+    },
+    "pages": [
+      "changes",
+      "library",
+      "professions"
+    ],
+    "refs": [
+      "change:arcane-concentration",
+      "change:frost-nova",
+      "ability:frost-nova",
+      "source:blizzard-hotfixes-2026-11"
+    ]
+  },
+  {
     "id": "2026-11-23-builds-by-content",
     "date": "2026-11-23",
     "type": "guide",
@@ -45,6 +69,33 @@
     ],
     "refs": [
       "build:frost-dungeons-aoe"
+    ]
+  },
+  {
+    "id": "2026-11-13-mage-hotfixes",
+    "date": "2026-11-13",
+    "type": "game",
+    "title": {
+      "es": "Hotfixes del Mago: Concentración Arcana, Fogonazo y Nova de Escarcha",
+      "en": "Mage hotfixes: Arcane Concentration, Flamestrike and Frost Nova"
+    },
+    "body": {
+      "es": "Entre el 6 y el 13 de noviembre, Blizzard corrige varias cosas del Mago. Con Misiles Arcanos, la probabilidad de Concentración Arcana se reparte entre el lanzamiento y cada misil (antes un 10 % al lanzar y otro 10 % por misil). Los pulsos de Fogonazo en el suelo ya no gastan Lanzamiento libre. Nova de Escarcha se rompe ahora con el daño de los procs y el de Ventisca. Explosión Arcana dura de verdad 18 s, y los Magos ya no aprenden Investigar (solo Estudiar).",
+      "en": "Between 6 and 13 November, Blizzard fixes several Mage things. With Arcane Missiles, the Arcane Concentration chance is split across the cast and every bolt (it used to be 10% on the cast and 10% per bolt). Flamestrike’s ticks on the ground no longer consume Clearcasting. Frost Nova is now broken by damage from procs and from Blizzard. Arcane Blast now really lasts 18 s, and Mages no longer learn Research (only Study)."
+    },
+    "pages": [
+      "changes",
+      "talents-arcane",
+      "talents-frost",
+      "aoe-farming"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "refs": [
+      "change:arcane-concentration",
+      "change:frost-nova",
+      "source:blizzard-hotfixes-2026-11"
     ]
   },
   {

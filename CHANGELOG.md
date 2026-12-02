@@ -4,6 +4,14 @@
 
 Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de Blizzard que afectan al Mago (**Juego**).
 
+## 2026-12-02
+
+### [Guía] Revisión de fuentes: hotfixes de noviembre
+
+Se incorporan los hotfixes oficiales del Mago del 6 al 13 de noviembre (Concentración Arcana, Fogonazo y Nova de Escarcha). Estudiar sustituye a Investigar en Pergaminos y Profesiones, porque Blizzard confirmó que Investigar no debe existir.
+
+- **Datos afectados:** Concentración Arcana, Nova de Escarcha, Nova de Escarcha, WoW: Forever Hotfixes (November 2026)
+
 ## 2026-11-23
 
 ### [Guía] Builds por contenido y enfoque: leveo, PvE y JcJ
@@ -19,6 +27,15 @@ Las builds se agrupan en leveo, PvE (mazmorras y banda) y JcJ, y dentro de cada 
 Primera build de mazmorras de nivel 60: Escarcha con Ventisca mejorada, Alcance ártico, Canalización de Escarcha y Cono de frío mejorado para el área, Barrera de hielo para canalizar sin retrasos y 18 puntos en Arcano para el maná.
 
 - **Datos afectados:** build:frost-dungeons-aoe
+
+## 2026-11-13
+
+### [Juego] Hotfixes del Mago: Concentración Arcana, Fogonazo y Nova de Escarcha
+
+Entre el 6 y el 13 de noviembre, Blizzard corrige varias cosas del Mago. Con Misiles Arcanos, la probabilidad de Concentración Arcana se reparte entre el lanzamiento y cada misil (antes un 10 % al lanzar y otro 10 % por misil). Los pulsos de Fogonazo en el suelo ya no gastan Lanzamiento libre. Nova de Escarcha se rompe ahora con el daño de los procs y el de Ventisca. Explosión Arcana dura de verdad 18 s, y los Magos ya no aprenden Investigar (solo Estudiar).
+
+- **Datos afectados:** Concentración Arcana, Nova de Escarcha, WoW: Forever Hotfixes (November 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
 
 ## 2026-11-10
 
