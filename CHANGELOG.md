@@ -4,6 +4,28 @@
 
 Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de Blizzard que afectan al Mago (**Juego**).
 
+## 2026-12-04
+
+### [Guía] Revisión de hotfixes: Concentración Arcana, Dedos de Escarcha y Toque de la tumba
+
+Revisión de fuentes de las issues del 4 de noviembre al 3 de diciembre. Se incorporan las correcciones del Mago de los hotfixes oficiales y se aclara que el Mago aprende Estudiar, no Investigar. El resto de novedades no afecta al Mago o queda pendiente de decisión.
+
+- **Datos afectados:** Concentración Arcana, Dedos de Escarcha, Calentamiento, Descarga de Pirofrío, race:undead, WoW: Forever Hotfixes
+- **Fuentes:** [WoW: Forever Hotfixes](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
+## 2026-12-01
+
+### [Juego] Hotfix del 1 de diciembre: correcciones del Mago
+
+Blizzard corrige varios errores del Mago: Descarga de Pirofrío ya no duplica el beneficio de Explosión Arcana, Ventisca tira Lanzamiento libre bien, Dedos de Escarcha tira una vez por oleada de Ventisca, Piroexplosión seguida ya no aprovecha cargas viejas de Calentamiento y Toque de la tumba no se activa contra objetivos bajo Nova de Escarcha u otro control que se rompe.
+
+- ▼ Empeora: **Dedos de Escarcha**: Con Ventisca tira una vez por oleada y no por cada objetivo: menos procs en el farmeo de área.
+- ▼ Empeora: **Descarga de Pirofrío**: Ya no cuenta dos veces las cargas de Explosión Arcana.
+- ▼ Empeora: **race:undead**: Toque de la tumba no se activa contra objetivos congelados por Nova de Escarcha ni bajo otra raíz o control que se rompe.
+
+- **Datos afectados:** Concentración Arcana, Dedos de Escarcha, Calentamiento, Descarga de Pirofrío, race:undead, WoW: Forever Hotfixes
+- **Fuentes:** [WoW: Forever Hotfixes](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
 ## 2026-11-23
 
 ### [Guía] Builds por contenido y enfoque: leveo, PvE y JcJ
@@ -21,6 +43,13 @@ Primera build de mazmorras de nivel 60: Escarcha con Ventisca mejorada, Alcance 
 - **Datos afectados:** build:frost-dungeons-aoe
 
 ## 2026-11-10
+
+### [Juego] Hotfix del 10 de noviembre: Lanzamiento libre
+
+Los efectos en el suelo de Fogonazo ya no gastan Lanzamiento libre, y la probabilidad de Concentración Arcana se reparte entre el lanzamiento y cada misil de Misiles Arcanos.
+
+- **Datos afectados:** Concentración Arcana, WoW: Forever Hotfixes
+- **Fuentes:** [WoW: Forever Hotfixes](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
 
 ### [Guía] Builds de leveo: Arcano y Fuego, y Escarcha profunda
 

@@ -24,6 +24,10 @@
       {
         "es": "Según Blizzard, la mayoría de los talentos que afectan a Fuego o a Escarcha también le benefician.",
         "en": "According to Blizzard, most talents that affect either Fire or Frost also benefit it."
+      },
+      {
+        "es": "Ya no recibe el doble del beneficio de las cargas de Explosión Arcana (error corregido el 1 de diciembre).",
+        "en": "It no longer gains twice the benefit of Arcane Blast stacks (bug fixed on 1 December)."
       }
     ],
     "notes": [
@@ -46,9 +50,10 @@
     "sources": [
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
-      "blizzard-deep-dive-mage-es"
+      "blizzard-deep-dive-mage-es",
+      "blizzard-hotfixes"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-12-04"
   },
   {
     "id": "comprehension",
@@ -394,6 +399,18 @@
       {
         "es": "Misiles Arcanos puede activarlo, pero no gasta tu Lanzamiento libre mientras Tromba de misiles está activa: lo guardas para el siguiente hechizo.",
         "en": "Arcane Missiles can trigger it, but does not spend your Clearcasting while Missile Barrage is up: you keep it for the next spell."
+      },
+      {
+        "es": "Los efectos en el suelo de Fogonazo ya no gastan Lanzamiento libre por error (hotfix del 10 de noviembre).",
+        "en": "Flamestrike's ground ticks no longer spend Clearcasting by mistake (10 November hotfix)."
+      },
+      {
+        "es": "La probabilidad de activación se reparte entre el lanzamiento y cada misil de Misiles Arcanos; antes daba un 10 % en el lanzamiento y otro por cada misil (10 de noviembre).",
+        "en": "The activation chance is split across the cast and every bolt of Arcane Missiles; it used to grant 10% on the cast and again on each bolt (10 November)."
+      },
+      {
+        "es": "Ventisca ya no tira Lanzamiento libre con rangos bajos ni tira dos veces con el rango máximo (1 de diciembre).",
+        "en": "Blizzard no longer rolls for Clearcasting at lower ranks, nor twice at the top rank (1 December)."
       }
     ],
     "notes": [
@@ -415,9 +432,10 @@
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-04"
   },
   {
     "id": "arcane-resilience",
@@ -1017,6 +1035,10 @@
       {
         "es": "Ya no se gasta si lanzas Piroexplosión con Presencia mental activa.",
         "en": "It is no longer consumed if you cast Pyroblast with Presence of Mind active."
+      },
+      {
+        "es": "Si lanzas Piroexplosión dos veces seguidas, la segunda ya no se beneficia de tus cargas anteriores menos 1 (error corregido el 1 de diciembre).",
+        "en": "Casting Pyroblast back to back no longer lets the second one benefit from your previous stacks minus 1 (bug fixed on 1 December)."
       }
     ],
     "notes": [
@@ -1032,9 +1054,10 @@
     "sources": [
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-04"
   },
   {
     "id": "blast-wave",
@@ -1476,6 +1499,10 @@
       {
         "es": "Se activa también con el enfriamiento de Armadura de Escarcha y Armadura de hielo, igual que Mordiescarcha.",
         "en": "It also triggers from the Chill of Frost Armor and Ice Armor, as does Frostbite."
+      },
+      {
+        "es": "Con Ventisca, Dedos de Escarcha tira una vez por oleada y no una por cada objetivo golpeado (1 de diciembre). Blizzard avisa de que aun así es muy probable que se active durante toda la canalización, pero se evita encadenar el proc.",
+        "en": "With Blizzard, Fingers of Frost rolls once per wave instead of once for every target struck (1 December). Blizzard notes it is still very likely to activate during the whole channel, but this stops the proc from being spammed."
       }
     ],
     "notes": [
@@ -1490,9 +1517,10 @@
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-04"
   },
   {
     "id": "winters-chill",

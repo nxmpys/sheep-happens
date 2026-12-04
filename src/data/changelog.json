@@ -1,5 +1,94 @@
 [
   {
+    "id": "2026-12-04-hotfix-review",
+    "date": "2026-12-04",
+    "type": "guide",
+    "title": {
+      "es": "Revisión de hotfixes: Concentración Arcana, Dedos de Escarcha y Toque de la tumba",
+      "en": "Hotfix review: Arcane Concentration, Fingers of Frost and Touch of the Grave"
+    },
+    "body": {
+      "es": "Revisión de fuentes de las issues del 4 de noviembre al 3 de diciembre. Se incorporan las correcciones del Mago de los hotfixes oficiales y se aclara que el Mago aprende Estudiar, no Investigar. El resto de novedades no afecta al Mago o queda pendiente de decisión.",
+      "en": "Source review of the issues from 4 November to 3 December. The Mage fixes from the official hotfixes are added, and the guide now says Mages learn Study, not Research. Everything else does not affect the Mage or awaits a decision."
+    },
+    "pages": [
+      "changes",
+      "talents-arcane",
+      "talents-fire",
+      "talents-frost",
+      "races",
+      "library"
+    ],
+    "sources": [
+      "blizzard-hotfixes"
+    ],
+    "refs": [
+      "change:arcane-concentration",
+      "change:fingers-of-frost",
+      "change:heating-up",
+      "change:frostfire-bolt",
+      "race:undead",
+      "source:blizzard-hotfixes"
+    ]
+  },
+  {
+    "id": "2026-12-01-hotfixes",
+    "date": "2026-12-01",
+    "type": "game",
+    "title": {
+      "es": "Hotfix del 1 de diciembre: correcciones del Mago",
+      "en": "1 December hotfix: Mage fixes"
+    },
+    "body": {
+      "es": "Blizzard corrige varios errores del Mago: Descarga de Pirofrío ya no duplica el beneficio de Explosión Arcana, Ventisca tira Lanzamiento libre bien, Dedos de Escarcha tira una vez por oleada de Ventisca, Piroexplosión seguida ya no aprovecha cargas viejas de Calentamiento y Toque de la tumba no se activa contra objetivos bajo Nova de Escarcha u otro control que se rompe.",
+      "en": "Blizzard fixes several Mage bugs: Frostfire Bolt no longer doubles the Arcane Blast benefit, Blizzard rolls Clearcasting correctly, Fingers of Frost rolls once per Blizzard wave, back-to-back Pyroblasts no longer reuse old Heating Up stacks, and Touch of the Grave does not trigger on targets under Frost Nova or another breakable control."
+    },
+    "pages": [
+      "changes",
+      "talents-arcane",
+      "talents-fire",
+      "talents-frost",
+      "races"
+    ],
+    "sources": [
+      "blizzard-hotfixes"
+    ],
+    "refs": [
+      "change:arcane-concentration",
+      "change:fingers-of-frost",
+      "change:heating-up",
+      "change:frostfire-bolt",
+      "race:undead",
+      "source:blizzard-hotfixes"
+    ],
+    "items": [
+      {
+        "ref": "change:fingers-of-frost",
+        "impact": "nerf",
+        "text": {
+          "es": "Con Ventisca tira una vez por oleada y no por cada objetivo: menos procs en el farmeo de área.",
+          "en": "With Blizzard it rolls once per wave instead of per target: fewer procs while AoE farming."
+        }
+      },
+      {
+        "ref": "change:frostfire-bolt",
+        "impact": "nerf",
+        "text": {
+          "es": "Ya no cuenta dos veces las cargas de Explosión Arcana.",
+          "en": "It no longer counts Arcane Blast stacks twice."
+        }
+      },
+      {
+        "ref": "race:undead",
+        "impact": "nerf",
+        "text": {
+          "es": "Toque de la tumba no se activa contra objetivos congelados por Nova de Escarcha ni bajo otra raíz o control que se rompe.",
+          "en": "Touch of the Grave does not trigger on targets frozen by Frost Nova or under another root or breakable control."
+        }
+      }
+    ]
+  },
+  {
     "id": "2026-11-23-builds-by-content",
     "date": "2026-11-23",
     "type": "guide",
@@ -45,6 +134,30 @@
     ],
     "refs": [
       "build:frost-dungeons-aoe"
+    ]
+  },
+  {
+    "id": "2026-11-10-hotfix-clearcasting",
+    "date": "2026-11-10",
+    "type": "game",
+    "title": {
+      "es": "Hotfix del 10 de noviembre: Lanzamiento libre",
+      "en": "10 November hotfix: Clearcasting"
+    },
+    "body": {
+      "es": "Los efectos en el suelo de Fogonazo ya no gastan Lanzamiento libre, y la probabilidad de Concentración Arcana se reparte entre el lanzamiento y cada misil de Misiles Arcanos.",
+      "en": "Flamestrike's ground ticks no longer spend Clearcasting, and Arcane Concentration's chance is split between the cast and every Arcane Missiles bolt."
+    },
+    "pages": [
+      "changes",
+      "talents-arcane"
+    ],
+    "sources": [
+      "blizzard-hotfixes"
+    ],
+    "refs": [
+      "change:arcane-concentration",
+      "source:blizzard-hotfixes"
     ]
   },
   {
