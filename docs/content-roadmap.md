@@ -1,6 +1,6 @@
 # Hoja de ruta del contenido
 
-> Creado: 2026-10-12 · Revisión: 2026-11-23 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
+> Creado: 2026-10-12 · Revisión: 2026-12-04 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
 
 Lista viva de lo que falta, de lo que hay que quitar al lanzar y de lo que hay que vigilar con el tiempo, para que la guía esté siempre al día y dé a cada lector lo que busca:
 
@@ -169,6 +169,18 @@ Forma parte de cada revisión de fuentes ([maintenance.md](maintenance.md)):
 - La versión del cliente (`game-versions.json`).
 - **Farmeo AoE y bajar de rango:** es lo más inestable, porque Blizzard ya los ha frenado a propósito y puede seguir haciéndolo.
 - Builds, prioridades de estadísticas y equipo, cuando existan: cada una indica «válida para el parche X».
+
+### Pendiente de la revisión de fuentes del 2026-12-04
+
+Novedades de los informes del 4 de noviembre al 3 de diciembre que el agente no pudo cerrar solo (el hilo de hotfixes de Blizzard sí se leyó; ForeverChanges y las webs de prensa y comunidad no son accesibles desde el agente):
+
+- [ ] **Experiencia de mazmorras:** hotfix oficial del 10 de nov (+50 % de experiencia por muerte en mazmorras) y del 14 de nov (0 de experiencia si el enemigo es trivial para alguien del grupo). Wowhead añade, sin que hayamos leído el original, que quedó en el 60 % de Classic y que el tope es 13 niveles de diferencia. Revisar `leveling` y las builds de mazmorras antes de dar cifras.
+- [ ] **Daño de los enemigos y salud (1 dic):** +10 % de daño en mazmorras de nivel 50 o más y +20 % en el mundo exterior; la salud sube ~25 % al subir de nivel por el Aguante. Comprobar si cambia algo en el farmeo AoE y las notas de seguridad.
+- [ ] **Pódcast 8 (19 nov) y «Diseño de clases» del WoW Weekly (20 nov):** leerlos por si adelantan cambios del Mago.
+- [ ] **Guías de Warcraft Tavern** (Portales, Pergaminos y Farmeo AoE del Mago, 11 y 19 nov): contrastar con `scrolls`, el planificador de portales y `aoe-farming`.
+- [ ] **«Arma de Mago de nivel alto» (Wowhead, 12 nov):** comprobar si es un arma de clase y si hay que añadirla a `items.json`.
+- [ ] **Investigar en Profesiones:** Blizzard dice que el Mago solo debe tener Estudiar. `professions.mdx` aún cita Investigar junto a Comprensión; confirmarlo en el juego.
+- [ ] **Profesiones y objetos:** hotfixes del 11 de nov (precio y tamaño de las bolsas de Sastrería, requisito del Salvador Arcano, encantamientos de Espíritu menor): revisar `professions.json` si afectan a objetos citados.
 
 ### Con el contenido nuevo
 

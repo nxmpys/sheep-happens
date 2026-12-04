@@ -26,6 +26,19 @@
     }
   },
   {
+    "id": "blizzard-hotfixes",
+    "title": "WoW: Forever Hotfixes",
+    "publisher": "Blizzard Entertainment",
+    "url": "https://us.forums.blizzard.com/en/wow/t/2403040",
+    "kind": "official",
+    "published": "2026-11-06",
+    "accessed": "2026-12-04",
+    "notes": {
+      "es": "Hilo oficial de hotfixes tras el lanzamiento. Sección del Mago leída en los mensajes del 7, 10 y 14 de noviembre y del 1 de diciembre: correcciones de Concentración Arcana, Dedos de Escarcha, Calentamiento, Descarga de Pirofrío y Toque de la tumba.",
+      "en": "Official hotfix thread after launch. Mage section read in the posts of 7, 10 and 14 November and 1 December: fixes to Arcane Concentration, Fingers of Frost, Heating Up, Frostfire Bolt and Touch of the Grave."
+    }
+  },
+  {
     "id": "blizzard-name-reservation",
     "title": "Claim Your World of Warcraft: Forever Character Names",
     "publisher": "Blizzard Entertainment",
