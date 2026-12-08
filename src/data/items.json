@@ -1597,11 +1597,33 @@
     "icon": "inv_helmet_62",
     "quality": "rare",
     "slot": {
-      "es": "Cabeza",
-      "en": "Head"
+      "es": "Cabeza · Tela",
+      "en": "Head · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "73 de armadura",
+        "en": "73 Armor"
+      },
+      {
+        "es": "+13 Espíritu",
+        "en": "+13 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +33 al daño y la sanación con hechizos",
+        "en": "Equip: up to +33 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 60",
+      "en": "Level 60"
+    }
   },
   {
     "id": "crimson-felt-hat",
@@ -1613,11 +1635,37 @@
     "icon": "inv_helmet_51",
     "quality": "rare",
     "slot": {
-      "es": "Cabeza",
-      "en": "Head"
+      "es": "Cabeza · Tela",
+      "en": "Head · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "68 de armadura",
+        "en": "68 Armor"
+      },
+      {
+        "es": "+8 Aguante",
+        "en": "+8 Stamina"
+      },
+      {
+        "es": "+10 Intelecto",
+        "en": "+10 Intellect"
+      },
+      {
+        "es": "+10 Espíritu",
+        "en": "+10 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +30 al daño y la sanación con hechizos",
+        "en": "Equip: up to +30 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 54",
+      "en": "Level 54"
+    }
   },
   {
     "id": "nacreous-shell-necklace",
@@ -1632,8 +1680,30 @@
       "es": "Cuello",
       "en": "Neck"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "+7 Aguante",
+        "en": "+7 Stamina"
+      },
+      {
+        "es": "+8 Intelecto",
+        "en": "+8 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +9 al daño y la sanación con hechizos",
+        "en": "Equip: up to +9 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 56",
+      "en": "Level 56"
+    }
   },
   {
     "id": "mantle-of-the-timbermaw",
@@ -1645,11 +1715,33 @@
     "icon": "inv_shoulder_19",
     "quality": "rare",
     "slot": {
-      "es": "Hombros",
-      "en": "Shoulders"
+      "es": "Hombros · Tela",
+      "en": "Shoulders · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "65 de armadura",
+        "en": "65 Armor"
+      },
+      {
+        "es": "+13 Intelecto",
+        "en": "+13 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe crítico",
+        "en": "Equip: +1% critical strike chance"
+      },
+      {
+        "es": "Equipar: hasta +17 al daño y la sanación con hechizos",
+        "en": "Equip: up to +17 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 56",
+      "en": "Level 56"
+    }
   },
   {
     "id": "burial-shawl",
@@ -1661,11 +1753,33 @@
     "icon": "inv_shoulder_05",
     "quality": "rare",
     "slot": {
-      "es": "Hombros",
-      "en": "Shoulders"
+      "es": "Hombros · Tela",
+      "en": "Shoulders · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "65 de armadura",
+        "en": "65 Armor"
+      },
+      {
+        "es": "+4 Aguante",
+        "en": "+4 Stamina"
+      },
+      {
+        "es": "+16 Intelecto",
+        "en": "+16 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +20 al daño y la sanación con hechizos",
+        "en": "Equip: up to +20 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 56",
+      "en": "Level 56"
+    }
   },
   {
     "id": "spritecaster-cape",
@@ -1680,8 +1794,34 @@
       "es": "Espalda",
       "en": "Back"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "37 de armadura",
+        "en": "37 Armor"
+      },
+      {
+        "es": "+5 Aguante",
+        "en": "+5 Stamina"
+      },
+      {
+        "es": "+6 Intelecto",
+        "en": "+6 Intellect"
+      },
+      {
+        "es": "+6 Espíritu",
+        "en": "+6 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +14 al daño y la sanación con hechizos",
+        "en": "Equip: up to +14 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 47",
+      "en": "Level 47"
+    }
   },
   {
     "id": "robe-of-the-archmage",
@@ -1693,11 +1833,37 @@
     "icon": "inv_chest_cloth_38",
     "quality": "epic",
     "slot": {
-      "es": "Pecho",
-      "en": "Chest"
+      "es": "Pecho · Tela",
+      "en": "Chest · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "96 de armadura",
+        "en": "96 Armor"
+      },
+      {
+        "es": "+12 Intelecto",
+        "en": "+12 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe crítico",
+        "en": "Equip: +1% critical strike chance"
+      },
+      {
+        "es": "Equipar: hasta +40 al daño y la sanación con hechizos",
+        "en": "Equip: up to +40 spell damage and healing"
+      },
+      {
+        "es": "Uso: restaura entre 375 y 625 de maná (5 min de reutilización)",
+        "en": "Use: restores 375 to 625 mana (5 min cooldown)"
+      }
+    ],
+    "requires": {
+      "es": "Mago · nivel 57",
+      "en": "Mage · level 57"
+    }
   },
   {
     "id": "robes-of-dark-summons",
@@ -1709,11 +1875,33 @@
     "icon": "inv_chest_cloth_25",
     "quality": "rare",
     "slot": {
-      "es": "Pecho",
-      "en": "Chest"
+      "es": "Pecho · Tela",
+      "en": "Chest · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "84 de armadura",
+        "en": "84 Armor"
+      },
+      {
+        "es": "+14 Aguante",
+        "en": "+14 Stamina"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1,8 % de probabilidad de golpe",
+        "en": "Equip: +1.8% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +21 al daño y la sanación con hechizos",
+        "en": "Equip: up to +21 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 54",
+      "en": "Level 54"
+    }
   },
   {
     "id": "dryads-wrist-bindings",
@@ -1725,11 +1913,37 @@
     "icon": "inv_bracer_13",
     "quality": "epic",
     "slot": {
-      "es": "Muñecas",
-      "en": "Wrist"
+      "es": "Muñecas · Tela",
+      "en": "Wrist · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "44 de armadura",
+        "en": "44 Armor"
+      },
+      {
+        "es": "+8 Aguante",
+        "en": "+8 Stamina"
+      },
+      {
+        "es": "+8 Intelecto",
+        "en": "+8 Intellect"
+      },
+      {
+        "es": "+7 Espíritu",
+        "en": "+7 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +22 al daño y la sanación con hechizos",
+        "en": "Equip: up to +22 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 60 · Centinelas Ala de Plata, Exaltado o Escoltas Grito de Guerra, Exaltado",
+      "en": "Level 60 · Silverwing Sentinels, Exalted or Warsong Outriders, Exalted"
+    }
   },
   {
     "id": "sublime-wristguards",
@@ -1741,11 +1955,37 @@
     "icon": "inv_bracer_13",
     "quality": "rare",
     "slot": {
-      "es": "Muñecas",
-      "en": "Wrist"
+      "es": "Muñecas · Tela",
+      "en": "Wrist · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "37 de armadura",
+        "en": "37 Armor"
+      },
+      {
+        "es": "+6 Aguante",
+        "en": "+6 Stamina"
+      },
+      {
+        "es": "+10 Intelecto",
+        "en": "+10 Intellect"
+      },
+      {
+        "es": "+6 Espíritu",
+        "en": "+6 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +12 al daño y la sanación con hechizos",
+        "en": "Equip: up to +12 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 55",
+      "en": "Level 55"
+    }
   },
   {
     "id": "gloves-of-spell-mastery",
@@ -1757,11 +1997,33 @@
     "icon": "inv_gauntlets_06",
     "quality": "epic",
     "slot": {
-      "es": "Manos",
-      "en": "Hands"
+      "es": "Manos · Tela",
+      "en": "Hands · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "60 de armadura",
+        "en": "60 Armor"
+      },
+      {
+        "es": "+10 Intelecto",
+        "en": "+10 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +2 % de probabilidad de golpe crítico",
+        "en": "Equip: +2% critical strike chance"
+      },
+      {
+        "es": "Equipar: hasta +9 al daño y la sanación con hechizos",
+        "en": "Equip: up to +9 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 57",
+      "en": "Level 57"
+    }
   },
   {
     "id": "hands-of-power",
@@ -1773,11 +2035,33 @@
     "icon": "inv_gauntlets_14",
     "quality": "rare",
     "slot": {
-      "es": "Manos",
-      "en": "Hands"
+      "es": "Manos · Tela",
+      "en": "Hands · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "53 de armadura",
+        "en": "53 Armor"
+      },
+      {
+        "es": "+9 Intelecto",
+        "en": "+9 Intellect"
+      },
+      {
+        "es": "+8 Espíritu",
+        "en": "+8 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +23 al daño y la sanación con hechizos",
+        "en": "Equip: up to +23 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 55",
+      "en": "Level 55"
+    }
   },
   {
     "id": "belt-of-the-archmage",
@@ -1789,11 +2073,37 @@
     "icon": "inv_belt_31",
     "quality": "epic",
     "slot": {
-      "es": "Cintura",
-      "en": "Waist"
+      "es": "Cintura · Tela",
+      "en": "Waist · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "54 de armadura",
+        "en": "54 Armor"
+      },
+      {
+        "es": "+10 Aguante",
+        "en": "+10 Stamina"
+      },
+      {
+        "es": "+16 Intelecto",
+        "en": "+16 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe crítico",
+        "en": "Equip: +1% critical strike chance"
+      },
+      {
+        "es": "Equipar: hasta +20 al daño y la sanación con hechizos",
+        "en": "Equip: up to +20 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 57",
+      "en": "Level 57"
+    }
   },
   {
     "id": "banthok-sash",
@@ -1805,11 +2115,37 @@
     "icon": "inv_belt_29",
     "quality": "rare",
     "slot": {
-      "es": "Cintura",
-      "en": "Waist"
+      "es": "Cintura · Tela",
+      "en": "Waist · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "43 de armadura",
+        "en": "43 Armor"
+      },
+      {
+        "es": "+10 Aguante",
+        "en": "+10 Stamina"
+      },
+      {
+        "es": "+10 Intelecto",
+        "en": "+10 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +12 al daño y la sanación con hechizos",
+        "en": "Equip: up to +12 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 49",
+      "en": "Level 49"
+    }
   },
   {
     "id": "sentinels-silk-leggings",
@@ -1821,11 +2157,41 @@
     "icon": "inv_pants_cloth_05",
     "quality": "epic",
     "slot": {
-      "es": "Piernas",
-      "en": "Legs"
+      "es": "Piernas · Tela · Único",
+      "en": "Legs · Cloth · Unique"
     },
-    "stats": [],
-    "effects": [],
+    "stats": [
+      {
+        "es": "88 de armadura",
+        "en": "88 Armor"
+      },
+      {
+        "es": "+23 Aguante",
+        "en": "+23 Stamina"
+      },
+      {
+        "es": "+19 Intelecto",
+        "en": "+19 Intellect"
+      },
+      {
+        "es": "+10 Espíritu",
+        "en": "+10 Spirit"
+      },
+      {
+        "es": "+100 de armadura",
+        "en": "+100 Armor"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +28 al daño y la sanación con hechizos",
+        "en": "Equip: up to +28 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 60 · Centinelas Ala de Plata, Exaltado",
+      "en": "Level 60 · Silverwing Sentinels, Exalted"
+    },
     "faction": "alliance"
   },
   {
@@ -1838,11 +2204,41 @@
     "icon": "inv_pants_cloth_05",
     "quality": "epic",
     "slot": {
-      "es": "Piernas",
-      "en": "Legs"
+      "es": "Piernas · Tela · Único",
+      "en": "Legs · Cloth · Unique"
     },
-    "stats": [],
-    "effects": [],
+    "stats": [
+      {
+        "es": "88 de armadura",
+        "en": "88 Armor"
+      },
+      {
+        "es": "+23 Aguante",
+        "en": "+23 Stamina"
+      },
+      {
+        "es": "+19 Intelecto",
+        "en": "+19 Intellect"
+      },
+      {
+        "es": "+10 Espíritu",
+        "en": "+10 Spirit"
+      },
+      {
+        "es": "+100 de armadura",
+        "en": "+100 Armor"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +28 al daño y la sanación con hechizos",
+        "en": "Equip: up to +28 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 60 · Escoltas Grito de Guerra, Exaltado",
+      "en": "Level 60 · Warsong Outriders, Exalted"
+    },
     "faction": "horde"
   },
   {
@@ -1855,11 +2251,41 @@
     "icon": "inv_pants_06",
     "quality": "rare",
     "slot": {
-      "es": "Piernas",
-      "en": "Legs"
+      "es": "Piernas · Tela",
+      "en": "Legs · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "76 de armadura",
+        "en": "76 Armor"
+      },
+      {
+        "es": "+12 Aguante",
+        "en": "+12 Stamina"
+      },
+      {
+        "es": "+15 Intelecto",
+        "en": "+15 Intellect"
+      },
+      {
+        "es": "+21 Espíritu",
+        "en": "+21 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +0,9 % de probabilidad de golpe",
+        "en": "Equip: +0.9% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +7 al daño y la sanación con hechizos",
+        "en": "Equip: up to +7 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 56",
+      "en": "Level 56"
+    }
   },
   {
     "id": "kaysers-boots-of-precision",
@@ -1871,11 +2297,37 @@
     "icon": "inv_boots_cloth_02",
     "quality": "rare",
     "slot": {
-      "es": "Pies",
-      "en": "Feet"
+      "es": "Pies · Tela",
+      "en": "Feet · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "60 de armadura",
+        "en": "60 Armor"
+      },
+      {
+        "es": "+11 Aguante",
+        "en": "+11 Stamina"
+      },
+      {
+        "es": "+18 Intelecto",
+        "en": "+18 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +4 al daño y la sanación con hechizos",
+        "en": "Equip: up to +4 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 56",
+      "en": "Level 56"
+    }
   },
   {
     "id": "dragonrider-boots",
@@ -1887,11 +2339,37 @@
     "icon": "inv_boots_05",
     "quality": "rare",
     "slot": {
-      "es": "Pies",
-      "en": "Feet"
+      "es": "Pies · Tela",
+      "en": "Feet · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "61 de armadura",
+        "en": "61 Armor"
+      },
+      {
+        "es": "+5 Aguante",
+        "en": "+5 Stamina"
+      },
+      {
+        "es": "+16 Intelecto",
+        "en": "+16 Intellect"
+      },
+      {
+        "es": "+8 resistencia al Fuego",
+        "en": "+8 Fire Resistance"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +18 al daño y la sanación con hechizos",
+        "en": "Equip: up to +18 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 58",
+      "en": "Level 58"
+    }
   },
   {
     "id": "songstone-of-ironforge",
@@ -1906,8 +2384,22 @@
       "es": "Dedo",
       "en": "Finger"
     },
-    "stats": [],
-    "effects": [],
+    "stats": [
+      {
+        "es": "+7 Intelecto",
+        "en": "+7 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +18 al daño y la sanación con hechizos",
+        "en": "Equip: up to +18 spell damage and healing"
+      },
+      {
+        "es": "Equipar: +2 de perforación de hechizos",
+        "en": "Equip: +2 spell piercing"
+      }
+    ],
     "faction": "alliance"
   },
   {
@@ -1923,8 +2415,22 @@
       "es": "Dedo",
       "en": "Finger"
     },
-    "stats": [],
-    "effects": [],
+    "stats": [
+      {
+        "es": "+7 Intelecto",
+        "en": "+7 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +18 al daño y la sanación con hechizos",
+        "en": "Equip: up to +18 spell damage and healing"
+      },
+      {
+        "es": "Equipar: +2 de perforación de hechizos",
+        "en": "Equip: +2 spell piercing"
+      }
+    ],
     "faction": "horde"
   },
   {
@@ -1940,8 +2446,22 @@
       "es": "Dedo",
       "en": "Finger"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "+11 Intelecto",
+        "en": "+11 Intellect"
+      },
+      {
+        "es": "+7 Espíritu",
+        "en": "+7 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +15 al daño y la sanación con hechizos",
+        "en": "Equip: up to +15 spell damage and healing"
+      }
+    ]
   },
   {
     "id": "draconic-infused-emblem",
@@ -1956,8 +2476,22 @@
       "es": "Abalorio",
       "en": "Trinket"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "+15 resistencia al Fuego",
+        "en": "+15 Fire Resistance"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: tus hechizos dañinos pueden darte hasta +35 al daño y la sanación con hechizos durante 10 s, el doble contra dragonantes",
+        "en": "Equip: your harmful spells can give up to +35 spell damage and healing for 10 s, doubled against Dragonkin"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 58",
+      "en": "Level 58"
+    }
   },
   {
     "id": "eye-of-the-beast",
@@ -1969,11 +2503,20 @@
     "icon": "inv_jewelry_talisman_08",
     "quality": "rare",
     "slot": {
-      "es": "Abalorio",
-      "en": "Trinket"
+      "es": "Abalorio · Único",
+      "en": "Trinket · Unique"
     },
     "stats": [],
-    "effects": []
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe crítico con hechizos",
+        "en": "Equip: +1% critical strike chance with spells"
+      },
+      {
+        "es": "Uso: +7 % de probabilidad de golpe con hechizos durante 20 s (5 min de reutilización)",
+        "en": "Use: +7% chance to hit with spells for 20 s (5 min cooldown)"
+      }
+    ]
   },
   {
     "id": "highborne-research-tablet",
@@ -1985,11 +2528,16 @@
     "icon": "inv_misc_stonetablet_10",
     "quality": "uncommon",
     "slot": {
-      "es": "Abalorio",
-      "en": "Trinket"
+      "es": "Abalorio · Único",
+      "en": "Trinket · Unique"
     },
     "stats": [],
-    "effects": []
+    "effects": [
+      {
+        "es": "Equipar: tus golpes pueden hacer entre 69 y 81 de daño Arcano, el doble a nagas y sátiros",
+        "en": "Equip: your hits can deal 69 to 81 Arcane damage, twice as much to Naga and Satyrs"
+      }
+    ]
   },
   {
     "id": "headmasters-charge",
@@ -2004,8 +2552,34 @@
       "es": "Dos manos · Bastón",
       "en": "Two-hand · Staff"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "100-151 de daño · velocidad 2,90",
+        "en": "100-151 damage · speed 2.90"
+      },
+      {
+        "es": "+30 Aguante",
+        "en": "+30 Stamina"
+      },
+      {
+        "es": "+20 Espíritu",
+        "en": "+20 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +90 al daño y la sanación con hechizos",
+        "en": "Equip: up to +90 spell damage and healing"
+      },
+      {
+        "es": "Uso: +20 de Intelecto a los miembros del grupo a 30 m o menos (10 min de reutilización)",
+        "en": "Use: +20 Intellect to party members within 30 yards (10 min cooldown)"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 57",
+      "en": "Level 57"
+    }
   },
   {
     "id": "lord-valthalaks-staff-of-command",
@@ -2020,8 +2594,34 @@
       "es": "Dos manos · Bastón",
       "en": "Two-hand · Staff"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "67-101 de daño · velocidad 2,10",
+        "en": "67-101 damage · speed 2.10"
+      },
+      {
+        "es": "+21 Aguante",
+        "en": "+21 Stamina"
+      },
+      {
+        "es": "+21 Intelecto",
+        "en": "+21 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +72 al daño y la sanación con hechizos",
+        "en": "Equip: up to +72 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 58",
+      "en": "Level 58"
+    }
   },
   {
     "id": "elemental-mage-staff",
@@ -2036,8 +2636,42 @@
       "es": "Dos manos · Bastón",
       "en": "Two-hand · Staff"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "109-164 de daño · velocidad 3,20",
+        "en": "109-164 damage · speed 3.20"
+      },
+      {
+        "es": "+26 Intelecto",
+        "en": "+26 Intellect"
+      },
+      {
+        "es": "+10 resistencia al Fuego",
+        "en": "+10 Fire Resistance"
+      },
+      {
+        "es": "+10 resistencia a la Escarcha",
+        "en": "+10 Frost Resistance"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +100 al daño de los hechizos de Fuego",
+        "en": "Equip: up to +100 Fire spell damage"
+      },
+      {
+        "es": "Equipar: hasta +100 al daño de los hechizos de Escarcha",
+        "en": "Equip: up to +100 Frost spell damage"
+      },
+      {
+        "es": "Equipar: +8 de perforación de hechizos",
+        "en": "Equip: +8 spell piercing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 56",
+      "en": "Level 56"
+    }
   },
   {
     "id": "whiteout-staff",
@@ -2049,11 +2683,33 @@
     "icon": "inv_staff_30",
     "quality": "rare",
     "slot": {
-      "es": "Dos manos · Bastón",
-      "en": "Two-hand · Staff"
+      "es": "Dos manos · Bastón · Único",
+      "en": "Two-hand · Staff · Unique"
     },
-    "stats": [],
-    "effects": [],
+    "stats": [
+      {
+        "es": "102-154 de daño · velocidad 3,10",
+        "en": "102-154 damage · speed 3.10"
+      },
+      {
+        "es": "+25 Aguante",
+        "en": "+25 Stamina"
+      },
+      {
+        "es": "+25 Intelecto",
+        "en": "+25 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +74 al daño y la sanación con hechizos",
+        "en": "Equip: up to +74 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 60 · Clan Lobo Gélido, Reverenciado",
+      "en": "Level 60 · Frostwolf Clan, Revered"
+    },
     "faction": "alliance"
   },
   {
@@ -2066,11 +2722,33 @@
     "icon": "inv_staff_20",
     "quality": "rare",
     "slot": {
-      "es": "Dos manos · Bastón",
-      "en": "Two-hand · Staff"
+      "es": "Dos manos · Bastón · Único",
+      "en": "Two-hand · Staff · Unique"
     },
-    "stats": [],
-    "effects": [],
+    "stats": [
+      {
+        "es": "102-154 de daño · velocidad 3,10",
+        "en": "102-154 damage · speed 3.10"
+      },
+      {
+        "es": "+25 Aguante",
+        "en": "+25 Stamina"
+      },
+      {
+        "es": "+25 Intelecto",
+        "en": "+25 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +74 al daño y la sanación con hechizos",
+        "en": "Equip: up to +74 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 60 · Guardia Pico Tormenta, Reverenciado",
+      "en": "Level 60 · Stormpike Guard, Revered"
+    },
     "faction": "horde"
   },
   {
@@ -2083,11 +2761,29 @@
     "icon": "inv_misc_bone_taurenskull_01",
     "quality": "rare",
     "slot": {
-      "es": "Varita",
-      "en": "Wand"
+      "es": "A distancia · Varita",
+      "en": "Ranged · Wand"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "83-155 de daño Arcano · velocidad 1,90 (62,6 DPS)",
+        "en": "83-155 Arcane damage · speed 1.90 (62.6 DPS)"
+      },
+      {
+        "es": "+5 Intelecto",
+        "en": "+5 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +11 al daño y la sanación con hechizos",
+        "en": "Equip: up to +11 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 57",
+      "en": "Level 57"
+    }
   },
   {
     "id": "brilliant-wand",
@@ -2099,11 +2795,29 @@
     "icon": "inv_wand_07",
     "quality": "rare",
     "slot": {
-      "es": "Varita",
-      "en": "Wand"
+      "es": "A distancia · Varita",
+      "en": "Ranged · Wand"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "50-93 de daño de Fuego · velocidad 1,20 (59,6 DPS)",
+        "en": "50-93 Fire damage · speed 1.20 (59.6 DPS)"
+      },
+      {
+        "es": "+7 Intelecto",
+        "en": "+7 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +9 al daño y la sanación con hechizos",
+        "en": "Equip: up to +9 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 55",
+      "en": "Level 55"
+    }
   },
   {
     "id": "glacial-spike",
@@ -2208,11 +2922,41 @@
     "icon": "inv_crown_02",
     "quality": "epic",
     "slot": {
-      "es": "Cabeza",
-      "en": "Head"
+      "es": "Cabeza · Tela",
+      "en": "Head · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "75 de armadura",
+        "en": "75 Armor"
+      },
+      {
+        "es": "+12 Aguante",
+        "en": "+12 Stamina"
+      },
+      {
+        "es": "+25 Intelecto",
+        "en": "+25 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe crítico",
+        "en": "Equip: +1% critical strike chance"
+      },
+      {
+        "es": "Equipar: hasta +21 al daño y la sanación con hechizos",
+        "en": "Equip: up to +21 spell damage and healing"
+      },
+      {
+        "es": "Equipar: +3 de perforación de hechizos",
+        "en": "Equip: +3 spell piercing"
+      }
+    ],
+    "requires": {
+      "es": "Mago",
+      "en": "Mage"
+    }
   },
   {
     "id": "sorcerers-mantle",
@@ -2224,11 +2968,37 @@
     "icon": "inv_shoulder_23",
     "quality": "rare",
     "slot": {
-      "es": "Hombros",
-      "en": "Shoulders"
+      "es": "Hombros · Tela",
+      "en": "Shoulders · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "69 de armadura",
+        "en": "69 Armor"
+      },
+      {
+        "es": "+11 Aguante",
+        "en": "+11 Stamina"
+      },
+      {
+        "es": "+16 Intelecto",
+        "en": "+16 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe crítico",
+        "en": "Equip: +1% critical strike chance"
+      },
+      {
+        "es": "Equipar: hasta +7 al daño y la sanación con hechizos",
+        "en": "Equip: up to +7 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Mago",
+      "en": "Mage"
+    }
   },
   {
     "id": "sorcerers-bindings",
@@ -2240,11 +3010,37 @@
     "icon": "inv_jewelry_ring_23",
     "quality": "rare",
     "slot": {
-      "es": "Muñecas",
-      "en": "Wrist"
+      "es": "Muñecas · Tela",
+      "en": "Wrist · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "40 de armadura",
+        "en": "40 Armor"
+      },
+      {
+        "es": "+7 Aguante",
+        "en": "+7 Stamina"
+      },
+      {
+        "es": "+10 Intelecto",
+        "en": "+10 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +7 al daño y la sanación con hechizos",
+        "en": "Equip: up to +7 spell damage and healing"
+      },
+      {
+        "es": "Equipar: +4 de perforación de hechizos",
+        "en": "Equip: +4 spell piercing"
+      }
+    ],
+    "requires": {
+      "es": "Mago",
+      "en": "Mage"
+    }
   },
   {
     "id": "sorcerers-gauntlets",
@@ -2256,11 +3052,41 @@
     "icon": "inv_gauntlets_17",
     "quality": "epic",
     "slot": {
-      "es": "Manos",
-      "en": "Hands"
+      "es": "Manos · Tela",
+      "en": "Hands · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "54 de armadura",
+        "en": "54 Armor"
+      },
+      {
+        "es": "+12 Aguante",
+        "en": "+12 Stamina"
+      },
+      {
+        "es": "+14 Intelecto",
+        "en": "+14 Intellect"
+      },
+      {
+        "es": "+9 Espíritu",
+        "en": "+9 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +12 al daño y la sanación con hechizos",
+        "en": "Equip: up to +12 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Mago",
+      "en": "Mage"
+    }
   },
   {
     "id": "sorcerers-leggings",
@@ -2272,11 +3098,41 @@
     "icon": "inv_pants_06",
     "quality": "rare",
     "slot": {
-      "es": "Piernas",
-      "en": "Legs"
+      "es": "Piernas · Tela",
+      "en": "Legs · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "81 de armadura",
+        "en": "81 Armor"
+      },
+      {
+        "es": "+13 Aguante",
+        "en": "+13 Stamina"
+      },
+      {
+        "es": "+16 Intelecto",
+        "en": "+16 Intellect"
+      },
+      {
+        "es": "+11 Espíritu",
+        "en": "+11 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +19 al daño y la sanación con hechizos",
+        "en": "Equip: up to +19 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Mago",
+      "en": "Mage"
+    }
   },
   {
     "id": "sorcerers-sandals",
@@ -2288,11 +3144,37 @@
     "icon": "inv_boots_02",
     "quality": "epic",
     "slot": {
-      "es": "Pies",
-      "en": "Feet"
+      "es": "Pies · Tela",
+      "en": "Feet · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "64 de armadura",
+        "en": "64 Armor"
+      },
+      {
+        "es": "+12 Aguante",
+        "en": "+12 Stamina"
+      },
+      {
+        "es": "+16 Intelecto",
+        "en": "+16 Intellect"
+      },
+      {
+        "es": "+11 Espíritu",
+        "en": "+11 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +21 al daño y la sanación con hechizos",
+        "en": "Equip: up to +21 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Mago",
+      "en": "Mage"
+    }
   },
   {
     "id": "sageblade",
@@ -2304,11 +3186,37 @@
     "icon": "inv_sword_51",
     "quality": "epic",
     "slot": {
-      "es": "Mano principal · Espada",
-      "en": "Main Hand · Sword"
+      "es": "Mano derecha · Espada",
+      "en": "Main hand · Sword"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "39-73 de daño · velocidad 1,80",
+        "en": "39-73 damage · speed 1.80"
+      },
+      {
+        "es": "+14 Aguante",
+        "en": "+14 Stamina"
+      },
+      {
+        "es": "+6 Intelecto",
+        "en": "+6 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +94 al daño y la sanación con hechizos",
+        "en": "Equip: up to +94 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 59",
+      "en": "Level 59"
+    }
   },
   {
     "id": "therazanes-touch",
@@ -2320,11 +3228,20 @@
     "icon": "inv_misc_branch_01",
     "quality": "epic",
     "slot": {
-      "es": "Mano izquierda",
-      "en": "Off Hand"
+      "es": "Sostener con la mano izquierda · Único",
+      "en": "Held in off-hand · Unique"
     },
     "stats": [],
-    "effects": []
+    "effects": [
+      {
+        "es": "Equipar: hasta +29 al daño y la sanación con hechizos",
+        "en": "Equip: up to +29 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 55 · Guardia Pico Tormenta, Exaltado o Clan Lobo Gélido, Exaltado",
+      "en": "Level 55 · Stormpike Guard, Exalted or Frostwolf Clan, Exalted"
+    }
   },
   {
     "id": "magisters-bindings",
@@ -2336,11 +3253,37 @@
     "icon": "inv_jewelry_ring_23",
     "quality": "rare",
     "slot": {
-      "es": "Muñecas",
-      "en": "Wrist"
+      "es": "Muñecas · Tela",
+      "en": "Wrist · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "35 de armadura",
+        "en": "35 Armor"
+      },
+      {
+        "es": "+6 Aguante",
+        "en": "+6 Stamina"
+      },
+      {
+        "es": "+13 Intelecto",
+        "en": "+13 Intellect"
+      },
+      {
+        "es": "+6 Espíritu",
+        "en": "+6 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +2 de perforación de hechizos",
+        "en": "Equip: +2 spell piercing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 52",
+      "en": "Level 52"
+    }
   },
   {
     "id": "magisters-gloves",
@@ -2352,11 +3295,37 @@
     "icon": "inv_gauntlets_17",
     "quality": "rare",
     "slot": {
-      "es": "Manos",
-      "en": "Hands"
+      "es": "Manos · Tela",
+      "en": "Hands · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "52 de armadura",
+        "en": "52 Armor"
+      },
+      {
+        "es": "+8 Aguante",
+        "en": "+8 Stamina"
+      },
+      {
+        "es": "+14 Intelecto",
+        "en": "+14 Intellect"
+      },
+      {
+        "es": "+14 Espíritu",
+        "en": "+14 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +7 al daño y la sanación con hechizos",
+        "en": "Equip: up to +7 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 54",
+      "en": "Level 54"
+    }
   },
   {
     "id": "rune-band-of-wizardry",
@@ -2368,11 +3337,33 @@
     "icon": "inv_jewelry_ring_35",
     "quality": "rare",
     "slot": {
-      "es": "Dedo",
-      "en": "Finger"
+      "es": "Dedo · Único",
+      "en": "Finger · Unique"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "+7 Aguante",
+        "en": "+7 Stamina"
+      },
+      {
+        "es": "+7 resistencia a lo Arcano",
+        "en": "+7 Arcane Resistance"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe",
+        "en": "Equip: +1% chance to hit"
+      },
+      {
+        "es": "Equipar: hasta +13 al daño y la sanación con hechizos",
+        "en": "Equip: up to +13 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 58",
+      "en": "Level 58"
+    }
   },
   {
     "id": "shroud-of-the-nathrezim",
@@ -2384,11 +3375,37 @@
     "icon": "inv_shoulder_23",
     "quality": "rare",
     "slot": {
-      "es": "Hombros",
-      "en": "Shoulders"
+      "es": "Hombros · Tela",
+      "en": "Shoulders · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "67 de armadura",
+        "en": "67 Armor"
+      },
+      {
+        "es": "+16 Intelecto",
+        "en": "+16 Intellect"
+      },
+      {
+        "es": "+8 Espíritu",
+        "en": "+8 Spirit"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: +1 % de probabilidad de golpe crítico",
+        "en": "Equip: +1% critical strike chance"
+      },
+      {
+        "es": "Equipar: hasta +7 al daño y la sanación con hechizos",
+        "en": "Equip: up to +7 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 58",
+      "en": "Level 58"
+    }
   },
   {
     "id": "inferno-gloves",
@@ -2400,11 +3417,29 @@
     "icon": "inv_gauntlets_19",
     "quality": "rare",
     "slot": {
-      "es": "Manos",
-      "en": "Hands"
+      "es": "Manos · Tela",
+      "en": "Hands · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "55 de armadura",
+        "en": "55 Armor"
+      },
+      {
+        "es": "+9 Intelecto",
+        "en": "+9 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +33 al daño de los hechizos de Fuego",
+        "en": "Equip: up to +33 Fire spell damage"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 57",
+      "en": "Level 57"
+    }
   },
   {
     "id": "skyshroud-leggings",
@@ -2416,11 +3451,33 @@
     "icon": "inv_pants_13",
     "quality": "rare",
     "slot": {
-      "es": "Piernas",
-      "en": "Legs"
+      "es": "Piernas · Tela",
+      "en": "Legs · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "75 de armadura",
+        "en": "75 Armor"
+      },
+      {
+        "es": "+11 Aguante",
+        "en": "+11 Stamina"
+      },
+      {
+        "es": "+12 Intelecto",
+        "en": "+12 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +30 al daño y la sanación con hechizos",
+        "en": "Equip: up to +30 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 55",
+      "en": "Level 55"
+    }
   },
   {
     "id": "masters-bracers",
@@ -2432,10 +3489,24 @@
     "icon": "inv_bracer_07",
     "quality": "uncommon",
     "slot": {
-      "es": "Muñecas",
-      "en": "Wrist"
+      "es": "Muñecas · Tela",
+      "en": "Wrist · Cloth"
     },
-    "stats": [],
-    "effects": []
+    "stats": [
+      {
+        "es": "35 de armadura",
+        "en": "35 Armor"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Encantamiento aleatorio",
+        "en": "Random enchantment"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 57",
+      "en": "Level 57"
+    }
   }
 ]

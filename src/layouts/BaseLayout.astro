@@ -6,6 +6,7 @@ import '../styles/base.css';
 import '../styles/motion.css';
 import Footer from '../components/layout/Footer.astro';
 import Header from '../components/layout/Header.astro';
+import ItemTooltip from '../components/layout/ItemTooltip.astro';
 import SearchDialog from '../components/layout/SearchDialog.astro';
 import SpellTooltip from '../components/layout/SpellTooltip.astro';
 import StatusTooltip from '../components/layout/StatusTooltip.astro';
@@ -111,6 +112,7 @@ const tree = pageId ? ROUTES[pageId].spec : undefined;
     <SearchDialog locale={locale} />
     <Toast />
     <SpellTooltip locale={locale} />
+    <ItemTooltip locale={locale} />
     <StatusTooltip locale={locale} />
   </body>
 </html>

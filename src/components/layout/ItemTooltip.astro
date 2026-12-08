@@ -1,0 +1,316 @@
+---
+/**
+ * One shared tooltip for every item name on the page ([data-item], e.g. in
+ * PreBisTable): the item as the game shows it, with icon, name in its quality
+ * colour, slot, white stats, green «Equip:» and «Use:» lines and the
+ * requirement. Shows on hover and on keyboard focus; on touch screens the first
+ * tap shows it instead of following the link, and the tooltip has its own link
+ * to Wowhead. Escape closes it. The data is fetched from /{lang}/items.json the
+ * first time a tooltip is needed.
+ */
+import type { Locale } from '../../i18n/routes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const es = locale === 'es';
+const config = {
+  data: `${base}${locale}/items.json`,
+  strings: {
+    more: es ? 'Ver en Wowhead' : 'See on Wowhead',
+    loading: es ? 'Cargando…' : 'Loading…',
+    error: es ? 'No se pudo cargar el objeto.' : 'Could not load the item.',
+  },
+};
+---
+
+<item-tooltip data-config={JSON.stringify(config)}></item-tooltip>
+
+<script>
+  interface ItemTooltipData {
+    name: string;
+    english?: string;
+    quality: string;
+    icon: string;
+    slot: string;
+    stats: string[];
+    effects: string[];
+    requires?: string;
+    href: string;
+  }
+  interface Config {
+    data: string;
+    strings: { more: string; loading: string; error: string };
+  }
+
+  const TRIGGER = '[data-item]';
+  const SHOW_DELAY = 80;
+  const HIDE_DELAY = 200;
+  const GUTTER = 12;
+
+  class ItemTooltipElement extends HTMLElement {
+    private config!: Config;
+    private tip!: HTMLDivElement;
+    private data: Promise<Record<string, ItemTooltipData> | null> | undefined;
+    private current: HTMLElement | null = null;
+    private showTimer: number | undefined;
+    private hideTimer: number | undefined;
+
+    connectedCallback() {
+      if (!document.querySelector(TRIGGER)) return;
+      this.config = JSON.parse(this.dataset.config ?? '{}');
+      this.tip = document.createElement('div');
+      this.tip.id = 'item-tip';
+      this.tip.className = 'item-tip';
+      this.tip.setAttribute('role', 'tooltip');
+      this.tip.hidden = true;
+      document.body.append(this.tip);
+
+      document.addEventListener('pointerover', (event) => {
+        if ((event as PointerEvent).pointerType === 'touch') return;
+        const trigger = (event.target as Element).closest<HTMLElement>(TRIGGER);
+        if (trigger) this.schedule(trigger);
+        else if (this.tip.contains(event.target as Node)) window.clearTimeout(this.hideTimer);
+      });
+      document.addEventListener('pointerout', (event) => {
+        if ((event as PointerEvent).pointerType === 'touch') return;
+        const from = (event.target as Element).closest(`${TRIGGER}, .item-tip`);
+        const to = (event as PointerEvent).relatedTarget as Element | null;
+        if (from && !(to && (to.closest('.item-tip') || to.closest(TRIGGER) === this.current))) this.scheduleHide();
+      });
+      document.addEventListener('focusin', (event) => {
+        const trigger = (event.target as Element).closest<HTMLElement>(TRIGGER);
+        if (trigger) this.show(trigger);
+      });
+      document.addEventListener('focusout', (event) => {
+        const to = (event as FocusEvent).relatedTarget as Element | null;
+        if (this.current && !(to && this.tip.contains(to))) this.scheduleHide();
+      });
+      // Not every browser says on the click itself whether it was a tap.
+      let tapped = false;
+      document.addEventListener('pointerdown', (event) => (tapped = event.pointerType === 'touch' || event.pointerType === 'pen'), { capture: true });
+      document.addEventListener('click', (event) => {
+        const trigger = (event.target as Element).closest<HTMLElement>(TRIGGER);
+        if (trigger) {
+          // A mouse already saw the tooltip on hover, and a keyboard on focus, so their click follows the link.
+          if (!tapped) return;
+          // A tap shows the item first; the tooltip has the link.
+          if (this.current !== trigger || this.tip.hidden) {
+            event.preventDefault();
+            this.show(trigger);
+          }
+        } else if (!this.tip.contains(event.target as Node)) {
+          this.hide();
+        }
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !this.tip.hidden) {
+          const trigger = this.current;
+          this.hide();
+          trigger?.focus();
+        }
+      });
+      window.addEventListener('scroll', () => this.reposition(), { passive: true });
+      window.addEventListener('resize', () => this.hide());
+    }
+
+    private load() {
+      this.data ??= fetch(this.config.data)
+        .then((response) => (response.ok ? response.json() : null))
+        .catch(() => null);
+      return this.data;
+    }
+
+    private schedule(trigger: HTMLElement) {
+      window.clearTimeout(this.hideTimer);
+      window.clearTimeout(this.showTimer);
+      this.load();
+      this.showTimer = window.setTimeout(() => this.show(trigger), SHOW_DELAY);
+    }
+
+    private scheduleHide() {
+      window.clearTimeout(this.showTimer);
+      window.clearTimeout(this.hideTimer);
+      this.hideTimer = window.setTimeout(() => this.hide(), HIDE_DELAY);
+    }
+
+    private async show(trigger: HTMLElement) {
+      window.clearTimeout(this.hideTimer);
+      if (this.current && this.current !== trigger) this.current.removeAttribute('aria-describedby');
+      this.current = trigger;
+      trigger.setAttribute('aria-describedby', 'item-tip');
+      this.render(null, this.config.strings.loading);
+      this.tip.hidden = false;
+      this.reposition();
+      const data = await this.load();
+      if (this.current !== trigger) return;
+      const entry = data?.[trigger.dataset.item!];
+      this.render(entry ?? null, entry ? '' : this.config.strings.error);
+      this.reposition();
+    }
+
+    private hide() {
+      window.clearTimeout(this.showTimer);
+      this.tip.hidden = true;
+      this.current?.removeAttribute('aria-describedby');
+      this.current = null;
+    }
+
+    private el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text?: string): HTMLElementTagNameMap[K] {
+      const node = document.createElement(tag);
+      node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    private render(entry: ItemTooltipData | null, message: string) {
+      this.tip.replaceChildren();
+      if (!entry) {
+        this.tip.className = 'item-tip';
+        this.tip.append(this.el('p', 'item-tip__message', message));
+        return;
+      }
+      this.tip.className = `item-tip item-tip--${entry.quality}`;
+      const icon = this.el('img', 'item-tip__icon') as HTMLImageElement;
+      icon.src = entry.icon;
+      icon.alt = '';
+      icon.width = 44;
+      icon.height = 44;
+      const body = this.el('div', 'item-tip__body');
+      body.append(this.el('p', 'item-tip__name', entry.name));
+      if (entry.english) {
+        const english = this.el('p', 'item-tip__en', entry.english);
+        english.lang = 'en';
+        body.append(english);
+      }
+      body.append(this.el('p', 'item-tip__slot', entry.slot));
+      for (const line of entry.stats) body.append(this.el('p', 'item-tip__stat', line));
+      for (const line of entry.effects) body.append(this.el('p', 'item-tip__effect', line));
+      if (entry.requires) body.append(this.el('p', 'item-tip__req', entry.requires));
+      const link = this.el('a', 'item-tip__more', this.config.strings.more);
+      link.href = entry.href;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      body.append(link);
+      this.tip.append(icon, body);
+    }
+
+    private reposition() {
+      if (!this.current || this.tip.hidden) return;
+      const rect = this.current.getBoundingClientRect();
+      if (rect.bottom < 0 || rect.top > window.innerHeight) {
+        this.hide();
+        return;
+      }
+      const tip = this.tip.getBoundingClientRect();
+      const maxLeft = window.innerWidth - tip.width - GUTTER;
+      const left = Math.max(GUTTER, Math.min(rect.left, maxLeft));
+      const below = rect.bottom + 8;
+      const top = below + tip.height > window.innerHeight - GUTTER && rect.top - tip.height - 8 > GUTTER ? rect.top - tip.height - 8 : below;
+      this.tip.style.left = `${left}px`;
+      this.tip.style.top = `${top}px`;
+    }
+  }
+
+  customElements.define('item-tooltip', ItemTooltipElement);
+</script>
+
+<style is:global>
+  /* The game's tooltip, in both themes: the quality colours are made for a dark box (as in ItemCards). */
+  .item-tip {
+    --q: #ffffff;
+    position: fixed;
+    z-index: 60;
+    display: flex;
+    gap: var(--space-3);
+    align-items: flex-start;
+    width: min(21rem, calc(100vw - 24px));
+    padding: var(--space-3);
+    border: 1px solid color-mix(in srgb, var(--q) 55%, #3f3b52);
+    border-radius: var(--radius);
+    background: linear-gradient(#121733, #0a0d1c);
+    box-shadow:
+      0 0 0 1px rgb(0 0 0 / 0.4),
+      0 10px 28px rgb(0 0 0 / 0.45);
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: var(--step--1);
+    font-weight: 400;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .item-tip[hidden] {
+    display: none;
+  }
+  .item-tip--uncommon {
+    --q: #1eff00;
+  }
+  .item-tip--rare {
+    --q: #4aa8ff;
+  }
+  .item-tip--epic {
+    --q: #c27cff;
+  }
+  .item-tip p {
+    margin: 0;
+  }
+  .item-tip__icon {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+    box-shadow:
+      0 0 0 1px #000,
+      0 0 0 2px color-mix(in srgb, var(--q) 70%, #000);
+  }
+  .item-tip__body {
+    min-width: 0;
+  }
+  .item-tip__name {
+    font-weight: 700;
+    color: var(--q);
+  }
+  .item-tip__en {
+    color: #8f8ca0;
+    font-size: 0.75rem;
+  }
+  .item-tip__slot {
+    color: #d6d4e0;
+  }
+  .item-tip__stat {
+    color: #ffffff;
+  }
+  .item-tip__effect {
+    color: #1eff00;
+  }
+  .item-tip__req {
+    margin-top: var(--space-1) !important;
+    color: #ffd100;
+  }
+  .item-tip__more {
+    display: inline-block;
+    margin-top: var(--space-2);
+    color: #9d9aae;
+    font-size: 0.75rem;
+  }
+  .item-tip__more:hover {
+    color: #ffffff;
+  }
+  .item-tip__message {
+    color: #9d9aae;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .item-tip {
+      animation: item-tip-in 120ms ease-out;
+    }
+    @keyframes item-tip-in {
+      from {
+        opacity: 0;
+        transform: translateY(-2px);
+      }
+    }
+  }
+</style>

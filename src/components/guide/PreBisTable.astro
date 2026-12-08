@@ -5,8 +5,9 @@
  * With `set`, it shows one spec's full set from raid-bis.json instead, best and
  * budget (Raid prep page); a budget cell with the same items says so instead of
  * repeating them. Drawn as a dark loot panel, like ItemCards, so the quality
- * colours read in both themes. Each name links to the item on Wowhead's Forever
- * database; picks of one faction carry data-faction, so FactionFilter can hide
+ * colours read in both themes. Hovering a name or icon shows the item's tooltip
+ * (layout/ItemTooltip.astro), and the name links to Wowhead's Forever database;
+ * picks of one faction carry data-faction, so FactionFilter can hide
  * the other side's.
  */
 import { getLocale } from '../../i18n/locale';
@@ -61,14 +62,14 @@ const rows = source.map((row) => ({
               <ul class="pb__picks" role="list">
                 {column.picks.map(({ item, source }) => (
                   <li class={`pb__pick pb__pick--${item.quality}`} data-faction={item.faction}>
-                    <img class="pb__icon" src={iconPath(item.icon)} alt="" width="30" height="30" loading="lazy" decoding="async" />
+                    <img class="pb__icon" src={iconPath(item.icon)} alt="" data-item={item.id} width="30" height="30" loading="lazy" decoding="async" />
                     <span class="pb__text">
                       <a
                         class="pb__name"
                         href={`https://www.wowhead.com/forever/item=${item.wowhead}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        title={es && item.name.en !== item.name.es ? item.name.en : undefined}
+                        data-item={item.id}
                         data-no-spell-links
                       >
                         {item.name[locale]}
