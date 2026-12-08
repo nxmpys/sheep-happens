@@ -811,6 +811,45 @@ export const itemSchema = z
   .strict();
 export type Item = z.infer<typeof itemSchema>;
 
+/** An item of the pre-raid list and where it comes from (prebis.json). */
+const preBisPickSchema = z.object({ item: id, source: localized }).strict();
+
+/**
+ * One slot of the pre-raid gear list (prebis.json, Gear page): the best item
+ * you can get before the raids and the easier one to wear meanwhile.
+ */
+export const preBisSlotSchema = z
+  .object({
+    id,
+    slot: localized,
+    best: z.array(preBisPickSchema).min(1).max(3),
+    meanwhile: z.array(preBisPickSchema).min(1).max(2),
+  })
+  .strict();
+export type PreBisSlot = z.infer<typeof preBisSlotSchema>;
+
+/**
+ * One spec's full set before the raids (raid-bis.json, Raid prep page): per slot,
+ * the best item and the budget one. Rings and trinkets list both pieces, plus a
+ * faction pick when there is one. `meanwhile` holds the budget column here.
+ */
+export const raidBisSetSchema = z
+  .object({
+    id: z.enum(['arcane', 'fire']),
+    slots: z.array(
+      z
+        .object({
+          id,
+          slot: localized,
+          best: z.array(preBisPickSchema).min(1).max(3),
+          meanwhile: z.array(preBisPickSchema).min(1).max(3),
+        })
+        .strict(),
+    ),
+  })
+  .strict();
+export type RaidBisSet = z.infer<typeof raidBisSetSchema>;
+
 /** A book for the librarians (library-books.json). */
 export const libraryBookSchema = z
   .object({

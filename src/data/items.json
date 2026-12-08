@@ -1586,5 +1586,856 @@
       "es": "Nivel 60 · 125 reales",
       "en": "Level 60 · 125 Reals"
     }
+  },
+  {
+    "id": "spellweavers-turban",
+    "wowhead": 22267,
+    "name": {
+      "es": "Turbante de tejechizos",
+      "en": "Spellweaver's Turban"
+    },
+    "icon": "inv_helmet_62",
+    "quality": "rare",
+    "slot": {
+      "es": "Cabeza",
+      "en": "Head"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "crimson-felt-hat",
+    "wowhead": 18727,
+    "name": {
+      "es": "Sombrero de fieltro carmesí",
+      "en": "Crimson Felt Hat"
+    },
+    "icon": "inv_helmet_51",
+    "quality": "rare",
+    "slot": {
+      "es": "Cabeza",
+      "en": "Head"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "nacreous-shell-necklace",
+    "wowhead": 22403,
+    "name": {
+      "es": "Collar de conchas nacaradas",
+      "en": "Nacreous Shell Necklace"
+    },
+    "icon": "inv_jewelry_necklace_10",
+    "quality": "rare",
+    "slot": {
+      "es": "Cuello",
+      "en": "Neck"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "mantle-of-the-timbermaw",
+    "wowhead": 19050,
+    "name": {
+      "es": "Manto de los Fauces de Madera",
+      "en": "Mantle of the Timbermaw"
+    },
+    "icon": "inv_shoulder_19",
+    "quality": "rare",
+    "slot": {
+      "es": "Hombros",
+      "en": "Shoulders"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "burial-shawl",
+    "wowhead": 18681,
+    "name": {
+      "es": "Chal de entierro",
+      "en": "Burial Shawl"
+    },
+    "icon": "inv_shoulder_05",
+    "quality": "rare",
+    "slot": {
+      "es": "Hombros",
+      "en": "Shoulders"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "spritecaster-cape",
+    "wowhead": 11623,
+    "name": {
+      "es": "Capa de lanzaduendes",
+      "en": "Spritecaster Cape"
+    },
+    "icon": "inv_misc_cape_20",
+    "quality": "rare",
+    "slot": {
+      "es": "Espalda",
+      "en": "Back"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "robe-of-the-archmage",
+    "wowhead": 14152,
+    "name": {
+      "es": "Toga del Archimago",
+      "en": "Robe of the Archmage"
+    },
+    "icon": "inv_chest_cloth_38",
+    "quality": "epic",
+    "slot": {
+      "es": "Pecho",
+      "en": "Chest"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "robes-of-dark-summons",
+    "wowhead": 280057,
+    "name": {
+      "es": "Robes of Dark Summons",
+      "en": "Robes of Dark Summons"
+    },
+    "icon": "inv_chest_cloth_25",
+    "quality": "rare",
+    "slot": {
+      "es": "Pecho",
+      "en": "Chest"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "dryads-wrist-bindings",
+    "wowhead": 19595,
+    "name": {
+      "es": "Ataduras de muñeca de la Dríada",
+      "en": "Dryad's Wrist Bindings"
+    },
+    "icon": "inv_bracer_13",
+    "quality": "epic",
+    "slot": {
+      "es": "Muñecas",
+      "en": "Wrist"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "sublime-wristguards",
+    "wowhead": 18497,
+    "name": {
+      "es": "Muñequeras sublimes",
+      "en": "Sublime Wristguards"
+    },
+    "icon": "inv_bracer_13",
+    "quality": "rare",
+    "slot": {
+      "es": "Muñecas",
+      "en": "Wrist"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "gloves-of-spell-mastery",
+    "wowhead": 14146,
+    "name": {
+      "es": "Guantes de maestría de hechizos",
+      "en": "Gloves of Spell Mastery"
+    },
+    "icon": "inv_gauntlets_06",
+    "quality": "epic",
+    "slot": {
+      "es": "Manos",
+      "en": "Hands"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "hands-of-power",
+    "wowhead": 13253,
+    "name": {
+      "es": "Manos de Poder",
+      "en": "Hands of Power"
+    },
+    "icon": "inv_gauntlets_14",
+    "quality": "rare",
+    "slot": {
+      "es": "Manos",
+      "en": "Hands"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "belt-of-the-archmage",
+    "wowhead": 18405,
+    "name": {
+      "es": "Cinturón del archimago",
+      "en": "Belt of the Archmage"
+    },
+    "icon": "inv_belt_31",
+    "quality": "epic",
+    "slot": {
+      "es": "Cintura",
+      "en": "Waist"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "banthok-sash",
+    "wowhead": 11662,
+    "name": {
+      "es": "Fajín Ban'thok",
+      "en": "Ban'thok Sash"
+    },
+    "icon": "inv_belt_29",
+    "quality": "rare",
+    "slot": {
+      "es": "Cintura",
+      "en": "Waist"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "sentinels-silk-leggings",
+    "wowhead": 22752,
+    "name": {
+      "es": "Leotardos de seda de centinela",
+      "en": "Sentinel's Silk Leggings"
+    },
+    "icon": "inv_pants_cloth_05",
+    "quality": "epic",
+    "slot": {
+      "es": "Piernas",
+      "en": "Legs"
+    },
+    "stats": [],
+    "effects": [],
+    "faction": "alliance"
+  },
+  {
+    "id": "outriders-silk-leggings",
+    "wowhead": 22747,
+    "name": {
+      "es": "Leotardos de seda de escolta",
+      "en": "Outrider's Silk Leggings"
+    },
+    "icon": "inv_pants_cloth_05",
+    "quality": "epic",
+    "slot": {
+      "es": "Piernas",
+      "en": "Legs"
+    },
+    "stats": [],
+    "effects": [],
+    "faction": "horde"
+  },
+  {
+    "id": "magisters-leggings",
+    "wowhead": 16687,
+    "name": {
+      "es": "Leotardos de magíster",
+      "en": "Magister's Leggings"
+    },
+    "icon": "inv_pants_06",
+    "quality": "rare",
+    "slot": {
+      "es": "Piernas",
+      "en": "Legs"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "kaysers-boots-of-precision",
+    "wowhead": 22231,
+    "name": {
+      "es": "Botas de precisión de Kayser",
+      "en": "Kayser's Boots of Precision"
+    },
+    "icon": "inv_boots_cloth_02",
+    "quality": "rare",
+    "slot": {
+      "es": "Pies",
+      "en": "Feet"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "dragonrider-boots",
+    "wowhead": 18102,
+    "name": {
+      "es": "Botas de jinete de dragón",
+      "en": "Dragonrider Boots"
+    },
+    "icon": "inv_boots_05",
+    "quality": "rare",
+    "slot": {
+      "es": "Pies",
+      "en": "Feet"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "songstone-of-ironforge",
+    "wowhead": 12543,
+    "name": {
+      "es": "Piedracanto de Forjaz",
+      "en": "Songstone of Ironforge"
+    },
+    "icon": "inv_jewelry_ring_05",
+    "quality": "rare",
+    "slot": {
+      "es": "Dedo",
+      "en": "Finger"
+    },
+    "stats": [],
+    "effects": [],
+    "faction": "alliance"
+  },
+  {
+    "id": "eye-of-orgrimmar",
+    "wowhead": 12545,
+    "name": {
+      "es": "Ojo de Orgrimmar",
+      "en": "Eye of Orgrimmar"
+    },
+    "icon": "inv_jewelry_ring_05",
+    "quality": "rare",
+    "slot": {
+      "es": "Dedo",
+      "en": "Finger"
+    },
+    "stats": [],
+    "effects": [],
+    "faction": "horde"
+  },
+  {
+    "id": "jeremans-bauble",
+    "wowhead": 275738,
+    "name": {
+      "es": "Adorno de Jereman",
+      "en": "Jereman's Bauble"
+    },
+    "icon": "inv_jewelry_ring_16",
+    "quality": "rare",
+    "slot": {
+      "es": "Dedo",
+      "en": "Finger"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "draconic-infused-emblem",
+    "wowhead": 22268,
+    "name": {
+      "es": "Emblema dracónico imbuido",
+      "en": "Draconic Infused Emblem"
+    },
+    "icon": "inv_jewelry_talisman_09",
+    "quality": "rare",
+    "slot": {
+      "es": "Abalorio",
+      "en": "Trinket"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "eye-of-the-beast",
+    "wowhead": 13968,
+    "name": {
+      "es": "Ojo de la bestia",
+      "en": "Eye of the Beast"
+    },
+    "icon": "inv_jewelry_talisman_08",
+    "quality": "rare",
+    "slot": {
+      "es": "Abalorio",
+      "en": "Trinket"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "highborne-research-tablet",
+    "wowhead": 260205,
+    "name": {
+      "es": "Tablilla de investigación de los Altonato",
+      "en": "Highborne Research Tablet"
+    },
+    "icon": "inv_misc_stonetablet_10",
+    "quality": "uncommon",
+    "slot": {
+      "es": "Abalorio",
+      "en": "Trinket"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "headmasters-charge",
+    "wowhead": 13937,
+    "name": {
+      "es": "Cargo de rector",
+      "en": "Headmaster's Charge"
+    },
+    "icon": "inv_jewelry_talisman_12",
+    "quality": "epic",
+    "slot": {
+      "es": "Dos manos · Bastón",
+      "en": "Two-hand · Staff"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "lord-valthalaks-staff-of-command",
+    "wowhead": 22335,
+    "name": {
+      "es": "Bastón de orden de Lord Valthalak",
+      "en": "Lord Valthalak's Staff of Command"
+    },
+    "icon": "inv_staff_07",
+    "quality": "rare",
+    "slot": {
+      "es": "Dos manos · Bastón",
+      "en": "Two-hand · Staff"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "elemental-mage-staff",
+    "wowhead": 944,
+    "name": {
+      "es": "Bastón de mago elemental",
+      "en": "Elemental Mage Staff"
+    },
+    "icon": "inv_staff_07",
+    "quality": "epic",
+    "slot": {
+      "es": "Dos manos · Bastón",
+      "en": "Two-hand · Staff"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "whiteout-staff",
+    "wowhead": 19101,
+    "name": {
+      "es": "Bastón de tormenta de nieve",
+      "en": "Whiteout Staff"
+    },
+    "icon": "inv_staff_30",
+    "quality": "rare",
+    "slot": {
+      "es": "Dos manos · Bastón",
+      "en": "Two-hand · Staff"
+    },
+    "stats": [],
+    "effects": [],
+    "faction": "alliance"
+  },
+  {
+    "id": "crackling-staff",
+    "wowhead": 19102,
+    "name": {
+      "es": "Bastón que cruje",
+      "en": "Crackling Staff"
+    },
+    "icon": "inv_staff_20",
+    "quality": "rare",
+    "slot": {
+      "es": "Dos manos · Bastón",
+      "en": "Two-hand · Staff"
+    },
+    "stats": [],
+    "effects": [],
+    "faction": "horde"
+  },
+  {
+    "id": "bonecreeper-stylus",
+    "wowhead": 13938,
+    "name": {
+      "es": "Pluma amarrahuesos",
+      "en": "Bonecreeper Stylus"
+    },
+    "icon": "inv_misc_bone_taurenskull_01",
+    "quality": "rare",
+    "slot": {
+      "es": "Varita",
+      "en": "Wand"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "brilliant-wand",
+    "wowhead": 249385,
+    "name": {
+      "es": "Varita brillante",
+      "en": "Brilliant Wand"
+    },
+    "icon": "inv_wand_07",
+    "quality": "rare",
+    "slot": {
+      "es": "Varita",
+      "en": "Wand"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "glacial-spike",
+    "wowhead": 20035,
+    "name": {
+      "es": "Punta glacial",
+      "en": "Glacial Spike"
+    },
+    "icon": "inv_weapon_shortblade_06",
+    "quality": "rare",
+    "slot": {
+      "es": "Mano principal · Daga",
+      "en": "Main hand · Dagger"
+    },
+    "stats": [
+      {
+        "es": "+4 Intelecto",
+        "en": "+4 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +60 al daño y la sanación con hechizos",
+        "en": "Equip: up to +60 spell damage and healing"
+      },
+      {
+        "es": "Equipar: Descarga de Escarcha tiene un 6 % de probabilidad de devolverte 50 de maná",
+        "en": "Equip: Frostbolt has a 6% chance to restore 50 mana"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 52 · Misión de Xylem",
+      "en": "Level 52 · Xylem quest"
+    }
+  },
+  {
+    "id": "fire-ruby",
+    "wowhead": 20036,
+    "name": {
+      "es": "Rubí de fuego",
+      "en": "Fire Ruby"
+    },
+    "icon": "inv_misc_gem_bloodstone_02",
+    "quality": "rare",
+    "slot": {
+      "es": "Abalorio",
+      "en": "Trinket"
+    },
+    "stats": [],
+    "effects": [
+      {
+        "es": "Equipar: hasta +14 al daño de Fuego",
+        "en": "Equip: up to +14 Fire damage"
+      },
+      {
+        "es": "Uso: reinicia Custodia de Fuego; el Fuego que absorba suma el 50 % a tu siguiente Explosión de Fuego (5 min)",
+        "en": "Use: resets Fire Ward; Fire damage it absorbs adds 50% to your next Fire Blast (5 min)"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 52 · Misión de Xylem",
+      "en": "Level 52 · Xylem quest"
+    }
+  },
+  {
+    "id": "arcane-crystal-pendant",
+    "wowhead": 20037,
+    "name": {
+      "es": "Colgante de cristal Arcano",
+      "en": "Arcane Crystal Pendant"
+    },
+    "icon": "inv_misc_gem_topaz_01",
+    "quality": "rare",
+    "slot": {
+      "es": "Cuello",
+      "en": "Neck"
+    },
+    "stats": [
+      {
+        "es": "+6 Intelecto",
+        "en": "+6 Intellect"
+      }
+    ],
+    "effects": [
+      {
+        "es": "Equipar: hasta +16 al daño y la sanación con hechizos",
+        "en": "Equip: up to +16 spell damage and healing"
+      }
+    ],
+    "requires": {
+      "es": "Nivel 52 · Misión de Xylem",
+      "en": "Level 52 · Xylem quest"
+    }
+  },
+  {
+    "id": "sorcerers-crown",
+    "wowhead": 226935,
+    "name": {
+      "es": "Corona de hechicero",
+      "en": "Sorcerer's Crown"
+    },
+    "icon": "inv_crown_02",
+    "quality": "epic",
+    "slot": {
+      "es": "Cabeza",
+      "en": "Head"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "sorcerers-mantle",
+    "wowhead": 226936,
+    "name": {
+      "es": "Manto de hechicero",
+      "en": "Sorcerer's Mantle"
+    },
+    "icon": "inv_shoulder_23",
+    "quality": "rare",
+    "slot": {
+      "es": "Hombros",
+      "en": "Shoulders"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "sorcerers-bindings",
+    "wowhead": 226929,
+    "name": {
+      "es": "Ataduras de hechicero",
+      "en": "Sorcerer's Bindings"
+    },
+    "icon": "inv_jewelry_ring_23",
+    "quality": "rare",
+    "slot": {
+      "es": "Muñecas",
+      "en": "Wrist"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "sorcerers-gauntlets",
+    "wowhead": 226930,
+    "name": {
+      "es": "Guanteletes de hechicero",
+      "en": "Sorcerer's Gauntlets"
+    },
+    "icon": "inv_gauntlets_17",
+    "quality": "epic",
+    "slot": {
+      "es": "Manos",
+      "en": "Hands"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "sorcerers-leggings",
+    "wowhead": 226933,
+    "name": {
+      "es": "Leotardos de hechicero",
+      "en": "Sorcerer's Leggings"
+    },
+    "icon": "inv_pants_06",
+    "quality": "rare",
+    "slot": {
+      "es": "Piernas",
+      "en": "Legs"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "sorcerers-sandals",
+    "wowhead": 226931,
+    "name": {
+      "es": "Sandalias de hechicero",
+      "en": "Sorcerer's Sandals"
+    },
+    "icon": "inv_boots_02",
+    "quality": "epic",
+    "slot": {
+      "es": "Pies",
+      "en": "Feet"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "sageblade",
+    "wowhead": 22383,
+    "name": {
+      "es": "Hoja sabia",
+      "en": "Sageblade"
+    },
+    "icon": "inv_sword_51",
+    "quality": "epic",
+    "slot": {
+      "es": "Mano principal · Espada",
+      "en": "Main Hand · Sword"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "therazanes-touch",
+    "wowhead": 19315,
+    "name": {
+      "es": "Toque de Therazane",
+      "en": "Therazane's Touch"
+    },
+    "icon": "inv_misc_branch_01",
+    "quality": "epic",
+    "slot": {
+      "es": "Mano izquierda",
+      "en": "Off Hand"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "magisters-bindings",
+    "wowhead": 16683,
+    "name": {
+      "es": "Ataduras de magíster",
+      "en": "Magister's Bindings"
+    },
+    "icon": "inv_jewelry_ring_23",
+    "quality": "rare",
+    "slot": {
+      "es": "Muñecas",
+      "en": "Wrist"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "magisters-gloves",
+    "wowhead": 16684,
+    "name": {
+      "es": "Guantes de magíster",
+      "en": "Magister's Gloves"
+    },
+    "icon": "inv_gauntlets_17",
+    "quality": "rare",
+    "slot": {
+      "es": "Manos",
+      "en": "Hands"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "rune-band-of-wizardry",
+    "wowhead": 22339,
+    "name": {
+      "es": "Sortija rúnica de brujería",
+      "en": "Rune Band of Wizardry"
+    },
+    "icon": "inv_jewelry_ring_35",
+    "quality": "rare",
+    "slot": {
+      "es": "Dedo",
+      "en": "Finger"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "shroud-of-the-nathrezim",
+    "wowhead": 18720,
+    "name": {
+      "es": "Sudario de Nathrezim",
+      "en": "Shroud of the Nathrezim"
+    },
+    "icon": "inv_shoulder_23",
+    "quality": "rare",
+    "slot": {
+      "es": "Hombros",
+      "en": "Shoulders"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "inferno-gloves",
+    "wowhead": 18408,
+    "name": {
+      "es": "Guantes inferno",
+      "en": "Inferno Gloves"
+    },
+    "icon": "inv_gauntlets_19",
+    "quality": "rare",
+    "slot": {
+      "es": "Manos",
+      "en": "Hands"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "skyshroud-leggings",
+    "wowhead": 13170,
+    "name": {
+      "es": "Leotardos de sudario celestial",
+      "en": "Skyshroud Leggings"
+    },
+    "icon": "inv_pants_13",
+    "quality": "rare",
+    "slot": {
+      "es": "Piernas",
+      "en": "Legs"
+    },
+    "stats": [],
+    "effects": []
+  },
+  {
+    "id": "masters-bracers",
+    "wowhead": 10248,
+    "name": {
+      "es": "Brazales de maestro",
+      "en": "Master's Bracers"
+    },
+    "icon": "inv_bracer_07",
+    "quality": "uncommon",
+    "slot": {
+      "es": "Muñecas",
+      "en": "Wrist"
+    },
+    "stats": [],
+    "effects": []
   }
 ]

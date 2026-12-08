@@ -1,0 +1,217 @@
+---
+/**
+ * The pre-raid gear list: one row per slot with the best item you can get
+ * before the raids and an easier one to wear meanwhile (prebis.json, Gear page).
+ * With `set`, it shows one spec's full set from raid-bis.json instead, best and
+ * budget (Raid prep page); a budget cell with the same items says so instead of
+ * repeating them. Drawn as a dark loot panel, like ItemCards, so the quality
+ * colours read in both themes. Each name links to the item on Wowhead's Forever
+ * database; picks of one faction carry data-faction, so FactionFilter can hide
+ * the other side's.
+ */
+import { getLocale } from '../../i18n/locale';
+import { getItem, preBis, raidBis } from '../../lib/data';
+import { iconPath } from '../../lib/icons';
+
+interface Props {
+  /** A spec's set from raid-bis.json instead of the generic list. */
+  set?: 'arcane' | 'fire';
+}
+
+const { set } = Astro.props;
+const locale = getLocale(Astro);
+const es = locale === 'es';
+const text = {
+  slot: es ? 'Ranura' : 'Slot',
+  best: set ? (es ? 'Lo mejor' : 'Best') : es ? 'La mejor' : 'Best',
+  meanwhile: set ? (es ? 'Económico' : 'Budget') : es ? 'Mientras tanto' : 'Meanwhile',
+  same: es ? 'La misma' : 'Same',
+};
+const source = set ? (raidBis.find((s) => s.id === set)?.slots ?? []) : preBis;
+const sameItems = (a: { item: string }[], b: { item: string }[]) => a.length === b.length && a.every((pick, i) => pick.item === b[i]!.item);
+const rows = source.map((row) => ({
+  ...row,
+  columns: [
+    { key: 'best', label: text.best, same: false, picks: row.best.map((pick) => ({ ...pick, item: getItem(pick.item) })) },
+    {
+      key: 'meanwhile',
+      label: text.meanwhile,
+      same: Boolean(set) && sameItems(row.best, row.meanwhile),
+      picks: row.meanwhile.map((pick) => ({ ...pick, item: getItem(pick.item) })),
+    },
+  ],
+}));
+---
+
+<div class="pb">
+  <p class="pb__head" aria-hidden="true">
+    <span>{text.slot}</span><span>{text.best}</span><span>{text.meanwhile}</span>
+  </p>
+  <ul class="pb__rows" role="list">
+    {
+      rows.map((row) => (
+        <li class="pb__row">
+          <p class="pb__slot">{row.slot[locale]}</p>
+          {row.columns.map((column) => (
+            <div class={`pb__col pb__col--${column.key}`}>
+              <p class="pb__label">{column.label}</p>
+              {column.same ? (
+                <p class="pb__same">{text.same}</p>
+              ) : (
+              <ul class="pb__picks" role="list">
+                {column.picks.map(({ item, source }) => (
+                  <li class={`pb__pick pb__pick--${item.quality}`} data-faction={item.faction}>
+                    <img class="pb__icon" src={iconPath(item.icon)} alt="" width="30" height="30" loading="lazy" decoding="async" />
+                    <span class="pb__text">
+                      <a
+                        class="pb__name"
+                        href={`https://www.wowhead.com/forever/item=${item.wowhead}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title={es && item.name.en !== item.name.es ? item.name.en : undefined}
+                        data-no-spell-links
+                      >
+                        {item.name[locale]}
+                      </a>
+                      <span class="pb__source">{source[locale]}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              )}
+            </div>
+          ))}
+        </li>
+      ))
+    }
+  </ul>
+</div>
+
+<style>
+  /* The game's loot window, in both themes: the quality colours are made for a dark box. */
+  .pb {
+    margin: var(--space-4) 0;
+    border: 1px solid #3f3b52;
+    border-radius: var(--radius);
+    background: linear-gradient(#121733, #0a0d1c);
+    color: #ffffff;
+    font-size: var(--step--1);
+    line-height: 1.35;
+    overflow: hidden;
+  }
+  .pb p {
+    margin: 0;
+  }
+  .pb__rows,
+  .pb__picks {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .pb__head,
+  .pb__row {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr 1fr;
+    gap: var(--space-3);
+    padding: var(--space-2) var(--space-3);
+  }
+  .pb__head {
+    border-bottom: 1px solid #3f3b52;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #9d9aae;
+  }
+  .pb__row + .pb__row {
+    border-top: 1px solid rgb(255 255 255 / 0.07);
+  }
+  .pb__slot {
+    padding-top: 0.35rem;
+    font-weight: 700;
+    color: #d8d4ea;
+  }
+  .pb__label {
+    display: none;
+  }
+  .pb__picks {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .pb__pick {
+    --q: #ffffff;
+    display: flex;
+    gap: var(--space-2);
+    align-items: flex-start;
+  }
+  .pb__pick[hidden] {
+    display: none;
+  }
+  .pb__pick--uncommon {
+    --q: #1eff00;
+  }
+  .pb__pick--rare {
+    --q: #4aa8ff;
+  }
+  .pb__pick--epic {
+    --q: #c27cff;
+  }
+  .pb__icon {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    box-shadow:
+      0 0 0 1px #000,
+      0 0 0 2px color-mix(in srgb, var(--q) 70%, #000);
+  }
+  .pb__text {
+    display: grid;
+    min-width: 0;
+  }
+  .pb__name {
+    font-weight: 700;
+    color: var(--q);
+    text-decoration: none;
+  }
+  .pb__name:hover {
+    text-decoration: underline;
+  }
+  .pb__name:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
+  .pb__same {
+    padding-top: 0.35rem;
+    color: #9d9aae;
+    font-style: italic;
+  }
+  .pb__source {
+    color: #9d9aae;
+    font-size: 0.78rem;
+  }
+  /* Narrow screens: one slot per block, each column under its own label. */
+  @media (max-width: 40rem) {
+    .pb__head {
+      display: none;
+    }
+    .pb__row {
+      grid-template-columns: 1fr;
+      gap: var(--space-2);
+      padding: var(--space-3);
+    }
+    .pb__slot {
+      padding-top: 0;
+      font-size: var(--step-0);
+    }
+    .pb__label {
+      display: block;
+      margin-bottom: 0.2rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #9d9aae;
+    }
+  }
+</style>

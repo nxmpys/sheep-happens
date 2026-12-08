@@ -4,6 +4,14 @@
 
 Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de Blizzard que afectan al Mago (**Juego**).
 
+## 2026-12-07
+
+### [Guía] Nueva guía: preparación para banda
+
+Nueva página en Guías con todo lo que necesita un Mago para las bandas del 9 de diciembre: las tres builds de banda más planeadas, el mejor equipo de Arcano y de Fuego con su versión económica, el conjunto de hechicero, los abalorios de cada banda, los encantamientos y los consumibles, con la Poción de purga elemental antes del combate. Builds nuevas: Arcano y Fuego de banda y Arcano profundo. Fuego profundo pasa a 16/32/3, con Combustión, como la de Wowhead. Todo es teórico hasta que abran las bandas.
+
+- **Datos afectados:** build:raid-arcane-fire, build:raid-arcane, build:raid-fire
+
 ## 2026-11-23
 
 ### [Guía] Builds por contenido y enfoque: leveo, PvE y JcJ

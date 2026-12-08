@@ -1,0 +1,789 @@
+[
+  {
+    "id": "arcane",
+    "slots": [
+      {
+        "id": "head",
+        "slot": {
+          "es": "Cabeza",
+          "en": "Head"
+        },
+        "best": [
+          {
+            "item": "sorcerers-crown",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "spellweavers-turban",
+            "source": {
+              "es": "General Drakkisath · Cumbre de Roca Negra superior",
+              "en": "General Drakkisath · Upper Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "slot": {
+          "es": "Cuello",
+          "en": "Neck"
+        },
+        "best": [
+          {
+            "item": "nacreous-shell-necklace",
+            "source": {
+              "es": "Cañonero Jefe Willey · Stratholme",
+              "en": "Cannon Master Willey · Stratholme"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "nacreous-shell-necklace",
+            "source": {
+              "es": "Cañonero Jefe Willey · Stratholme",
+              "en": "Cannon Master Willey · Stratholme"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shoulders",
+        "slot": {
+          "es": "Hombros",
+          "en": "Shoulders"
+        },
+        "best": [
+          {
+            "item": "sorcerers-mantle",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "burial-shawl",
+            "source": {
+              "es": "Jefes de Scholomance",
+              "en": "Scholomance bosses"
+            }
+          }
+        ]
+      },
+      {
+        "id": "back",
+        "slot": {
+          "es": "Espalda",
+          "en": "Back"
+        },
+        "best": [
+          {
+            "item": "arcanoweave-cloak",
+            "source": {
+              "es": "Pix Xizzix · 75 reales",
+              "en": "Pix Xizzix · 75 Reals"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "arcanoweave-cloak",
+            "source": {
+              "es": "Pix Xizzix · 75 reales",
+              "en": "Pix Xizzix · 75 Reals"
+            }
+          }
+        ]
+      },
+      {
+        "id": "chest",
+        "slot": {
+          "es": "Pecho",
+          "en": "Chest"
+        },
+        "best": [
+          {
+            "item": "robe-of-the-archmage",
+            "source": {
+              "es": "Sastrería",
+              "en": "Tailoring"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "robes-of-dark-summons",
+            "source": {
+              "es": "Blackmaw Hold",
+              "en": "Blackmaw Hold"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wrist",
+        "slot": {
+          "es": "Muñecas",
+          "en": "Wrist"
+        },
+        "best": [
+          {
+            "item": "sorcerers-bindings",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "magisters-bindings",
+            "source": {
+              "es": "Botín al azar · Cumbre de Roca Negra",
+              "en": "Random drop · Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "hands",
+        "slot": {
+          "es": "Manos",
+          "en": "Hands"
+        },
+        "best": [
+          {
+            "item": "sorcerers-gauntlets",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "magisters-gloves",
+            "source": {
+              "es": "Botín al azar · Scholomance",
+              "en": "Random drop · Scholomance"
+            }
+          }
+        ]
+      },
+      {
+        "id": "waist",
+        "slot": {
+          "es": "Cintura",
+          "en": "Waist"
+        },
+        "best": [
+          {
+            "item": "belt-of-the-archmage",
+            "source": {
+              "es": "Sastrería · se vende en la subasta",
+              "en": "Tailoring · sold on the auction house"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "banthok-sash",
+            "source": {
+              "es": "Ok'thor el Rompedor · Profundidades de Roca Negra",
+              "en": "Ok'thor the Breaker · Blackrock Depths"
+            }
+          }
+        ]
+      },
+      {
+        "id": "legs",
+        "slot": {
+          "es": "Piernas",
+          "en": "Legs"
+        },
+        "best": [
+          {
+            "item": "sorcerers-leggings",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "magisters-leggings",
+            "source": {
+              "es": "Barón Osahendido · Stratholme",
+              "en": "Baron Rivendare · Stratholme"
+            }
+          }
+        ]
+      },
+      {
+        "id": "feet",
+        "slot": {
+          "es": "Pies",
+          "en": "Feet"
+        },
+        "best": [
+          {
+            "item": "sorcerers-sandals",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "kaysers-boots-of-precision",
+            "source": {
+              "es": "Maestro de guerra Voone · Cumbre de Roca Negra inferior",
+              "en": "War Master Voone · Lower Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rings",
+        "slot": {
+          "es": "Anillos",
+          "en": "Rings"
+        },
+        "best": [
+          {
+            "item": "channelers-ring",
+            "source": {
+              "es": "Pix Xizzix · 75 reales",
+              "en": "Pix Xizzix · 75 Reals"
+            }
+          },
+          {
+            "item": "songstone-of-ironforge",
+            "source": {
+              "es": "Misión de la princesa · Profundidades de Roca Negra",
+              "en": "Princess quest · Blackrock Depths"
+            }
+          },
+          {
+            "item": "eye-of-orgrimmar",
+            "source": {
+              "es": "Misión de la princesa · Profundidades de Roca Negra",
+              "en": "Princess quest · Blackrock Depths"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "channelers-ring",
+            "source": {
+              "es": "Pix Xizzix · 75 reales",
+              "en": "Pix Xizzix · 75 Reals"
+            }
+          },
+          {
+            "item": "songstone-of-ironforge",
+            "source": {
+              "es": "Misión de la princesa · Profundidades de Roca Negra",
+              "en": "Princess quest · Blackrock Depths"
+            }
+          },
+          {
+            "item": "eye-of-orgrimmar",
+            "source": {
+              "es": "Misión de la princesa · Profundidades de Roca Negra",
+              "en": "Princess quest · Blackrock Depths"
+            }
+          }
+        ]
+      },
+      {
+        "id": "trinkets",
+        "slot": {
+          "es": "Abalorios",
+          "en": "Trinkets"
+        },
+        "best": [
+          {
+            "item": "eye-of-the-beast",
+            "source": {
+              "es": "Misión de la Cumbre de Roca Negra superior",
+              "en": "Upper Blackrock Spire quest"
+            }
+          },
+          {
+            "item": "draconic-infused-emblem",
+            "source": {
+              "es": "General Drakkisath · Cumbre de Roca Negra superior",
+              "en": "General Drakkisath · Upper Blackrock Spire"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "weakness-analyzer",
+            "source": {
+              "es": "Pix Xizzix · 125 reales",
+              "en": "Pix Xizzix · 125 Reals"
+            }
+          },
+          {
+            "item": "draconic-infused-emblem",
+            "source": {
+              "es": "General Drakkisath · Cumbre de Roca Negra superior",
+              "en": "General Drakkisath · Upper Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "weapon",
+        "slot": {
+          "es": "Armas",
+          "en": "Weapons"
+        },
+        "best": [
+          {
+            "item": "sageblade",
+            "source": {
+              "es": "Herrería · se vende en la subasta",
+              "en": "Blacksmithing · sold on the auction house"
+            }
+          },
+          {
+            "item": "therazanes-touch",
+            "source": {
+              "es": "Valle de Alterac · Exaltado",
+              "en": "Alterac Valley · Exalted"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "headmasters-charge",
+            "source": {
+              "es": "Maestro oscuro Gandling · Scholomance",
+              "en": "Darkmaster Gandling · Scholomance"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wand",
+        "slot": {
+          "es": "Varita",
+          "en": "Wand"
+        },
+        "best": [
+          {
+            "item": "bonecreeper-stylus",
+            "source": {
+              "es": "Maestro oscuro Gandling · Scholomance",
+              "en": "Darkmaster Gandling · Scholomance"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "bonecreeper-stylus",
+            "source": {
+              "es": "Maestro oscuro Gandling · Scholomance",
+              "en": "Darkmaster Gandling · Scholomance"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fire",
+    "slots": [
+      {
+        "id": "head",
+        "slot": {
+          "es": "Cabeza",
+          "en": "Head"
+        },
+        "best": [
+          {
+            "item": "sorcerers-crown",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "spellweavers-turban",
+            "source": {
+              "es": "General Drakkisath · Cumbre de Roca Negra superior",
+              "en": "General Drakkisath · Upper Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "slot": {
+          "es": "Cuello",
+          "en": "Neck"
+        },
+        "best": [
+          {
+            "item": "nacreous-shell-necklace",
+            "source": {
+              "es": "Cañonero Jefe Willey · Stratholme",
+              "en": "Cannon Master Willey · Stratholme"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "nacreous-shell-necklace",
+            "source": {
+              "es": "Cañonero Jefe Willey · Stratholme",
+              "en": "Cannon Master Willey · Stratholme"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shoulders",
+        "slot": {
+          "es": "Hombros",
+          "en": "Shoulders"
+        },
+        "best": [
+          {
+            "item": "sorcerers-mantle",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "shroud-of-the-nathrezim",
+            "source": {
+              "es": "Botín al azar · Stratholme",
+              "en": "Random drop · Stratholme"
+            }
+          }
+        ]
+      },
+      {
+        "id": "back",
+        "slot": {
+          "es": "Espalda",
+          "en": "Back"
+        },
+        "best": [
+          {
+            "item": "arcanoweave-cloak",
+            "source": {
+              "es": "Pix Xizzix · 75 reales",
+              "en": "Pix Xizzix · 75 Reals"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "arcanoweave-cloak",
+            "source": {
+              "es": "Pix Xizzix · 75 reales",
+              "en": "Pix Xizzix · 75 Reals"
+            }
+          }
+        ]
+      },
+      {
+        "id": "chest",
+        "slot": {
+          "es": "Pecho",
+          "en": "Chest"
+        },
+        "best": [
+          {
+            "item": "robe-of-the-archmage",
+            "source": {
+              "es": "Sastrería",
+              "en": "Tailoring"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "robes-of-dark-summons",
+            "source": {
+              "es": "Blackmaw Hold",
+              "en": "Blackmaw Hold"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wrist",
+        "slot": {
+          "es": "Muñecas",
+          "en": "Wrist"
+        },
+        "best": [
+          {
+            "item": "sorcerers-bindings",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "masters-bracers",
+            "source": {
+              "es": "Botín de mundo · con «of Fiery Wrath» (+Fuego)",
+              "en": "World drop · with «of Fiery Wrath» (+Fire)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "hands",
+        "slot": {
+          "es": "Manos",
+          "en": "Hands"
+        },
+        "best": [
+          {
+            "item": "sorcerers-gauntlets",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "inferno-gloves",
+            "source": {
+              "es": "Sastrería · se vende en la subasta",
+              "en": "Tailoring · sold on the auction house"
+            }
+          }
+        ]
+      },
+      {
+        "id": "waist",
+        "slot": {
+          "es": "Cintura",
+          "en": "Waist"
+        },
+        "best": [
+          {
+            "item": "banthok-sash",
+            "source": {
+              "es": "Ok'thor el Rompedor · Profundidades de Roca Negra",
+              "en": "Ok'thor the Breaker · Blackrock Depths"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "banthok-sash",
+            "source": {
+              "es": "Ok'thor el Rompedor · Profundidades de Roca Negra",
+              "en": "Ok'thor the Breaker · Blackrock Depths"
+            }
+          }
+        ]
+      },
+      {
+        "id": "legs",
+        "slot": {
+          "es": "Piernas",
+          "en": "Legs"
+        },
+        "best": [
+          {
+            "item": "sorcerers-leggings",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "skyshroud-leggings",
+            "source": {
+              "es": "Alto Señor Omokk · Cumbre de Roca Negra inferior",
+              "en": "Highlord Omokk · Lower Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "feet",
+        "slot": {
+          "es": "Pies",
+          "en": "Feet"
+        },
+        "best": [
+          {
+            "item": "sorcerers-sandals",
+            "source": {
+              "es": "Misión del conjunto de hechicero (T0.5)",
+              "en": "Sorcerer set quest (T0.5)"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "kaysers-boots-of-precision",
+            "source": {
+              "es": "Maestro de guerra Voone · Cumbre de Roca Negra inferior",
+              "en": "War Master Voone · Lower Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rings",
+        "slot": {
+          "es": "Anillos",
+          "en": "Rings"
+        },
+        "best": [
+          {
+            "item": "channelers-ring",
+            "source": {
+              "es": "Pix Xizzix · 75 reales",
+              "en": "Pix Xizzix · 75 Reals"
+            }
+          },
+          {
+            "item": "rune-band-of-wizardry",
+            "source": {
+              "es": "Lord Valthalak · Cumbre de Roca Negra superior",
+              "en": "Lord Valthalak · Upper Blackrock Spire"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "channelers-ring",
+            "source": {
+              "es": "Pix Xizzix · 75 reales",
+              "en": "Pix Xizzix · 75 Reals"
+            }
+          },
+          {
+            "item": "rune-band-of-wizardry",
+            "source": {
+              "es": "Lord Valthalak · Cumbre de Roca Negra superior",
+              "en": "Lord Valthalak · Upper Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "trinkets",
+        "slot": {
+          "es": "Abalorios",
+          "en": "Trinkets"
+        },
+        "best": [
+          {
+            "item": "weakness-analyzer",
+            "source": {
+              "es": "Pix Xizzix · 125 reales",
+              "en": "Pix Xizzix · 125 Reals"
+            }
+          },
+          {
+            "item": "eye-of-the-beast",
+            "source": {
+              "es": "Misión de la Cumbre de Roca Negra superior",
+              "en": "Upper Blackrock Spire quest"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "weakness-analyzer",
+            "source": {
+              "es": "Pix Xizzix · 125 reales",
+              "en": "Pix Xizzix · 125 Reals"
+            }
+          },
+          {
+            "item": "eye-of-the-beast",
+            "source": {
+              "es": "Misión de la Cumbre de Roca Negra superior",
+              "en": "Upper Blackrock Spire quest"
+            }
+          }
+        ]
+      },
+      {
+        "id": "weapon",
+        "slot": {
+          "es": "Arma",
+          "en": "Weapon"
+        },
+        "best": [
+          {
+            "item": "elemental-mage-staff",
+            "source": {
+              "es": "Botín de mundo · se vende en la subasta",
+              "en": "World drop · sold on the auction house"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "lord-valthalaks-staff-of-command",
+            "source": {
+              "es": "Lord Valthalak · Cumbre de Roca Negra superior",
+              "en": "Lord Valthalak · Upper Blackrock Spire"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wand",
+        "slot": {
+          "es": "Varita",
+          "en": "Wand"
+        },
+        "best": [
+          {
+            "item": "bonecreeper-stylus",
+            "source": {
+              "es": "Maestro oscuro Gandling · Scholomance",
+              "en": "Darkmaster Gandling · Scholomance"
+            }
+          }
+        ],
+        "meanwhile": [
+          {
+            "item": "bonecreeper-stylus",
+            "source": {
+              "es": "Maestro oscuro Gandling · Scholomance",
+              "en": "Darkmaster Gandling · Scholomance"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-07-raid-prep",
+    "date": "2026-12-07",
+    "type": "guide",
+    "title": {
+      "es": "Nueva guía: preparación para banda",
+      "en": "New guide: raid preparation"
+    },
+    "body": {
+      "es": "Nueva página en Guías con todo lo que necesita un Mago para las bandas del 9 de diciembre: las tres builds de banda más planeadas, el mejor equipo de Arcano y de Fuego con su versión económica, el conjunto de hechicero, los abalorios de cada banda, los encantamientos y los consumibles, con la Poción de purga elemental antes del combate. Builds nuevas: Arcano y Fuego de banda y Arcano profundo. Fuego profundo pasa a 16/32/3, con Combustión, como la de Wowhead. Todo es teórico hasta que abran las bandas.",
+      "en": "New page under Guides with everything a Mage needs for the 9 December raids: the three most planned raid builds, the best Arcane and Fire gear with its budget version, the Sorcerer’s set, each raid’s trinkets, the enchants and the consumables, with the Potion of Elemental Purging before the pull. New builds: Arcane Fire raid and Deep Arcane. Deep Fire moves to 16/32/3, with Combustion, like Wowhead’s. All of it is theory until raids open."
+    },
+    "pages": [
+      "raid-prep",
+      "builds"
+    ],
+    "refs": [
+      "build:raid-arcane-fire",
+      "build:raid-arcane",
+      "build:raid-fire"
+    ]
+  },
+  {
     "id": "2026-11-23-builds-by-content",
     "date": "2026-11-23",
     "type": "guide",

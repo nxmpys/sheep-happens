@@ -1,6 +1,6 @@
 # Hoja de ruta del contenido
 
-> Creado: 2026-10-12 · Revisión: 2026-11-23 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
+> Creado: 2026-10-12 · Revisión: 2026-11-29 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
 
 Lista viva de lo que falta, de lo que hay que quitar al lanzar y de lo que hay que vigilar con el tiempo, para que la guía esté siempre al día y dé a cada lector lo que busca:
 
@@ -57,8 +57,8 @@ Las reglas de siempre siguen vigentes: cada dato lleva su estado de verificació
 - [x] Qué rama sube mejor de nivel del 1 al 30: Escarcha, en la guía de leveo (`leveling`, 2026-10-14). Falta del 31 al 60, sobre todo Fuego con Descarga de Pirofrío.
 - [ ] Orden de los hechizos de área (Ventisca, Cono de frío, Deflagración Arcana, Flamestrike) y aperturas por rama (avisos pendientes en Combate).
 - [ ] Prioridad de estadísticas por rama y actividad, y cuánto golpe hace falta (Equipo).
-- [ ] Equipo por tramo de nivel, equipo antes de bandas y mejor equipo posible.
-- [ ] Encantamientos y consumibles de nivel 60. Hasta el 30, en `gear` (2026-10-30). Comprobar en el juego: si se puede llevar un elixir de batalla y uno de guardián a la vez, si los elixires nuevos de Forever cuentan como de batalla y si los pergaminos no se acumulan con los buffs de clase.
+- [ ] Equipo por tramo de nivel, equipo antes de bandas y mejor equipo posible. Antes de bandas, hecho el 2026-11-29 (`prebis.json`, tabla de Equipo, de las guías de Arcano y Fuego de Wowhead); falta el botín de banda tras el 9 de diciembre.
+- [ ] Encantamientos y consumibles de nivel 60. De banda, en `gear` desde el 2026-11-29 (Wowhead); falta probarlos. Hasta el 30, en `gear` (2026-10-30). Comprobar en el juego: si se puede llevar un elixir de batalla y uno de guardián a la vez, si los elixires nuevos de Forever cuentan como de batalla y si los pergaminos no se acumulan con los buffs de clase.
 - [ ] Probar en el juego los usos del rango 1 de `leveling` (2026-10-30, de Mobalytics) y si la penalización de rango reduce la ralentización de Ventisca mejorada.
 - [ ] Mazmorras, bandas y PvP nuevos de Forever.
 - [x] Zonas y rutas de farmeo del 10 al 30: página Farmeo AoE (`aoe-farming`, 2026-10-15), con las dos rotaciones, Concentración Arcana y las arañas de Cima del Trueno. Del 30 al 60, las zonas son de Classic y están «Pendiente».
@@ -78,7 +78,7 @@ Las reglas de siempre siguen vigentes: cada dato lleva su estado de verificació
 
 - [x] Misiones de clase del Mago (dentro de `gear` desde el 2026-10-31, datos en `src/data/class-quests.json` y objetos en `src/data/items.json`): siete cadenas del 10 al 60 con sus recompensas de la base de datos de Forever de Wowhead.
 - [ ] Qué misión del nivel 10 recibe el Cielonato y si las versiones del nivel 26 están limitadas por raza (Orco, Cielonato).
-- [ ] Recompensas de la cadena del archimago Xylem (nivel 50): las de Classic no están en los datos de Forever (`status: pending`).
+- [x] Recompensas de la cadena del archimago Xylem (nivel 50) (2026-11-29): la base de datos de Forever ya las tiene: Punta glacial (+60 al daño de hechizos), Colgante de cristal Arcano y Rubí de fuego, con valores de Forever.
 - [x] Biblioteca (`library`, datos en `src/data/library-books.json`): 38 libros, premios de 10, 20 y 25 y contador en el navegador (`sh-library`).
 - [ ] Comprobar en el juego los libros de zonas de nivel 40 a 60 (salen de la guía de runas de Season of Discovery de Wowhead) y si hay más títulos.
 - [x] JcJ (`pvp`): Honor, rangos, equipo de Mago azul y épico, lacres, armas del rango 14 e Islas Lanza Negra.
@@ -213,6 +213,18 @@ No hace falta tocar el diseño ni las páginas: la tarjeta y los filtros salen d
 - [x] Página de build corta: chips y una línea a favor y otra en contra; Talentos; Por qué estos talentos (`reasons`); Consejos (`tips`); Cómo se juega con los cooldowns aparte; Equipo (`itemIds`, `items`, `stats`); Orden de puntos plegado (solo leveo); Variantes. Las secciones vacías no salen.
 - [x] Builds de ese día: Escarcha AoE pasa a ser la de área en solitario (desde el 22, sin Mordiescarcha); las 5 de un objetivo, recortadas; Escarcha AoE de mazmorras, centrada en la amenaza; nuevas Arcano y Fuego de mazmorras, Fuego profundo de banda, Escarcha con Contrahechizo (campos de batalla) y Escarcha profunda de mundo. Recomendadas: Escarcha AoE y Escarcha a un objetivo (leveo), Escarcha AoE de mazmorras y Arcano y Fuego (mazmorras), Fuego profundo (banda), y las dos de JcJ.
 - [x] Fuego profundo queda en 18/30/3: Combustión, Meditación Arcana y Precisión 3/3 no caben a la vez en 51 puntos (Combustión pide 30 puntos de Fuego encima y Meditación Arcana, 15 de Arcano). Combustión es su variante, para cuando el equipo cubra el golpe.
+
+#### Revisión del 2026-11-29
+
+- [x] Equipo antes de las bandas por ranura (`prebis.json`, componente `PreBisTable`), abalorios según el enemigo, encantamientos y consumibles de banda (Equipo); recompensas de Xylem; reputación de campos de batalla y semanal en JcJ; bufos de mundo y tier de banda en Al llegar a 60; Revelación en Farmeo AoE.
+- [ ] **Build JcJ de ráfaga Arcano y Fuego** («Piro + Presencia mental»): Wowhead la propone como la de JcJ de Arcano y de Fuego; hoy solo hay builds de Escarcha. Decidir si se añade (familias C y D de `docs/pvp-research.md`).
+- [ ] **Conjunto de banda del Mago** (datos minados de Wowhead, provisionales): 2 piezas +1 % de golpe, 3 Contrahechizo −5 s, 4 +21 contra elementales, 5 mejora Descarga de Pirofrío. Añadirlo cuando abran las bandas, si se confirma.
+- [ ] Revelación: Blizzard no ha anunciado el cambio del 24 de noviembre; confirmarlo en el juego.
+
+#### Revisión del 2026-12-07
+
+- [x] Página «Preparación para banda» (`raid-prep`, en Guías): las tres builds de banda más etiquetadas para PvE en Talents Forever (Arcano y Fuego 32/16/3, Arcano profundo 38/10/3 y Fuego profundo 16/32/3, alineada con Wowhead), el conjunto de Arcano y de Fuego con su versión económica (`raid-bis.json`), T0.5, abalorios por banda, encantamientos y consumibles. Los de banda salen de Equipo y quedan aquí.
+- [ ] Al abrir las bandas (9 de diciembre): comparar las tres builds con los primeros registros, añadir el botín de Mago de cada banda, comprobar qué consumibles se acumulan y cómo se consiguen los frascos de Hyjal Summit.
 
 #### Pendiente de probar en el juego
 

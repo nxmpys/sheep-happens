@@ -1,0 +1,107 @@
+[
+  {
+    "id": "head",
+    "slot": { "es": "Cabeza", "en": "Head" },
+    "best": [{ "item": "spellweavers-turban", "source": { "es": "General Drakkisath · Cumbre de Roca Negra superior", "en": "General Drakkisath · Upper Blackrock Spire" } }],
+    "meanwhile": [{ "item": "crimson-felt-hat", "source": { "es": "Magistrado Barthilas · Stratholme", "en": "Magistrate Barthilas · Stratholme" } }]
+  },
+  {
+    "id": "neck",
+    "slot": { "es": "Cuello", "en": "Neck" },
+    "best": [{ "item": "nacreous-shell-necklace", "source": { "es": "Cañonero Jefe Willey · Stratholme", "en": "Cannon Master Willey · Stratholme" } }],
+    "meanwhile": [{ "item": "arcane-crystal-pendant", "source": { "es": "Misión de clase de Xylem (nivel 50)", "en": "Xylem class quest (level 50)" } }]
+  },
+  {
+    "id": "shoulders",
+    "slot": { "es": "Hombros", "en": "Shoulders" },
+    "best": [{ "item": "mantle-of-the-timbermaw", "source": { "es": "Sastrería · reputación con los Fauces de Madera", "en": "Tailoring · Timbermaw Hold reputation" } }],
+    "meanwhile": [{ "item": "burial-shawl", "source": { "es": "Jefes de Scholomance", "en": "Scholomance bosses" } }]
+  },
+  {
+    "id": "back",
+    "slot": { "es": "Espalda", "en": "Back" },
+    "best": [{ "item": "arcanoweave-cloak", "source": { "es": "Pix Xizzix · 75 reales", "en": "Pix Xizzix · 75 Reals" } }],
+    "meanwhile": [{ "item": "spritecaster-cape", "source": { "es": "Domador de jaurías Grebmar · Profundidades de Roca Negra", "en": "Houndmaster Grebmar · Blackrock Depths" } }]
+  },
+  {
+    "id": "chest",
+    "slot": { "es": "Pecho", "en": "Chest" },
+    "best": [{ "item": "robe-of-the-archmage", "source": { "es": "Sastrería", "en": "Tailoring" } }],
+    "meanwhile": [{ "item": "robes-of-dark-summons", "source": { "es": "Blackmaw Hold", "en": "Blackmaw Hold" } }]
+  },
+  {
+    "id": "wrist",
+    "slot": { "es": "Muñecas", "en": "Wrist" },
+    "best": [{ "item": "dryads-wrist-bindings", "source": { "es": "Garganta Grito de Guerra · Exaltado", "en": "Warsong Gulch · Exalted" } }],
+    "meanwhile": [{ "item": "sublime-wristguards", "source": { "es": "La Masacre Norte", "en": "Dire Maul North" } }]
+  },
+  {
+    "id": "hands",
+    "slot": { "es": "Manos", "en": "Hands" },
+    "best": [{ "item": "gloves-of-spell-mastery", "source": { "es": "Sastrería · se vende en la subasta", "en": "Tailoring · sold on the auction house" } }],
+    "meanwhile": [{ "item": "hands-of-power", "source": { "es": "Intendente Zigris · Cumbre de Roca Negra inferior", "en": "Quartermaster Zigris · Lower Blackrock Spire" } }]
+  },
+  {
+    "id": "waist",
+    "slot": { "es": "Cintura", "en": "Waist" },
+    "best": [{ "item": "belt-of-the-archmage", "source": { "es": "Sastrería · se vende en la subasta", "en": "Tailoring · sold on the auction house" } }],
+    "meanwhile": [
+      { "item": "magicians-cord", "source": { "es": "Pix Xizzix · 100 reales", "en": "Pix Xizzix · 100 Reals" } },
+      { "item": "banthok-sash", "source": { "es": "Ok'thor el Rompedor · Profundidades de Roca Negra", "en": "Ok'thor the Breaker · Blackrock Depths" } }
+    ]
+  },
+  {
+    "id": "legs",
+    "slot": { "es": "Piernas", "en": "Legs" },
+    "best": [
+      { "item": "sentinels-silk-leggings", "source": { "es": "Garganta Grito de Guerra · Exaltado", "en": "Warsong Gulch · Exalted" } },
+      { "item": "outriders-silk-leggings", "source": { "es": "Garganta Grito de Guerra · Exaltado", "en": "Warsong Gulch · Exalted" } }
+    ],
+    "meanwhile": [{ "item": "magisters-leggings", "source": { "es": "Barón Osahendido · Stratholme", "en": "Baron Rivendare · Stratholme" } }]
+  },
+  {
+    "id": "feet",
+    "slot": { "es": "Pies", "en": "Feet" },
+    "best": [{ "item": "kaysers-boots-of-precision", "source": { "es": "Maestro de guerra Voone · Cumbre de Roca Negra inferior", "en": "War Master Voone · Lower Blackrock Spire" } }],
+    "meanwhile": [{ "item": "dragonrider-boots", "source": { "es": "Desgarro Puño Negro · Cumbre de Roca Negra superior", "en": "Rend Blackhand · Upper Blackrock Spire" } }]
+  },
+  {
+    "id": "rings",
+    "slot": { "es": "Anillos", "en": "Rings" },
+    "best": [
+      { "item": "channelers-ring", "source": { "es": "Pix Xizzix · 75 reales", "en": "Pix Xizzix · 75 Reals" } },
+      { "item": "songstone-of-ironforge", "source": { "es": "Misión de la princesa · Profundidades de Roca Negra", "en": "Princess quest · Blackrock Depths" } },
+      { "item": "eye-of-orgrimmar", "source": { "es": "Misión de la princesa · Profundidades de Roca Negra", "en": "Princess quest · Blackrock Depths" } }
+    ],
+    "meanwhile": [{ "item": "jeremans-bauble", "source": { "es": "Misión del Monte Hyjal", "en": "Mount Hyjal quest" } }]
+  },
+  {
+    "id": "trinkets",
+    "slot": { "es": "Abalorios", "en": "Trinkets" },
+    "best": [
+      { "item": "draconic-infused-emblem", "source": { "es": "General Drakkisath · Cumbre de Roca Negra superior", "en": "General Drakkisath · Upper Blackrock Spire" } },
+      { "item": "eye-of-the-beast", "source": { "es": "Misión de la Cumbre de Roca Negra superior", "en": "Upper Blackrock Spire quest" } },
+      { "item": "weakness-analyzer", "source": { "es": "Pix Xizzix · 125 reales", "en": "Pix Xizzix · 125 Reals" } }
+    ],
+    "meanwhile": [{ "item": "highborne-research-tablet", "source": { "es": "Misión de Azshara", "en": "Azshara quest" } }]
+  },
+  {
+    "id": "weapon",
+    "slot": { "es": "Arma", "en": "Weapon" },
+    "best": [
+      { "item": "headmasters-charge", "source": { "es": "Maestro oscuro Gandling · Scholomance", "en": "Darkmaster Gandling · Scholomance" } },
+      { "item": "lord-valthalaks-staff-of-command", "source": { "es": "Lord Valthalak · Cumbre de Roca Negra superior", "en": "Lord Valthalak · Upper Blackrock Spire" } },
+      { "item": "elemental-mage-staff", "source": { "es": "Botín de mundo · el mejor para Fuego", "en": "World drop · the best for Fire" } }
+    ],
+    "meanwhile": [
+      { "item": "whiteout-staff", "source": { "es": "Valle de Alterac · Reverenciado", "en": "Alterac Valley · Revered" } },
+      { "item": "crackling-staff", "source": { "es": "Valle de Alterac · Reverenciado", "en": "Alterac Valley · Revered" } }
+    ]
+  },
+  {
+    "id": "wand",
+    "slot": { "es": "Varita", "en": "Wand" },
+    "best": [{ "item": "bonecreeper-stylus", "source": { "es": "Maestro oscuro Gandling · Scholomance", "en": "Darkmaster Gandling · Scholomance" } }],
+    "meanwhile": [{ "item": "brilliant-wand", "source": { "es": "Encantamiento", "en": "Enchanting" } }]
+  }
+]

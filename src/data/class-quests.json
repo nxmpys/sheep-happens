@@ -313,14 +313,14 @@
         "en": "Kill Morphaz in the Temple of Atal'Hakkar and bring the Arcane Shard to Xylem."
       }
     ],
-    "rewards": [],
-    "rewardText": {
-      "es": "Recompensas sin confirmar en Forever",
-      "en": "Rewards not confirmed in Forever"
-    },
+    "rewards": [
+      "glacial-spike",
+      "arcane-crystal-pendant",
+      "fire-ruby"
+    ],
     "verdict": {
-      "es": "Las recompensas de Classic (una pieza a elegir por escuela) no están en los datos de Forever: no la hagas solo por ellas hasta que se confirmen tras el lanzamiento.",
-      "en": "The Classic rewards (one item per school) are not in the Forever data: do not do it just for them until they are confirmed after launch."
+      "es": "Merece la pena: la Punta glacial (+60 al daño de hechizos) es arma hasta las mazmorras de 60, y el colgante sirve hasta Stratholme. El Rubí de fuego solo compensa si usas Custodia de Fuego a menudo. Morphaz está al fondo del Templo Sumergido: llévala activa.",
+      "en": "Worth it: Glacial Spike (+60 spell damage) is your weapon until the level 60 dungeons, and the pendant lasts until Stratholme. Fire Ruby only pays off if you use Fire Ward often. Morphaz is deep in the Sunken Temple: bring the quest along."
     },
     "quests": [
       8250,
@@ -328,7 +328,7 @@
       8252,
       8253
     ],
-    "status": "pending",
+    "status": "reported",
     "sources": [
       "wowhead-forever-database",
       "foreverdb-mage-quests"

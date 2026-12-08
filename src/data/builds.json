@@ -2194,6 +2194,472 @@
     "updated": "2026-11-23"
   },
   {
+    "id": "raid-arcane-fire",
+    "name": {
+      "es": "Arcano y Fuego de banda",
+      "en": "Arcane Fire raid"
+    },
+    "slug": {
+      "es": "arcano-fuego",
+      "en": "arcane-fire"
+    },
+    "uses": [
+      "raid"
+    ],
+    "focus": "single-target",
+    "recommendedFor": [],
+    "discouragedFor": [],
+    "spec": "arcane",
+    "hybridWith": "fire",
+    "icon": "ability_mage_netherwindpresence",
+    "tagline": {
+      "es": "Explosión Arcana cargada, Tromba de misiles y Piroexplosiones rápidas con Calentamiento. La build de Arcano de banda más planeada.",
+      "en": "Stacked Arcane Blast, Missile Barrage and fast Pyroblasts with Heating Up. The most planned Arcane raid build."
+    },
+    "intro": [
+      {
+        "es": "La que propone la guía de Arcano de Wowhead y la más etiquetada para PvE en Talents Forever junto a Arcano profundo. Explosión de Fuego carga Calentamiento para Piroexplosiones de 1,5 s, y Explosión Arcana, Tromba de misiles y Cólera Arcana llenan el resto. Teórica hasta que abran las bandas.",
+        "en": "The one Wowhead’s Arcane guide puts forward and, with Deep Arcane, the most tagged for PvE on Talents Forever. Fire Blast builds Heating Up for 1.5 s Pyroblasts, and Arcane Blast, Missile Barrage and Arcane Wrath fill the rest. Theory until raids open."
+      }
+    ],
+    "level": 60,
+    "legacyTalented": 0,
+    "points": {
+      "improved-channeling": 5,
+      "arcane-subtlety": 2,
+      "arcane-concentration": 5,
+      "missile-barrage": 2,
+      "arcane-impact": 3,
+      "arcane-blast": 1,
+      "arcane-meditation": 3,
+      "arcane-wrath": 1,
+      "presence-of-mind": 1,
+      "arcane-mind": 5,
+      "arcane-instability": 3,
+      "arcane-power": 1,
+      "incineration": 5,
+      "improved-fireball": 2,
+      "ignite": 5,
+      "pyroblast": 1,
+      "wake-of-fire": 2,
+      "heating-up": 1,
+      "elemental-precision": 3
+    },
+    "upside": {
+      "es": "El mayor daño de Arcano y ráfagas con Poder Arcano",
+      "en": "Arcane’s highest damage and bursts with Arcane Power"
+    },
+    "downside": {
+      "es": "La rotación más exigente: cargas de Calentamiento y de Explosión Arcana a la vez",
+      "en": "The most demanding rotation: Heating Up and Arcane Blast stacks at the same time"
+    },
+    "keyTalents": [
+      "heating-up",
+      "arcane-blast",
+      "missile-barrage",
+      "arcane-wrath",
+      "arcane-power"
+    ],
+    "summary": {
+      "es": "Build de banda de nivel 60 con 32 puntos en Arcano, 16 en Fuego y 3 en Escarcha: Explosión Arcana, Tromba de misiles, Cólera Arcana y Poder Arcano, con Calentamiento, Ignición y Piroexplosión.",
+      "en": "Level 60 raid build with 32 points in Arcane, 16 in Fire and 3 in Frost: Arcane Blast, Missile Barrage, Arcane Wrath and Arcane Power, with Heating Up, Ignite and Pyroblast."
+    },
+    "reasons": [
+      {
+        "talents": [
+          "heating-up",
+          "pyroblast",
+          "wake-of-fire",
+          "ignite"
+        ],
+        "text": {
+          "es": "Explosión de Fuego da una carga extra de Calentamiento, se recarga 2 s antes y llega 15 m más lejos; con 3 cargas, Piroexplosión sale un 75 % más rápida. Ignición quema un 40 % más del daño de cada crítico de Fuego.",
+          "en": "Fire Blast gives an extra Heating Up stack, recharges 2 s sooner and reaches 15 yards further; at 3 stacks, Pyroblast casts 75% faster. Ignite burns for an extra 40% of each Fire crit."
+        }
+      },
+      {
+        "talents": [
+          "arcane-blast",
+          "arcane-wrath",
+          "presence-of-mind"
+        ],
+        "text": {
+          "es": "Cada Explosión Arcana te da un 12 % de tu Intelecto como daño de hechizos, hasta 4 veces, y encarece la siguiente un 100 %. Cólera Arcana gana un 5 % de tu maná máximo como daño de hechizos, y Presencia mental la hace instantánea.",
+          "en": "Each Arcane Blast gives you 12% of your Intellect as spell damage, up to 4 times, and makes the next one cost 100% more. Arcane Wrath gains 5% of your maximum mana as spell damage, and Presence of Mind makes it instant."
+        }
+      },
+      {
+        "talents": [
+          "missile-barrage",
+          "arcane-concentration",
+          "arcane-meditation"
+        ],
+        "text": {
+          "es": "Tromba de misiles salta un 40 % de las veces con Explosión Arcana: Misiles Arcanos gratis y en la mitad de tiempo. Concentración Arcana deja gratis un hechizo un 10 % de las veces, y Meditación Arcana mantiene la mitad de tu regeneración mientras lanzas.",
+          "en": "Missile Barrage triggers 40% of the time with Arcane Blast: free Arcane Missiles in half the time. Arcane Concentration makes a spell free 10% of the time, and Arcane Meditation keeps half your regeneration while you cast."
+        }
+      },
+      {
+        "talents": [
+          "arcane-impact",
+          "arcane-mind",
+          "arcane-instability",
+          "arcane-power"
+        ],
+        "text": {
+          "es": "Daño Arcano: un 6 % de crítico Arcano, un 10 % más de Intelecto con el doble de bonificación al crítico Arcano y un 3 % más de daño y de crítico. Poder Arcano: un 30 % más de daño durante 15 s por un 30 % más de maná.",
+          "en": "Arcane damage: 6% Arcane crit, 10% more Intellect with double the Arcane crit bonus and 3% more damage and crit. Arcane Power: 30% more damage for 15 s at 30% more mana."
+        }
+      },
+      {
+        "talents": [
+          "incineration",
+          "improved-fireball"
+        ],
+        "text": {
+          "es": "Incineración da un 10 % más de crítico a Explosión Arcana y a Explosión de Fuego, y Acelerante 2/5 quita 0,2 s a Cólera Arcana.",
+          "en": "Incineration gives Arcane Blast and Fire Blast 10% more crit, and Accelerant 2/5 takes 0.2 s off Arcane Wrath."
+        }
+      },
+      {
+        "talents": [
+          "improved-channeling",
+          "arcane-subtlety",
+          "elemental-precision"
+        ],
+        "text": {
+          "es": "Canalización mejorada 5/5: los golpes no retrasan tus Misiles Arcanos y solo un 30 % de las veces tu Explosión Arcana o tu Cólera Arcana. Sutileza Arcana quita 15 de resistencia contra todos tus hechizos y un 30 % de amenaza Arcana; Precisión, un 6 % de golpe.",
+          "en": "Improved Channeling 5/5: hits never push back your Arcane Missiles and only 30% of the time your Arcane Blast or Arcane Wrath. Arcane Subtlety removes 15 resistance against all your spells and 30% of your Arcane threat; Precision gives 6% hit."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "es": "Empieza la ráfaga tras los primeros golpes del tanque: Poder Arcano con 4 cargas de Explosión Arcana genera mucha amenaza.",
+        "en": "Start your burst after the tank’s first hits: Arcane Power at 4 Arcane Blast stacks causes a lot of threat."
+      },
+      {
+        "es": "En peleas de más de 3 minutos, una Bola de Fuego de rango 1 cuando no haya nada listo ahorra maná y puede activar Tromba de misiles.",
+        "en": "In fights over 3 minutes, a rank 1 Fireball when nothing is ready saves mana and can trigger Missile Barrage."
+      },
+      {
+        "es": "Gasta Lanzamiento libre en Explosión Arcana: con cargas es tu hechizo más caro.",
+        "en": "Spend Clearcasting on Arcane Blast: with stacks it is your most expensive spell."
+      },
+      {
+        "es": "Armadura de mago: el tanque recibe los golpes, la de hielo no aporta nada y la de mago mantiene un 50 % de tu regeneración de maná mientras lanzas.",
+        "en": "Mage Armor: the tank takes the hits, Ice Armor adds nothing and Mage Armor keeps 50% of your mana regeneration while you cast."
+      }
+    ],
+    "playstyle": [
+      {
+        "es": "Piroexplosión con 3 cargas de Calentamiento.",
+        "en": "Pyroblast at 3 Heating Up stacks."
+      },
+      {
+        "es": "Explosión de Fuego cuando esté lista.",
+        "en": "Fire Blast whenever it is ready."
+      },
+      {
+        "es": "Misiles Arcanos si salta Tromba de misiles.",
+        "en": "Arcane Missiles when Missile Barrage triggers."
+      },
+      {
+        "es": "Explosión Arcana hasta 4 cargas; si no, Cólera Arcana cuando esté lista.",
+        "en": "Arcane Blast up to 4 stacks; otherwise Arcane Wrath when it is ready."
+      }
+    ],
+    "cooldowns": [
+      {
+        "es": "Poder Arcano con 4 cargas de Explosión Arcana.",
+        "en": "Arcane Power at 4 Arcane Blast stacks."
+      },
+      {
+        "es": "Presencia mental en una Piroexplosión sin Calentamiento o en Cólera Arcana.",
+        "en": "Presence of Mind on a Pyroblast without Heating Up or on Arcane Wrath."
+      },
+      {
+        "es": "Evocación cuando te quede poco maná; córtala si el jefe va a morir antes.",
+        "en": "Evocation when you are low on mana; cut it short if the boss will die sooner."
+      }
+    ],
+    "itemIds": [],
+    "items": [
+      {
+        "es": "El conjunto antes de las bandas, los encantamientos y los consumibles están en la guía Preparación para banda.",
+        "en": "The set before the raids, the enchants and the consumables are in the Raid preparation guide."
+      }
+    ],
+    "stats": [
+      {
+        "es": "Golpe primero, hasta donde dé el equipo: el tope contra jefes es un 17 % y con lo mejor de antes de las bandas te quedas por debajo.",
+        "en": "Hit first, as far as your gear allows: the cap against bosses is 17% and the best gear before the raids leaves you below it."
+      },
+      {
+        "es": "Intelecto: cada carga de Explosión Arcana suma un 12 % de tu Intelecto como daño de hechizos.",
+        "en": "Intellect: each Arcane Blast stack adds 12% of your Intellect as spell damage."
+      },
+      {
+        "es": "Daño de hechizos y crítico: el crítico alimenta Calentamiento e Ignición.",
+        "en": "Spell damage and crit: crit feeds Heating Up and Ignite."
+      }
+    ],
+    "variants": [
+      {
+        "name": {
+          "es": "Con Acelerante 5/5",
+          "en": "With Accelerant 5/5"
+        },
+        "text": {
+          "es": "La segunda versión más planeada: Acelerante 5/5 quita 0,5 s a Cólera Arcana, a cambio de Explosión de Fuego mejorada y un punto de Incineración. Explosión de Fuego pierde 15 m de alcance y se recarga 2 s más tarde.",
+          "en": "The second most planned version: Accelerant 5/5 takes 0.5 s off Arcane Wrath, in exchange for Improved Fire Blast and one Incineration point. Fire Blast loses 15 yards of range and recharges 2 s later."
+        },
+        "remove": {
+          "wake-of-fire": 2,
+          "incineration": 1
+        },
+        "add": {
+          "improved-fireball": 3
+        }
+      }
+    ],
+    "page": "raid-prep",
+    "status": "analysis",
+    "gameVersion": "forever-launch-2026-11",
+    "sources": [
+      "wowhead-mage-arcane-talents",
+      "wowhead-mage-arcane-guide",
+      "talentsforever-mage-builds"
+    ],
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "raid-arcane",
+    "name": {
+      "es": "Arcano profundo",
+      "en": "Deep Arcane"
+    },
+    "slug": {
+      "es": "arcano",
+      "en": "arcane"
+    },
+    "uses": [
+      "raid"
+    ],
+    "focus": "single-target",
+    "recommendedFor": [],
+    "discouragedFor": [],
+    "spec": "arcane",
+    "icon": "spell_nature_lightning",
+    "tagline": {
+      "es": "Solo hechizos Arcanos: Tromba de misiles, Cólera Arcana y Explosión Arcana. La rotación más sencilla.",
+      "en": "Arcane spells only: Missile Barrage, Arcane Wrath and Arcane Blast. The simplest rotation."
+    },
+    "intro": [
+      {
+        "es": "La build de PvE más etiquetada en Talents Forever. No usa Fuego y tiene la rotación más sencilla, pero según Wowhead rinde menos que Arcano y Fuego y gasta más maná. Wowhead la proponía para jefes inmunes al Fuego, pero Blizzard ha dicho que ningún jefe de las bandas de lanzamiento tendrá inmunidades de daño. Teórica hasta que abran las bandas.",
+        "en": "The most tagged PvE build on Talents Forever. It uses no Fire and has the simplest rotation, but Wowhead finds it deals less than Arcane Fire and spends more mana. Wowhead suggested it for Fire-immune bosses, but Blizzard has said no boss in the launch raids will have damage immunities. Theory until raids open."
+      }
+    ],
+    "level": 60,
+    "legacyTalented": 0,
+    "points": {
+      "improved-channeling": 5,
+      "arcane-subtlety": 2,
+      "magic-absorption": 2,
+      "arcane-concentration": 5,
+      "missile-barrage": 2,
+      "arcane-geometry": 2,
+      "arcane-impact": 3,
+      "arcane-blast": 1,
+      "arcane-shielding": 2,
+      "arcane-meditation": 3,
+      "arcane-wrath": 1,
+      "presence-of-mind": 1,
+      "arcane-mind": 5,
+      "arcane-instability": 3,
+      "arcane-power": 1,
+      "incineration": 5,
+      "improved-fireball": 5,
+      "elemental-precision": 3
+    },
+    "upside": {
+      "es": "La rotación más simple: solo hechizos Arcanos",
+      "en": "The simplest rotation: Arcane spells only"
+    },
+    "downside": {
+      "es": "Menos daño y más gasto de maná que Arcano y Fuego",
+      "en": "Less damage and more mana spent than Arcane Fire"
+    },
+    "keyTalents": [
+      "arcane-blast",
+      "arcane-wrath",
+      "missile-barrage",
+      "arcane-power",
+      "arcane-mind"
+    ],
+    "summary": {
+      "es": "Build de banda de nivel 60 con 38 puntos en Arcano, 10 en Fuego y 3 en Escarcha: Explosión Arcana, Cólera Arcana, Tromba de misiles y Poder Arcano, con resistencias de sobra.",
+      "en": "Level 60 raid build with 38 points in Arcane, 10 in Fire and 3 in Frost: Arcane Blast, Arcane Wrath, Missile Barrage and Arcane Power, with spare resistances."
+    },
+    "reasons": [
+      {
+        "talents": [
+          "arcane-blast",
+          "arcane-wrath",
+          "presence-of-mind"
+        ],
+        "text": {
+          "es": "Cada Explosión Arcana te da un 12 % de tu Intelecto como daño de hechizos, hasta 4 veces, y encarece la siguiente un 100 %. Cólera Arcana gana un 5 % de tu maná máximo como daño de hechizos, y Presencia mental la hace instantánea.",
+          "en": "Each Arcane Blast gives you 12% of your Intellect as spell damage, up to 4 times, and makes the next one cost 100% more. Arcane Wrath gains 5% of your maximum mana as spell damage, and Presence of Mind makes it instant."
+        }
+      },
+      {
+        "talents": [
+          "missile-barrage",
+          "arcane-concentration",
+          "arcane-meditation"
+        ],
+        "text": {
+          "es": "Tromba de misiles salta un 40 % de las veces con Explosión Arcana: Misiles Arcanos gratis y en la mitad de tiempo. Concentración Arcana deja gratis un hechizo un 10 % de las veces, y Meditación Arcana mantiene la mitad de tu regeneración mientras lanzas.",
+          "en": "Missile Barrage triggers 40% of the time with Arcane Blast: free Arcane Missiles in half the time. Arcane Concentration makes a spell free 10% of the time, and Arcane Meditation keeps half your regeneration while you cast."
+        }
+      },
+      {
+        "talents": [
+          "arcane-impact",
+          "arcane-mind",
+          "arcane-instability",
+          "arcane-power"
+        ],
+        "text": {
+          "es": "Daño Arcano: un 6 % de crítico Arcano, un 10 % más de Intelecto con el doble de bonificación al crítico Arcano y un 3 % más de daño y de crítico. Poder Arcano: un 30 % más de daño durante 15 s por un 30 % más de maná.",
+          "en": "Arcane damage: 6% Arcane crit, 10% more Intellect with double the Arcane crit bonus and 3% more damage and crit. Arcane Power: 30% more damage for 15 s at 30% more mana."
+        }
+      },
+      {
+        "talents": [
+          "incineration",
+          "improved-fireball"
+        ],
+        "text": {
+          "es": "Los 10 puntos de Fuego: Incineración da un 10 % más de crítico a Explosión Arcana, y Acelerante quita 0,5 s a Cólera Arcana.",
+          "en": "The 10 Fire points: Incineration gives Arcane Blast 10% more crit, and Accelerant takes 0.5 s off Arcane Wrath."
+        }
+      },
+      {
+        "talents": [
+          "magic-absorption",
+          "arcane-shielding",
+          "arcane-geometry"
+        ],
+        "text": {
+          "es": "Absorción mágica: 10 de todas las resistencias y un 2 % de tu maná cada vez que resistes un hechizo entero. Protección Arcana sube un 50 % las resistencias de Armadura de mago, y Geometría Arcana da 6 m más de alcance Arcano.",
+          "en": "Magic Absorption: 10 to all resistances and 2% of your mana whenever you fully resist a spell. Arcane Shielding raises Mage Armor’s resistances by 50%, and Arcane Geometry gives 6 more yards of Arcane range."
+        }
+      },
+      {
+        "talents": [
+          "improved-channeling",
+          "arcane-subtlety",
+          "elemental-precision"
+        ],
+        "text": {
+          "es": "Canalización mejorada 5/5: los golpes no retrasan tus Misiles Arcanos y solo un 30 % de las veces tu Explosión Arcana o tu Cólera Arcana. Sutileza Arcana quita 15 de resistencia contra todos tus hechizos y un 30 % de amenaza Arcana; Precisión, un 6 % de golpe.",
+          "en": "Improved Channeling 5/5: hits never push back your Arcane Missiles and only 30% of the time your Arcane Blast or Arcane Wrath. Arcane Subtlety removes 15 resistance against all your spells and 30% of your Arcane threat; Precision gives 6% hit."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "es": "Gasta mucho maná: lleva gemas de maná, pociones y Runas oscuras, y no esperes a vaciarte para usar la primera.",
+        "en": "It spends a lot of mana: bring mana gems, potions and Dark Runes, and do not wait until you are empty to use the first."
+      },
+      {
+        "es": "Empieza la ráfaga tras los primeros golpes del tanque: Poder Arcano con 4 cargas de Explosión Arcana genera mucha amenaza.",
+        "en": "Start your burst after the tank’s first hits: Arcane Power at 4 Arcane Blast stacks causes a lot of threat."
+      },
+      {
+        "es": "Con Protección Arcana, Armadura de mago da un 50 % más de resistencias: la de mago sigue siendo tu armadura de banda.",
+        "en": "With Arcane Shielding, Mage Armor gives 50% more resistances: Mage Armor stays your raid armor."
+      }
+    ],
+    "playstyle": [
+      {
+        "es": "Misiles Arcanos si salta Tromba de misiles.",
+        "en": "Arcane Missiles when Missile Barrage triggers."
+      },
+      {
+        "es": "Cólera Arcana cuando esté lista.",
+        "en": "Arcane Wrath whenever it is ready."
+      },
+      {
+        "es": "Explosión Arcana en cualquier otro caso.",
+        "en": "Arcane Blast in any other case."
+      }
+    ],
+    "cooldowns": [
+      {
+        "es": "Al empezar: Cólera Arcana, Explosión Arcana hasta 4 cargas y entonces Poder Arcano.",
+        "en": "On the pull: Arcane Wrath, Arcane Blast up to 4 stacks, then Arcane Power."
+      },
+      {
+        "es": "Evocación cuando te quede poco maná; córtala si el jefe va a morir antes.",
+        "en": "Evocation when you are low on mana; cut it short if the boss will die sooner."
+      }
+    ],
+    "itemIds": [],
+    "items": [
+      {
+        "es": "El conjunto antes de las bandas, los encantamientos y los consumibles están en la guía Preparación para banda.",
+        "en": "The set before the raids, the enchants and the consumables are in the Raid preparation guide."
+      }
+    ],
+    "stats": [
+      {
+        "es": "Golpe primero, hasta donde dé el equipo: el tope contra jefes es un 17 % y con lo mejor de antes de las bandas te quedas por debajo.",
+        "en": "Hit first, as far as your gear allows: the cap against bosses is 17% and the best gear before the raids leaves you below it."
+      },
+      {
+        "es": "Intelecto: cada carga de Explosión Arcana suma un 12 % de tu Intelecto como daño de hechizos, y Mente Arcana lo sube un 10 %.",
+        "en": "Intellect: each Arcane Blast stack adds 12% of your Intellect as spell damage, and Arcane Mind raises it by 10%."
+      },
+      {
+        "es": "Daño de hechizos, y después crítico.",
+        "en": "Spell damage, then crit."
+      }
+    ],
+    "variants": [
+      {
+        "name": {
+          "es": "La de Wowhead",
+          "en": "Wowhead’s"
+        },
+        "text": {
+          "es": "Wowhead deja 6 puntos libres en su Arcano puro: en vez de Absorción mágica y Protección Arcana, Fogonazo mejorado 3/3 para el área contra la basura y Contrahechizo mejorado, que silencia 2 s.",
+          "en": "Wowhead leaves 6 free points in its pure Arcane: instead of Magic Absorption and Arcane Shielding, Improved Flamestrike 3/3 for AoE on trash and Improved Counterspell, which silences for 2 s."
+        },
+        "remove": {
+          "magic-absorption": 2,
+          "arcane-shielding": 2
+        },
+        "add": {
+          "improved-flamestrike": 3,
+          "improved-counterspell": 1
+        }
+      }
+    ],
+    "page": "raid-prep",
+    "status": "analysis",
+    "gameVersion": "forever-launch-2026-11",
+    "sources": [
+      "talentsforever-mage-builds",
+      "wowhead-mage-arcane-talents",
+      "wowhead-mage-arcane-guide"
+    ],
+    "updated": "2026-12-07"
+  },
+  {
     "id": "raid-fire",
     "name": {
       "es": "Fuego profundo",
@@ -2214,25 +2680,24 @@
     "spec": "fire",
     "icon": "spell_fire_fireball02",
     "tagline": {
-      "es": "Bola de Fuego, Chamuscar mejorado e Ignición para peleas largas, con Meditación Arcana para el maná. Teórica hasta que abran las bandas.",
-      "en": "Fireball, Improved Scorch and Ignite for long fights, with Arcane Meditation for mana. Theory until raids open."
+      "es": "Bola de Fuego, Chamuscar mejorado, Ignición y Combustión para peleas largas. La build de Fuego de banda más planeada.",
+      "en": "Fireball, Improved Scorch, Ignite and Combustion for long fights. The most planned Fire raid build."
     },
     "intro": [
       {
-        "es": "Las bandas abren el 9 de diciembre: esta build es teórica. Bola de Fuego de relleno, 5 cargas de Chamuscar mejorado en el jefe e Ignición con cada crítico, y Maestro de los elementos y Meditación Arcana para el maná. Forever Hub pone a Fuego en el tier A de daño en banda, a partir de simulaciones.",
-        "en": "Raids open on 9 December: this build is theory. Fireball as filler, 5 Improved Scorch stacks on the boss and Ignite on every crit, with Master of Elements and Arcane Meditation for mana. Forever Hub puts Fire in tier A of raid damage, based on simulations."
+        "es": "La de la guía de Fuego de Wowhead y la de Fuego más etiquetada para PvE en Talents Forever. Bola de Fuego de relleno, 5 cargas de Chamuscar mejorado en el jefe, Ignición con cada crítico y Combustión para abrir. Teórica hasta que abran las bandas.",
+        "en": "The one in Wowhead’s Fire guide and the most tagged Fire build for PvE on Talents Forever. Fireball as filler, 5 Improved Scorch stacks on the boss, Ignite on every crit and Combustion to open. Theory until raids open."
       }
     ],
     "level": 60,
     "legacyTalented": 0,
     "points": {
-      "wand-specialization": 2,
-      "arcane-resilience": 3,
+      "improved-channeling": 5,
       "arcane-subtlety": 2,
-      "arcane-blast": 1,
       "arcane-concentration": 5,
       "missile-barrage": 2,
-      "arcane-meditation": 3,
+      "arcane-blast": 1,
+      "arcane-meditation": 1,
       "incineration": 5,
       "improved-fireball": 5,
       "ignite": 5,
@@ -2242,7 +2707,8 @@
       "heating-up": 1,
       "master-of-elements": 3,
       "critical-mass": 3,
-      "fire-power": 2,
+      "fire-power": 3,
+      "combustion": 1,
       "elemental-precision": 3
     },
     "upside": {
@@ -2257,12 +2723,12 @@
       "ignite",
       "improved-scorch",
       "heating-up",
-      "master-of-elements",
-      "arcane-meditation"
+      "combustion",
+      "master-of-elements"
     ],
     "summary": {
-      "es": "Build de banda de nivel 60 con 30 puntos en Fuego, 18 en Arcano y 3 en Escarcha: Ignición, Chamuscar mejorado, Calentamiento y Maestro de los elementos, con Meditación Arcana y Precisión 3/3. Teórica hasta el 9 de diciembre.",
-      "en": "Level 60 raid build with 30 points in Fire, 18 in Arcane and 3 in Frost: Ignite, Improved Scorch, Heating Up and Master of Elements, with Arcane Meditation and Precision 3/3. Theory until 9 December."
+      "es": "Build de banda de nivel 60 con 32 puntos en Fuego, 16 en Arcano y 3 en Escarcha: Ignición, Chamuscar mejorado, Calentamiento, Maestro de los elementos y Combustión, con Precisión 3/3. Teórica hasta el 9 de diciembre.",
+      "en": "Level 60 raid build with 32 points in Fire, 16 in Arcane and 3 in Frost: Ignite, Improved Scorch, Heating Up, Master of Elements and Combustion, with Precision 3/3. Theory until 9 December."
     },
     "reasons": [
       {
@@ -2305,35 +2771,37 @@
           "missile-barrage"
         ],
         "text": {
-          "es": "Maná: cada crítico de Fuego te devuelve un 30 % de su coste base, Meditación Arcana mantiene la mitad de tu regeneración mientras lanzas y Concentración Arcana deja gratis un hechizo un 10 % de las veces. Tromba de misiles da Misiles Arcanos gratis un 20 % de las veces que lanzas Bola de Fuego.",
-          "en": "Mana: each Fire crit refunds 30% of its base cost, Arcane Meditation keeps half your regeneration while you cast and Arcane Concentration makes a spell free 10% of the time. Missile Barrage gives free Arcane Missiles 20% of the times you cast Fireball."
+          "es": "Maná: cada crítico de Fuego te devuelve un 30 % de su coste base, Concentración Arcana deja gratis un hechizo un 10 % de las veces y Meditación Arcana 1/3 mantiene un 17 % de tu regeneración mientras lanzas. Tromba de misiles da Misiles Arcanos gratis un 20 % de las veces que lanzas Bola de Fuego.",
+          "en": "Mana: each Fire crit refunds 30% of its base cost, Arcane Concentration makes a spell free 10% of the time and Arcane Meditation 1/3 keeps 17% of your regeneration while you cast. Missile Barrage gives free Arcane Missiles 20% of the times you cast Fireball."
         }
       },
       {
         "talents": [
-          "fire-power"
+          "fire-power",
+          "combustion"
         ],
         "text": {
-          "es": "Un 2 % más de daño de Fuego por cada efecto de Fuego tuyo en el objetivo, hasta un 8 %: Ignición y Piroexplosión cuentan.",
-          "en": "2% more Fire damage per Fire effect of yours on the target, up to 8%: Ignite and Pyroblast count."
+          "es": "Un 3 % más de daño de Fuego por cada efecto de Fuego tuyo en el objetivo, hasta un 12 %: Ignición y Piroexplosión cuentan. Combustión suma un 10 % de crítico de Fuego con cada golpe hasta que consigues 3 críticos.",
+          "en": "3% more Fire damage per Fire effect of yours on the target, up to 12%: Ignite and Pyroblast count. Combustion adds 10% Fire crit with each hit until you land 3 crits."
         }
       },
       {
         "talents": [
           "elemental-precision",
           "arcane-subtlety",
+          "improved-channeling",
           "arcane-blast"
         ],
         "text": {
-          "es": "Precisión 3/3: un 6 % de golpe, lo primero en banda. Sutileza Arcana quita 15 de resistencia contra todos tus hechizos, y Explosión Arcana completa los 15 de Arcano que pide Meditación Arcana.",
-          "en": "Precision 3/3: 6% hit, the first thing in a raid. Arcane Subtlety removes 15 resistance against all your spells, and Arcane Blast completes the 15 Arcane points Arcane Meditation needs."
+          "es": "Precisión 3/3: un 6 % de golpe, lo primero en banda. Sutileza Arcana quita 15 de resistencia contra todos tus hechizos; Canalización mejorada y Explosión Arcana completan los 15 de Arcano que pide Meditación Arcana.",
+          "en": "Precision 3/3: 6% hit, the first thing in a raid. Arcane Subtlety removes 15 resistance against all your spells; Improved Channeling and Arcane Blast complete the 15 Arcane points Arcane Meditation needs."
         }
       }
     ],
     "tips": [
       {
-        "es": "Golpe antes que crítico: un hechizo que falla no hace daño ni activa Ignición.",
-        "en": "Hit before crit: a spell that misses deals no damage and triggers no Ignite."
+        "es": "Con el Bastón de mago elemental ya no lanzas Misiles Arcanos: los 2 puntos de Tromba de misiles pueden ir a Alma ardiente (menos amenaza) o a Ola explosiva.",
+        "en": "With the Elemental Mage Staff you no longer cast Arcane Missiles: the 2 Missile Barrage points can go to Burning Soul (less threat) or to Blast Wave."
       },
       {
         "es": "Armadura de mago: el tanque recibe los golpes, la de hielo no aporta nada y la de mago mantiene un 50 % de tu regeneración de maná mientras lanzas.",
@@ -2368,6 +2836,10 @@
     ],
     "cooldowns": [
       {
+        "es": "Combustión al empezar, con las 5 cargas de Chamuscar ya puestas.",
+        "en": "Combustion on the pull, once your 5 Scorch stacks are up."
+      },
+      {
         "es": "Evocación cuando te quede poco maná, mejor en un momento en que el jefe no te obligue a moverte.",
         "en": "Evocation when you are low on mana, ideally when the boss does not make you move."
       }
@@ -2375,14 +2847,14 @@
     "itemIds": [],
     "items": [
       {
-        "es": "Aún no hay datos fiables de equipo de banda de Forever.",
-        "en": "There is no reliable Forever raid gear data yet."
+        "es": "El conjunto antes de las bandas, los encantamientos y los consumibles están en la guía Preparación para banda.",
+        "en": "The set before the raids, the enchants and the consumables are in the Raid preparation guide."
       }
     ],
     "stats": [
       {
-        "es": "Golpe: hasta no fallar contra el jefe. El tope contra jefes de banda de Forever aún no se conoce.",
-        "en": "Hit: until you stop missing the boss. The cap against Forever raid bosses is not known yet."
+        "es": "Golpe primero, hasta donde dé el equipo: el tope contra jefes es un 17 % y con lo mejor de antes de las bandas te quedas por debajo.",
+        "en": "Hit first, as far as your gear allows: the cap against bosses is 17% and the best gear before the raids leaves you below it."
       },
       {
         "es": "Daño de hechizos: es lo que más encontrarás y lo que más se nota.",
@@ -2396,28 +2868,32 @@
     "variants": [
       {
         "name": {
-          "es": "Con Combustión",
-          "en": "With Combustion"
+          "es": "Más maná",
+          "en": "More mana"
         },
         "text": {
-          "es": "Cuando tu equipo te dé el golpe que falta: el tercer punto de Precisión pasa a Combustión, que suma un 10 % de crítico de Fuego por cada golpe hasta conseguir 3 críticos. Los 51 puntos no dan para Combustión, Meditación Arcana y Precisión 3/3 a la vez.",
-          "en": "Once your gear gives you the missing hit: the third Precision point goes to Combustion, which adds 10% Fire crit per hit until you land 3 crits. The 51 points do not cover Combustion, Arcane Meditation and Precision 3/3 at once."
+          "es": "Si te quedas sin maná en peleas largas: Combustión y el tercer punto de Poder de Fuego pasan a Meditación Arcana 3/3, que mantiene la mitad de tu regeneración mientras lanzas.",
+          "en": "If you run out of mana in long fights: Combustion and the third Fire Power point go to Arcane Meditation 3/3, which keeps half your regeneration while you cast."
         },
         "remove": {
-          "elemental-precision": 1
+          "combustion": 1,
+          "fire-power": 1
         },
         "add": {
-          "combustion": 1
+          "arcane-meditation": 2
         }
       }
     ],
     "status": "analysis",
     "gameVersion": "forever-launch-2026-11",
     "sources": [
+      "wowhead-mage-fire-talents",
+      "talentsforever-mage-builds",
       "forever-hub-tier-list",
       "wowhead-forever-talent-calc"
     ],
-    "updated": "2026-11-23"
+    "updated": "2026-12-07",
+    "page": "raid-prep"
   },
   {
     "id": "pvp-frost-counterspell",

@@ -321,6 +321,43 @@
     }
   },
   {
+    "id": "warcrafttavern-raid-immunities",
+    "title": "No Launch Raid Bosses Will Have Damage Immunities in WoW Forever",
+    "publisher": "Warcraft Tavern",
+    "url": "https://www.warcrafttavern.com/forever/news/no-launch-raid-bosses-will-have-damage-immunities-in-wow-forever/",
+    "kind": "press",
+    "published": "2026-12-03",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "Resume el pódcast oficial de WoW: Forever (ep. 9, de bandas): ningún jefe de las tres bandas de lanzamiento tendrá inmunidades de daño; los bichos normales podrían tenerlas.",
+      "en": "Summarizes the official WoW: Forever podcast (ep. 9, on raids): no boss in the three launch raids will have damage immunities; trash mobs might."
+    }
+  },
+  {
+    "id": "wowhead-mage-arcane-stats",
+    "title": "Arcane Mage DPS Attribute and Stat Guide - WoW: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/stat-priority-pve-dps",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "Guía de Foolipe, del 5 de diciembre. Prioridad de Arcano en banda: golpe hasta el 17 %, daño de hechizos, crítico, celeridad, perforación de hechizos, Intelecto, Espíritu y Aguante; qué da cada atributo.",
+      "en": "Guide by Foolipe, from 5 December. Arcane raid priority: hit up to 17%, spell damage, crit, haste, spell piercing, Intellect, Spirit and Stamina; what each attribute gives."
+    }
+  },
+  {
+    "id": "wowhead-mage-fire-stats",
+    "title": "Fire Mage DPS Attribute and Stat Guide - WoW: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/stat-priority-pve-dps",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "La versión de Fuego, del 5 de diciembre: el mismo orden, con el daño de Fuego junto al daño de hechizos y el crítico reforzado por Ignición.",
+      "en": "The Fire version, from 5 December: the same order, with Fire damage next to spell damage and crit boosted by Ignite."
+    }
+  },
+  {
     "id": "wowhead-dual-spec-podcast",
     "title": "Blizzard Teases Possible Change to Unlock Level of Dual Spec in WoW: Forever",
     "publisher": "Wowhead",
@@ -737,10 +774,10 @@
     "url": "https://us.forums.blizzard.com/en/wow/t/2403040",
     "kind": "official",
     "published": "2026-11-06",
-    "accessed": "2026-11-25",
+    "accessed": "2026-11-29",
     "notes": {
-      "es": "Hotfixes del 5 al 24 de noviembre. Para el nivel 60: más oro en las misiones desde el nivel 48 (sin oro por experiencia al 60), 5 entradas por hora en cada mazmorra, el cambio de Sortija de la Luz bendita por Anillo de canalizador en Pix Xizzix y el descuento de Honorable en la Equitación de oficial. El 5 corrige que algunos múrlocs del Marjal Revolcafango reaparecieran demasiado rápido.",
-      "en": "Hotfixes from 5 to 24 November. For level 60: more quest gold from level 48 (no gold for experience at 60), 5 entries per hour into each dungeon, the Blessed Band of Light to Channeler’s Ring exchange at Pix Xizzix, and the Honored discount on Journeyman Riding. On the 5th, some Dustwallow Marsh murlocs no longer respawn too quickly."
+      "es": "Hotfixes del 5 al 25 de noviembre. Para el nivel 60: más oro en las misiones desde el nivel 48 (sin oro por experiencia al 60), 5 entradas por hora en cada mazmorra, el cambio de Sortija de la Luz bendita por Anillo de canalizador en Pix Xizzix y el descuento de Honorable en la Equitación de oficial. El 5 corrige que algunos múrlocs del Marjal Revolcafango reaparecieran demasiado rápido. El 23, los bufos de mundo dejan de perderse al cambiar de zona (sí al entrar en una banda).",
+      "en": "Hotfixes from 5 to 25 November. For level 60: more quest gold from level 48 (no gold for experience at 60), 5 entries per hour into each dungeon, the Blessed Band of Light to Channeler’s Ring exchange at Pix Xizzix, and the Honored discount on Journeyman Riding. On the 5th, some Dustwallow Marsh murlocs no longer respawn too quickly. On the 23rd, world buffs no longer fall off when you change zones (they still do when you enter a raid)."
     }
   },
   {
@@ -862,10 +899,10 @@
     "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
     "kind": "community",
     "published": "2026-10-29",
-    "accessed": "2026-10-30",
+    "accessed": "2026-12-07",
     "notes": {
-      "es": "Guía de Foolipe. Rotación de Arcano y de Arcano con Fuego a nivel 60, escrita antes del lanzamiento.",
-      "en": "Guide by Foolipe. Rotations for Arcane and Arcane Fire at level 60, written before launch."
+      "es": "Guía de Foolipe, revisada el 7 de diciembre. Prioridad de Arcano con Fuego (Piroexplosión con 3 cargas de Calentamiento, Explosión de Fuego, Misiles con Tromba, Explosión Arcana hasta 4 cargas, Cólera Arcana) y de Arcano puro, y uso de Poder Arcano y Evocación.",
+      "en": "Guide by Foolipe, reviewed on 7 December. Priority for Arcane Fire (Pyroblast at 3 Heating Up stacks, Fire Blast, Missiles with Barrage, Arcane Blast up to 4 stacks, Arcane Wrath) and pure Arcane, and how to use Arcane Power and Evocation."
     }
   },
   {
@@ -1112,6 +1149,114 @@
     "notes": {
       "es": "Lista de tareas de nivel 60 con enlaces a Blizzard y Wowhead; de aquí sale el precio de la Equitación de oficial.",
       "en": "Level 60 to-do list with links to Blizzard and Wowhead; the Journeyman Riding price comes from here."
+    }
+  },
+  {
+    "id": "wowhead-mage-arcane-bis",
+    "title": "Arcane Mage DPS Best in Slot (BiS) Gear - WoW: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/bis-gear",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "Guía de Foolipe, actualizada el 5 de diciembre. Conjunto de Arcano antes de las bandas, con su versión económica (un 6,4 % menos de daño), alternativas por ranura, abalorios según el enemigo y cuánto da el conjunto de hechicero (T0.5): unos 36 de DPS, casi un 4 %.",
+      "en": "Guide by Foolipe, updated on 5 December. Arcane set before the raids with its budget version (6.4% less damage), alternatives per slot, trinkets by enemy type and what the Sorcerer’s set (T0.5) is worth: about 36 DPS, almost 4%."
+    }
+  },
+  {
+    "id": "wowhead-mage-fire-bis",
+    "title": "Fire Mage DPS Best in Slot (BiS) Gear - WoW: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/bis-gear",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "Guía de Foolipe, actualizada el 6 de diciembre. Conjunto de Fuego antes de las bandas y su versión económica (unos 54 de DPS menos, un 6 %), con el Bastón de mago elemental como mejor arma y el T0.5: unos 23 de DPS, un 2,5 %.",
+      "en": "Guide by Foolipe, updated on 6 December. Fire set before the raids and its budget version (about 54 DPS less, 6%), with the Elemental Mage Staff as the best weapon and the T0.5: about 23 DPS, 2.5%."
+    }
+  },
+  {
+    "id": "wowhead-mage-enchants-consumables",
+    "title": "Arcane Mage Enchants and Consumables - WoW: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/enchants-consumables-pve-dps",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "Guía de Foolipe, actualizada el 7 de diciembre. Encantamientos de banda con la habilidad que piden (también Revelación), y consumibles revisados para ver qué se acumula: frasco, elixires, aceite, comida, pergaminos, pociones, la Poción de purga elemental antes del combate, gemas de maná y explosivos.",
+      "en": "Guide by Foolipe, updated on 7 December. Raid enchants with the skill they need (Revelation included), and consumables checked for what stacks: flask, elixirs, oil, food, scrolls, potions, the Potion of Elemental Purging before the pull, mana gems and explosives."
+    }
+  },
+  {
+    "id": "wowhead-mage-fire-consumables",
+    "title": "Fire Mage Enchants & Consumables - WoW: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/enchants-consumables-pve-dps",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "La versión de Fuego, del 7 de diciembre: cambia el pergamino del bastón (Imbuir llama superior, +20 al daño de Fuego), añade el Elixir de poder de Fuego y recomienda el complemento de armadura en los guantes.",
+      "en": "The Fire version, from 7 December: it swaps the staff scroll (Imbue Greater Flame, +20 Fire damage), adds the Elixir of Fire Power and recommends the armor kit on the gloves."
+    }
+  },
+  {
+    "id": "wowhead-mage-arcane-talents",
+    "title": "Best Arcane Mage Talent Tree Builds - WoW: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "Guía de Foolipe, del 18 de noviembre. Arcano con Fuego (32/16/3) como la mejor build de banda de Arcano; Arcano puro para jefes inmunes al Fuego, con 6 puntos libres, y un híbrido experimental.",
+      "en": "Guide by Foolipe, from 18 November. Arcane Fire (32/16/3) as the best Arcane raid build; pure Arcane for Fire-immune bosses, with 6 free points, and an experimental hybrid."
+    }
+  },
+  {
+    "id": "wowhead-mage-fire-talents",
+    "title": "Best Fire Mage Talent Tree Builds - WoW: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "Guía de Foolipe, del 4 de noviembre. Fuego profundo (16/32/3) con Combustión y Meditación Arcana 1/3, y una build de Descarga de Pirofrío con Escarcha.",
+      "en": "Guide by Foolipe, from 4 November. Deep Fire (16/32/3) with Combustion and Arcane Meditation 1/3, and a Frostfire Bolt build with Frost."
+    }
+  },
+  {
+    "id": "talentsforever-mage-builds",
+    "title": "WoW Forever Mage builds, the most popular",
+    "publisher": "Talents Forever",
+    "url": "https://talentsforever.com/mage/builds",
+    "kind": "community",
+    "accessed": "2026-12-07",
+    "notes": {
+      "es": "Builds de nivel 60 que los jugadores etiquetan como PvE al guardarlas en su calculadora: Arcano 38/10/3 (37 etiquetas), Arcano 32/16/3 en dos versiones (24 y 17) y Fuego 16/32/3 (12). Mide lo que la gente planea, no lo que rinde.",
+      "en": "Level 60 builds players tag as PvE when they save them in its calculator: Arcane 38/10/3 (37 tags), Arcane 32/16/3 in two versions (24 and 17) and Fire 16/32/3 (12). It measures what people plan, not what performs."
+    }
+  },
+  {
+    "id": "wowhead-dps-tier-list",
+    "title": "DPS Tier List for World of Warcraft: Forever",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
+    "kind": "community",
+    "accessed": "2026-11-29",
+    "notes": {
+      "es": "Clasificación de daño en banda a partir de simulaciones, antes de que abran las bandas: Fuego y Arcano en el tier A, Escarcha en el B.",
+      "en": "Raid damage ranking from simulations, before the raids open: Fire and Arcane in tier A, Frost in tier B."
+    }
+  },
+  {
+    "id": "blizzard-forums-revelation",
+    "title": "Rev enchant nerfed (WoW: Forever forum thread)",
+    "publisher": "Blizzard forums (players)",
+    "url": "https://us.forums.blizzard.com/en/wow/t/2428157",
+    "kind": "community",
+    "accessed": "2026-11-29",
+    "notes": {
+      "es": "Jugadores cuentan que desde el 24 de noviembre Revelación solo potencia un pulso de los hechizos canalizados, como Ventisca, en vez de toda la canalización. Blizzard no lo ha anunciado.",
+      "en": "Players report that since 24 November Revelation only empowers one tick of channeled spells such as Blizzard, instead of the whole channel. Blizzard has not announced it."
     }
   }
 ]

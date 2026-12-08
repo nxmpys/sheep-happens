@@ -73,6 +73,7 @@ export const MDX_COMPONENTS = [
   'GuideMosaic',
   'HubCards',
   'ItemCards',
+  'PreBisTable',
   'LevelingSpells',
   'LegacyBuildCard',
   'LegacyPerks',

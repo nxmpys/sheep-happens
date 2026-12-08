@@ -32,6 +32,7 @@ import Highlights from './guide/Highlights.astro';
 import GuideMosaic from './guide/GuideMosaic.astro';
 import HubCards from './guide/HubCards.astro';
 import ItemCards from './guide/ItemCards.astro';
+import PreBisTable from './guide/PreBisTable.astro';
 import LevelingSpells from './guide/LevelingSpells.astro';
 import LegacyBuildCard from './guide/LegacyBuildCard.astro';
 import LegacyPerks from './guide/LegacyPerks.astro';
@@ -139,6 +140,7 @@ export const mdxComponents = {
   GuideMosaic,
   HubCards,
   ItemCards,
+  PreBisTable,
   LevelingSpells,
   LegacyBuildCard,
   LegacyPerks,

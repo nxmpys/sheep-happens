@@ -28,6 +28,8 @@ import rawRacePicks from '../data/race-picks.json';
 import rawGlossary from '../data/glossary.json';
 import rawTalentText from '../data/talent-text.json';
 import rawItems from '../data/items.json';
+import rawPreBis from '../data/prebis.json';
+import rawRaidBis from '../data/raid-bis.json';
 import rawLibraryBooks from '../data/library-books.json';
 import rawClassQuests from '../data/class-quests.json';
 import rawLegacy from '../data/legacy.json';
@@ -44,6 +46,8 @@ import {
   gameVersionSchema,
   glossarySchema,
   itemSchema,
+  preBisSlotSchema,
+  raidBisSetSchema,
   legacyFileSchema,
   levelingSpellSchema,
   spellbookSpellSchema,
@@ -419,6 +423,12 @@ export const liveNotices = (now: Date = new Date(), list: readonly Notice[] = no
 /** Game items quoted on the guide pages (ItemCard). */
 export const items = parseList('items.json', itemSchema, rawItems);
 
+/** The pre-raid gear list, one row per slot (Gear page). */
+export const preBis = parseList('prebis.json', preBisSlotSchema, rawPreBis);
+
+/** Best and budget set per spec before the raids (Raid prep page). */
+export const raidBis = parseList('raid-bis.json', raidBisSetSchema, rawRaidBis);
+
 /** Books for the librarians, in catalogue order (library page). */
 export const libraryBooks = parseList('library-books.json', libraryBookSchema, rawLibraryBooks);
 
@@ -488,6 +498,20 @@ const integrity = [
   for (const build of dataset.builds) {
     for (const item of build.itemIds) {
       if (!itemIds.has(item)) integrity.push(`builds.json: "${build.id}" shows item "${item}", which is not in items.json`);
+    }
+  }
+  for (const dup of duplicates(preBis.map((row) => row.id))) integrity.push(`prebis.json: duplicate slot "${dup}"`);
+  for (const row of preBis) {
+    for (const pick of [...row.best, ...row.meanwhile]) {
+      if (!itemIds.has(pick.item)) integrity.push(`prebis.json: "${row.id}" lists item "${pick.item}", which is not in items.json`);
+    }
+  }
+  for (const set of raidBis) {
+    for (const dup of duplicates(set.slots.map((row) => row.id))) integrity.push(`raid-bis.json: "${set.id}" repeats slot "${dup}"`);
+    for (const row of set.slots) {
+      for (const pick of [...row.best, ...row.meanwhile]) {
+        if (!itemIds.has(pick.item)) integrity.push(`raid-bis.json: "${set.id}/${row.id}" lists item "${pick.item}", which is not in items.json`);
+      }
     }
   }
   for (const quest of classQuests) {

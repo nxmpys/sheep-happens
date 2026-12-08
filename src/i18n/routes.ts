@@ -29,6 +29,7 @@ export const PAGE_IDS = [
   'spells',
   'aoe-farming',
   'level-60',
+  'raid-prep',
   'gear',
   'tools',
   'talent-calc',
@@ -96,6 +97,8 @@ export const ROUTES: Record<PageId, RouteDef> = {
   'aoe-farming': { id: 'aoe-farming', slug: { es: 'farmeo-aoe', en: 'aoe-farming' }, parent: 'guides' },
   // What to do once you reach the level cap (25 Nov 2026): gear before raids, gold, attunement, Legacy.
   'level-60': { id: 'level-60', slug: { es: 'nivel-maximo', en: 'max-level' }, parent: 'guides' },
+  // Everything a Mage needs for the raids (7 Dec 2026): the three raid builds, their sets, enchants and consumables.
+  'raid-prep': { id: 'raid-prep', slug: { es: 'preparacion-banda', en: 'raid-prep' }, parent: 'guides' },
   // Gear moved from Learn to Guides (20 Oct 2026) keeping its slug: leveling and PvE gear plus the class quests; PvP gear lives in the PvP guide.
   gear: { id: 'gear', slug: { es: 'equipo', en: 'gear' }, parent: 'guides' },
   tools: { id: 'tools', slug: { es: 'herramientas', en: 'tools' }, parent: 'home' },
@@ -148,7 +151,7 @@ export const PRIMARY_NAV: readonly NavGroup[] = [
   {
     key: 'guides',
     page: 'guides',
-    items: ['level-60', 'aoe-farming', 'races', 'professions', 'legacy', 'gear', 'library', 'pvp'],
+    items: ['level-60', 'raid-prep', 'aoe-farming', 'races', 'professions', 'legacy', 'gear', 'library', 'pvp'],
   },
   { key: 'builds', page: 'builds' },
   {
