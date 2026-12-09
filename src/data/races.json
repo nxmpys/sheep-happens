@@ -370,8 +370,8 @@
         "spell": 1260201,
         "kind": "passive",
         "effect": {
-          "es": "Toque de la tumba: tus hechizos tienen un 30 % de probabilidad de drenar salud del objetivo, hasta un 5 % de tu salud máxima, con 25 s de reutilización interna.",
-          "en": "Your spells have a 30% chance to drain health from the target, up to 5% of your maximum health, with a 25 sec internal cooldown."
+          "es": "Toque de la tumba: tus hechizos tienen un 30 % de probabilidad de drenar salud del objetivo, hasta un 5 % de tu salud máxima, con 25 s de reutilización interna. Desde el 1 de diciembre no se activa contra objetivos afectados por control de masas que se rompe con el daño ni por inmovilizaciones, como Nova de Escarcha.",
+          "en": "Your spells have a 30% chance to drain health from the target, up to 5% of your maximum health, with a 25 sec internal cooldown. Since 1 December it no longer triggers on targets affected by breakable crowd control or roots, such as Frost Nova."
         },
         "value": "medium",
         "why": {
@@ -399,9 +399,10 @@
     "sources": [
       "lfcarry-racials",
       "wowhead-forever-talent-calc",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-09"
   },
   {
     "id": "troll",
