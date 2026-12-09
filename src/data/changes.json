@@ -394,6 +394,10 @@
       {
         "es": "Misiles Arcanos puede activarlo, pero no gasta tu Lanzamiento libre mientras Tromba de misiles está activa: lo guardas para el siguiente hechizo.",
         "en": "Arcane Missiles can trigger it, but does not spend your Clearcasting while Missile Barrage is up: you keep it for the next spell."
+      },
+      {
+        "es": "Hotfixes del 9 de noviembre y del 1 de diciembre: la probabilidad se reparte entre el lanzamiento y cada proyectil (antes daba un 10 % en el lanzamiento y otro por proyectil); los pulsos de Lluvia de fuego (Flamestrike) en el suelo ya no gastan Lanzamiento libre; y Ventisca ya no tiraba bien (tiraba en rangos bajos y dos veces en el rango máximo).",
+        "en": "Hotfixes of 9 November and 1 December: the chance now splits across the cast and every bolt (it used to grant 10% on the cast and 10% per bolt); Flamestrike ground ticks no longer consume Clearcasting; and Blizzard rolled wrongly (it rolled at lower ranks and twice at max rank)."
       }
     ],
     "notes": [
@@ -415,9 +419,10 @@
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-09"
   },
   {
     "id": "arcane-resilience",
@@ -507,6 +512,10 @@
       {
         "es": "El efecto se acumula hasta 4 veces y dura 18 s desde que se aplica por primera vez, aunque lances otros hechizos.",
         "en": "The effect stacks up to 4 times and lasts 18 s from its first application, even while you cast other spells."
+      },
+      {
+        "es": "Hotfix del 6 de noviembre: la duración del efecto no era de 18 s y se ha corregido. Hotfix del 1 de diciembre: Descarga de Pirofrío recibía el doble del beneficio normal de las cargas de Explosión Arcana; corregido.",
+        "en": "6 November hotfix: the effect duration was not 18 s and has been fixed. 1 December hotfix: Frostfire Bolt was gaining twice the normal benefit from Arcane Blast stacks; fixed."
       }
     ],
     "notes": [
@@ -531,9 +540,10 @@
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
       "blizzard-dev-notes",
-      "wowhead-forever-talent-calc"
+      "wowhead-forever-talent-calc",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-09"
   },
   {
     "id": "arcane-shielding",
@@ -1017,6 +1027,10 @@
       {
         "es": "Ya no se gasta si lanzas Piroexplosión con Presencia mental activa.",
         "en": "It is no longer consumed if you cast Pyroblast with Presence of Mind active."
+      },
+      {
+        "es": "Hotfix del 1 de diciembre: lanzar dos Piroexplosiones seguidas hacía que la segunda aún se beneficiara de tus cargas de Calentamiento menos una. Corregido.",
+        "en": "1 December hotfix: casting Pyroblast back-to-back made the second one still benefit from your active Heating Up stacks minus 1. Fixed."
       }
     ],
     "notes": [
@@ -1032,9 +1046,10 @@
     "sources": [
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-09"
   },
   {
     "id": "blast-wave",
@@ -1476,6 +1491,10 @@
       {
         "es": "Se activa también con el enfriamiento de Armadura de Escarcha y Armadura de hielo, igual que Mordiescarcha.",
         "en": "It also triggers from the Chill of Frost Armor and Ice Armor, as does Frostbite."
+      },
+      {
+        "es": "Desde el hotfix del 1 de diciembre, Dedos de Escarcha ya no tira una vez por cada objetivo alcanzado por un hechizo de área: tira una vez por oleada de Ventisca. Blizzard avisa de que sigue siendo muy probable que se active durante una Ventisca completa, pero ya no se puede encadenar sin límite.",
+        "en": "Since the 1 December hotfix, Fingers of Frost no longer rolls once for every target struck by an area spell: it rolls once per wave of Blizzard. Blizzard notes it is still very likely to trigger during a full Blizzard channel, but it can no longer be spammed."
       }
     ],
     "notes": [
@@ -1490,9 +1509,10 @@
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-09"
   },
   {
     "id": "winters-chill",

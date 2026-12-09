@@ -1,6 +1,6 @@
 # Hoja de ruta del contenido
 
-> Creado: 2026-10-12 · Revisión: 2026-11-29 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
+> Creado: 2026-10-12 · Revisión: 2026-12-09 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
 
 Lista viva de lo que falta, de lo que hay que quitar al lanzar y de lo que hay que vigilar con el tiempo, para que la guía esté siempre al día y dé a cada lector lo que busca:
 
@@ -219,7 +219,8 @@ No hace falta tocar el diseño ni las páginas: la tarjeta y los filtros salen d
 - [x] Equipo antes de las bandas por ranura (`prebis.json`, componente `PreBisTable`), abalorios según el enemigo, encantamientos y consumibles de banda (Equipo); recompensas de Xylem; reputación de campos de batalla y semanal en JcJ; bufos de mundo y tier de banda en Al llegar a 60; Revelación en Farmeo AoE.
 - [ ] **Build JcJ de ráfaga Arcano y Fuego** («Piro + Presencia mental»): Wowhead la propone como la de JcJ de Arcano y de Fuego; hoy solo hay builds de Escarcha. Decidir si se añade (familias C y D de `docs/pvp-research.md`).
 - [ ] **Conjunto de banda del Mago** (datos minados de Wowhead, provisionales): 2 piezas +1 % de golpe, 3 Contrahechizo −5 s, 4 +21 contra elementales, 5 mejora Descarga de Pirofrío. Añadirlo cuando abran las bandas, si se confirma.
-- [ ] Revelación: Blizzard no ha anunciado el cambio del 24 de noviembre; confirmarlo en el juego.
+- [x] Revelación: Blizzard confirmó el cambio en el hotfix del 25 de noviembre (una tirada por oleada, sin afectar a toda la canalización) (2026-12-09). Falta probar en el juego cuánto rinde ahora con Ventisca.
+- [ ] **Hotfixes del Mago de noviembre y diciembre** incorporados el 2026-12-09 (Dedos de Escarcha por oleada, Concentración Arcana, Calentamiento, Explosión Arcana, Toque de la tumba). Quedan por revisar: efecto en las builds de Escarcha AoE de la nueva tirada de Dedos de Escarcha y de Lanzamiento libre con Ventisca; Poder gélido ahora disipable (Magia) y Nova de Escarcha rota por Ventisca, para Farmeo AoE y JcJ.
 
 #### Revisión del 2026-12-07
 

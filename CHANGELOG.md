@@ -4,6 +4,21 @@
 
 Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de Blizzard que afectan al Mago (**Juego**).
 
+## 2026-12-09
+
+### [Guía] Revelación: confirmado por Blizzard
+
+El hotfix oficial del 25 de noviembre confirma lo que contaban los jugadores: Revelación solo tira una vez por oleada y no afecta a toda la canalización. Farmeo AoE lo cita ya como oficial.
+
+- **Fuentes:** [WoW: Forever Hotfixes (November 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
+### [Juego] Hotfixes del Mago de noviembre y diciembre
+
+Blizzard ha corregido varias interacciones del Mago: Dedos de Escarcha tira una vez por oleada de Ventisca (1 dic); Concentración Arcana reparte su probabilidad entre el lanzamiento y cada proyectil y Lluvia de fuego ya no gasta Lanzamiento libre (9 nov); Descarga de Pirofrío ya no duplica las cargas de Explosión Arcana y dos Piroexplosiones seguidas ya no heredan cargas de Calentamiento (1 dic); Nova de Escarcha se rompe con el daño de Ventisca y de procs (13 nov); y Poder gélido pasa a ser Magia y se puede disipar (1 dic). Revelación solo tira una vez por oleada y ya no afecta a toda una canalización (25 nov).
+
+- **Datos afectados:** Dedos de Escarcha, Concentración Arcana, Calentamiento, Explosión Arcana, race:undead
+- **Fuentes:** [WoW: Forever Hotfixes (November 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
 ## 2026-12-07
 
 ### [Guía] Nueva guía: preparación para banda

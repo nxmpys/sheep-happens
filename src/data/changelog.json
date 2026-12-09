@@ -1,5 +1,51 @@
 [
   {
+    "id": "2026-12-09-revelation-confirmed",
+    "date": "2026-12-09",
+    "type": "guide",
+    "title": {
+      "es": "Revelación: confirmado por Blizzard",
+      "en": "Revelation: confirmed by Blizzard"
+    },
+    "body": {
+      "es": "El hotfix oficial del 25 de noviembre confirma lo que contaban los jugadores: Revelación solo tira una vez por oleada y no afecta a toda la canalización. Farmeo AoE lo cita ya como oficial.",
+      "en": "The official 25 November hotfix confirms what players reported: Revelation rolls once per wave and does not affect the whole channel. AoE Farming now cites it as official."
+    },
+    "pages": [
+      "aoe-farming"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "refs": []
+  },
+  {
+    "id": "2026-12-09-mage-hotfixes",
+    "date": "2026-12-09",
+    "type": "game",
+    "title": {
+      "es": "Hotfixes del Mago de noviembre y diciembre",
+      "en": "Mage hotfixes from November and December"
+    },
+    "body": {
+      "es": "Blizzard ha corregido varias interacciones del Mago: Dedos de Escarcha tira una vez por oleada de Ventisca (1 dic); Concentración Arcana reparte su probabilidad entre el lanzamiento y cada proyectil y Lluvia de fuego ya no gasta Lanzamiento libre (9 nov); Descarga de Pirofrío ya no duplica las cargas de Explosión Arcana y dos Piroexplosiones seguidas ya no heredan cargas de Calentamiento (1 dic); Nova de Escarcha se rompe con el daño de Ventisca y de procs (13 nov); y Poder gélido pasa a ser Magia y se puede disipar (1 dic). Revelación solo tira una vez por oleada y ya no afecta a toda una canalización (25 nov).",
+      "en": "Blizzard has fixed several Mage interactions: Fingers of Frost rolls once per wave of Blizzard (1 Dec); Arcane Concentration splits its chance across the cast and every bolt and Flamestrike no longer consumes Clearcasting (9 Nov); Frostfire Bolt no longer doubles Arcane Blast stacks and back-to-back Pyroblasts no longer inherit Heating Up stacks (1 Dec); Frost Nova is now broken by Blizzard and proc damage (13 Nov); and Frigid Power becomes Magic and can be dispelled (1 Dec). Revelation rolls once per wave and no longer affects a whole channel (25 Nov)."
+    },
+    "pages": [
+      "changes"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "refs": [
+      "change:fingers-of-frost",
+      "change:arcane-concentration",
+      "change:heating-up",
+      "change:arcane-blast",
+      "race:undead"
+    ]
+  },
+  {
     "id": "2026-12-07-raid-prep",
     "date": "2026-12-07",
     "type": "guide",
