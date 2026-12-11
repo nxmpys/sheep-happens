@@ -24,6 +24,10 @@
       {
         "es": "Según Blizzard, la mayoría de los talentos que afectan a Fuego o a Escarcha también le benefician.",
         "en": "According to Blizzard, most talents that affect either Fire or Frost also benefit it."
+      },
+      {
+        "es": "Desde el 1 de diciembre, las cargas de Explosión Arcana le dan su beneficio normal: antes recibía el doble.",
+        "en": "Since 1 December Arcane Blast stacks give it their normal benefit: it used to get twice as much."
       }
     ],
     "notes": [
@@ -46,9 +50,10 @@
     "sources": [
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
-      "blizzard-deep-dive-mage-es"
+      "blizzard-deep-dive-mage-es",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-12-11"
   },
   {
     "id": "comprehension",
@@ -124,6 +129,39 @@
       "blizzard-dev-notes"
     ],
     "updated": "2026-11-06"
+  },
+  {
+    "id": "frost-nova",
+    "name": "Frost Nova",
+    "tree": "baseline",
+    "category": "ability",
+    "kinds": [
+      "adjusted"
+    ],
+    "summary": {
+      "es": "Desde el 13 de noviembre, el daño de los efectos que se activan solos y el de Ventisca rompen su congelación, como cualquier otro daño.",
+      "en": "Since 13 November, damage from procs and from Blizzard breaks its root, like any other damage."
+    },
+    "details": [
+      {
+        "es": "Antes, ese daño no la rompía: ahora sí, tal como estaba previsto.",
+        "en": "Before, that damage did not break it: it now does, as intended."
+      }
+    ],
+    "notes": [
+      {
+        "status": "analysis",
+        "text": {
+          "es": "Ya no puedes mantener a un grupo congelado mientras Ventisca lo castiga: la Nova sirve para ganar distancia, no para quedarte quieto.",
+          "en": "You can no longer keep a pack rooted while Blizzard punishes it: Nova buys you distance, not a spot to stand in."
+        }
+      }
+    ],
+    "status": "verified",
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "updated": "2026-12-11"
   },
   {
     "id": "mage-armor",
@@ -394,6 +432,14 @@
       {
         "es": "Misiles Arcanos puede activarlo, pero no gasta tu Lanzamiento libre mientras Tromba de misiles está activa: lo guardas para el siguiente hechizo.",
         "en": "Arcane Missiles can trigger it, but does not spend your Clearcasting while Missile Barrage is up: you keep it for the next spell."
+      },
+      {
+        "es": "Desde el 9 de noviembre, su probabilidad se reparte entre el lanzamiento y cada proyectil (antes daba un 10 % al lanzar y otro 10 % por proyectil). Los pulsos de Fogonazo en el suelo ya no gastan Lanzamiento libre.",
+        "en": "Since 9 November its chance is split across the cast and every bolt (it used to grant 10% on the cast and 10% per bolt). Flamestrike’s ticks on the ground no longer consume Clearcasting."
+      },
+      {
+        "es": "El 1 de diciembre, Blizzard corrigió que Ventisca siguiera tirando por Lanzamiento libre en rangos bajos y que tirara dos veces en el rango máximo.",
+        "en": "On 1 December Blizzard fixed Blizzard still rolling for Clearcasting at lower ranks and rolling twice at max rank."
       }
     ],
     "notes": [
@@ -415,9 +461,10 @@
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-11"
   },
   {
     "id": "arcane-resilience",
@@ -507,6 +554,10 @@
       {
         "es": "El efecto se acumula hasta 4 veces y dura 18 s desde que se aplica por primera vez, aunque lances otros hechizos.",
         "en": "The effect stacks up to 4 times and lasts 18 s from its first application, even while you cast other spells."
+      },
+      {
+        "es": "El 6 de noviembre corrigieron un fallo: su efecto no duraba de verdad 18 s.",
+        "en": "On 6 November a bug was fixed: its effect did not really last 18 s."
       }
     ],
     "notes": [
@@ -531,9 +582,10 @@
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
       "blizzard-dev-notes",
-      "wowhead-forever-talent-calc"
+      "wowhead-forever-talent-calc",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-11"
   },
   {
     "id": "arcane-shielding",
@@ -1017,6 +1069,10 @@
       {
         "es": "Ya no se gasta si lanzas Piroexplosión con Presencia mental activa.",
         "en": "It is no longer consumed if you cast Pyroblast with Presence of Mind active."
+      },
+      {
+        "es": "Desde el 1 de diciembre, una Piroexplosión lanzada justo después de otra ya no se beneficia de tus cargas activas de Calentamiento menos una.",
+        "en": "Since 1 December a Pyroblast cast right after another one no longer benefits from your active Heating Up stacks minus 1."
       }
     ],
     "notes": [
@@ -1032,9 +1088,10 @@
     "sources": [
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-11"
   },
   {
     "id": "blast-wave",
@@ -1476,6 +1533,10 @@
       {
         "es": "Se activa también con el enfriamiento de Armadura de Escarcha y Armadura de hielo, igual que Mordiescarcha.",
         "en": "It also triggers from the Chill of Frost Armor and Ice Armor, as does Frostbite."
+      },
+      {
+        "es": "Desde el 1 de diciembre, un hechizo de área ya no tira una vez por cada objetivo alcanzado: Ventisca tira una vez por oleada. Blizzard avisa de que seguirá siendo muy probable que se active durante todo el canal, pero así no se encadenan activaciones.",
+        "en": "Since 1 December an area spell no longer rolls once for every target struck: Blizzard rolls once per wave. Blizzard warns it is still very likely to trigger during the whole channel, but this stops the proc from being spammed."
       }
     ],
     "notes": [
@@ -1490,9 +1551,10 @@
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-11"
   },
   {
     "id": "winters-chill",

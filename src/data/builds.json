@@ -745,8 +745,8 @@
       {
         "point": 27,
         "text": {
-          "es": "Un solo punto, y no por la ralentización: convierte Ventisca en un efecto de enfriamiento, así que también activa Mordiescarcha y Dedos de Escarcha en todo el grupo. Además es el punto 20 de Escarcha, el que abre Dedos de Escarcha.",
-          "en": "A single point, and not for the slow: it makes Blizzard a Chill effect, so it also triggers Frostbite and Fingers of Frost on the whole pack. It is also the 20th Frost point, the one that opens Fingers of Frost."
+          "es": "Un solo punto, y no por la ralentización: convierte Ventisca en un efecto de enfriamiento, así que también activa Mordiescarcha en todo el grupo y Dedos de Escarcha una vez por oleada. Además es el punto 20 de Escarcha, el que abre Dedos de Escarcha.",
+          "en": "A single point, and not for the slow: it makes Blizzard a Chill effect, so it also triggers Frostbite on the whole pack and Fingers of Frost once per wave. It is also the 20th Frost point, the one that opens Fingers of Frost."
         }
       }
     ],
@@ -811,8 +811,8 @@
           "improved-blizzard"
         ],
         "text": {
-          "es": "Canalización de Escarcha abarata un 15 % tus hechizos de Escarcha y Alcance ártico les da un 20 % más de alcance. Un punto en Ventisca mejorada basta para que Ventisca ralentice y active Mordiescarcha y Dedos de Escarcha en todo el grupo.",
-          "en": "Frost Channeling makes your Frost spells 15% cheaper and Arctic Reach gives them 20% more range. One point in Improved Blizzard is enough for Blizzard to slow and trigger Frostbite and Fingers of Frost on the whole pack."
+          "es": "Canalización de Escarcha abarata un 15 % tus hechizos de Escarcha y Alcance ártico les da un 20 % más de alcance. Un punto en Ventisca mejorada basta para que Ventisca ralentice y active Mordiescarcha en todo el grupo y Dedos de Escarcha una vez por oleada.",
+          "en": "Frost Channeling makes your Frost spells 15% cheaper and Arctic Reach gives them 20% more range. One point in Improved Blizzard is enough for Blizzard to slow and trigger Frostbite on the whole pack and Fingers of Frost once per wave."
         }
       },
       {
@@ -912,7 +912,7 @@
       "wowhead-forever-talent-calc",
       "icyveins-forever-frost-leveling"
     ],
-    "updated": "2026-11-23"
+    "updated": "2026-12-11"
   },
   {
     "id": "arcane-leveling",
@@ -1803,8 +1803,8 @@
     },
     "intro": [
       {
-        "es": "Para mazmorras con muchos grupos. Todo gira en torno a la amenaza: Ventisca y Cono de frío generan un 30 % menos y cuestan un 15 % menos, llegan más lejos y activan Dedos de Escarcha en todo el grupo. No lleva Mordiescarcha ni Escalofrío del invierno: contra jefes rinde menos.",
-        "en": "For dungeons with many packs. Everything revolves around threat: Blizzard and Cone of Cold cause 30% less and cost 15% less, reach further and trigger Fingers of Frost on the whole pack. It has no Frostbite or Winter’s Chill: it does less against bosses."
+        "es": "Para mazmorras con muchos grupos. Todo gira en torno a la amenaza: Ventisca y Cono de frío generan un 30 % menos y cuestan un 15 % menos, llegan más lejos y activan Dedos de Escarcha una vez por oleada de Ventisca. No lleva Mordiescarcha ni Escalofrío del invierno: contra jefes rinde menos.",
+        "en": "For dungeons with many packs. Everything revolves around threat: Blizzard and Cone of Cold cause 30% less and cost 15% less, reach further and trigger Fingers of Frost once per Blizzard wave. It has no Frostbite or Winter’s Chill: it does less against bosses."
       }
     ],
     "level": 60,
@@ -1869,8 +1869,8 @@
           "improved-cone-of-cold"
         ],
         "text": {
-          "es": "Ventisca mejorada hace que Ventisca ralentice un 40 %, y ese enfriamiento activa Dedos de Escarcha en todo el grupo. Alcance ártico da un 20 % más de alcance a Ventisca y de radio a Cono de frío, que hace un 35 % más de daño.",
-          "en": "Improved Blizzard makes Blizzard slow by 40%, and that Chill triggers Fingers of Frost on the whole pack. Arctic Reach gives Blizzard 20% more range and Cone of Cold 20% more radius, and Cone of Cold deals 35% more damage."
+          "es": "Ventisca mejorada hace que Ventisca ralentice un 40 %, y ese enfriamiento activa Dedos de Escarcha una vez por oleada de Ventisca. Alcance ártico da un 20 % más de alcance a Ventisca y de radio a Cono de frío, que hace un 35 % más de daño.",
+          "en": "Improved Blizzard makes Blizzard slow by 40%, and that Chill triggers Fingers of Frost once per Blizzard wave. Arctic Reach gives Blizzard 20% more range and Cone of Cold 20% more radius, and Cone of Cold deals 35% more damage."
         }
       },
       {
@@ -1975,7 +1975,7 @@
       "icyveins-forever-frost-rotation",
       "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-23"
+    "updated": "2026-12-11"
   },
   {
     "id": "dungeons-arcane-fire",

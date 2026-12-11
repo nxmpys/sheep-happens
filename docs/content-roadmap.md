@@ -1,6 +1,6 @@
 # Hoja de ruta del contenido
 
-> Creado: 2026-10-12 · Revisión: 2026-11-29 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
+> Creado: 2026-10-12 · Revisión: 2026-12-11 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
 
 Lista viva de lo que falta, de lo que hay que quitar al lanzar y de lo que hay que vigilar con el tiempo, para que la guía esté siempre al día y dé a cada lector lo que busca:
 
@@ -225,6 +225,14 @@ No hace falta tocar el diseño ni las páginas: la tarjeta y los filtros salen d
 
 - [x] Página «Preparación para banda» (`raid-prep`, en Guías): las tres builds de banda más etiquetadas para PvE en Talents Forever (Arcano y Fuego 32/16/3, Arcano profundo 38/10/3 y Fuego profundo 16/32/3, alineada con Wowhead), el conjunto de Arcano y de Fuego con su versión económica (`raid-bis.json`), T0.5, abalorios por banda, encantamientos y consumibles. Los de banda salen de Equipo y quedan aquí.
 - [ ] Al abrir las bandas (9 de diciembre): comparar las tres builds con los primeros registros, añadir el botín de Mago de cada banda, comprobar qué consumibles se acumulan y cómo se consiguen los frascos de Hyjal Summit.
+
+#### Revisión del 2026-12-11
+
+- [x] Hotfixes oficiales del 6 de noviembre al 10 de diciembre: Concentración Arcana, Explosión Arcana, Descarga de Pirofrío, Calentamiento, Dedos de Escarcha, Nova de Escarcha (ficha nueva) y Toque de la tumba, en `changes.json` y `races.json`. Estudiar sustituye a Investigar en Pergaminos y Profesiones.
+- [ ] **Poder gélido** (Frigid Power) pasa a Magia y se puede disipar (hotfix del 1 de diciembre, en JcJ). No sabemos a qué hechizo o talento del Mago corresponde y no está en los datos: identificarlo antes de mencionarlo en JcJ.
+- [ ] **Bebidas +25 % de maná** (1 de diciembre) y **15 de salud por punto de Aguante**: comprobar en el juego si el agua conjurada por el Mago cuenta como bebida y cómo cambia el descanso al subir (Agua del Mago, Primeros pasos y Al llegar a 60).
+- [ ] **Conjunto de banda del Mago**: Wowhead informó el 4 de diciembre de que se actualizaron las bonificaciones de los conjuntos de la primera banda (no se pudo leer la noticia). Revisar `raid-bis.json` contra la fuente o el juego.
+- [ ] **Ventisca y Concentración Arcana**: tras el arreglo del 1 de diciembre, comprobar si Ventisca de rango bajo sigue activando Lanzamiento libre (la ficha dice que con menos frecuencia).
 
 #### Pendiente de probar en el juego
 
