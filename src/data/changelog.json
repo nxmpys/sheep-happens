@@ -1,5 +1,75 @@
 [
   {
+    "id": "2026-12-11-sources-review",
+    "date": "2026-12-11",
+    "type": "guide",
+    "title": {
+      "es": "Revisión de fuentes: hotfixes del 6 de noviembre al 10 de diciembre",
+      "en": "Source review: hotfixes from 6 November to 10 December"
+    },
+    "body": {
+      "es": "Repaso de los hotfixes oficiales de Blizzard desde el lanzamiento. Las fichas de Concentración Arcana, Explosión Arcana, Descarga de Pirofrío, Calentamiento y Dedos de Escarcha recogen los arreglos del Mago, hay una ficha nueva para Nova de Escarcha, Toque de la tumba de los no-muertos pasa a las cifras del 8 de diciembre y las builds de Escarcha de área dejan de decir que Ventisca activa Dedos de Escarcha en todo el grupo. Estudiar sustituye a Investigar en Pergaminos y Profesiones.",
+      "en": "Review of Blizzard’s official hotfixes since launch. The Arcane Concentration, Arcane Blast, Frostfire Bolt, Heating Up and Fingers of Frost cards pick up the Mage fixes, there is a new card for Frost Nova, the Undead’s Touch of the Grave moves to the 8 December numbers and the AoE Frost builds no longer say Blizzard triggers Fingers of Frost on the whole pack. Study replaces Research in Scrolls and Professions."
+    },
+    "pages": [
+      "changes",
+      "library",
+      "professions",
+      "races",
+      "aoe-farming",
+      "builds"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "refs": [
+      "change:arcane-concentration",
+      "change:arcane-blast",
+      "change:frostfire-bolt",
+      "change:heating-up",
+      "change:fingers-of-frost",
+      "change:frost-nova",
+      "ability:frost-nova",
+      "race:undead",
+      "build:frost-leveling-deep",
+      "build:frost-dungeons-aoe",
+      "source:blizzard-hotfixes-2026-11"
+    ]
+  },
+  {
+    "id": "2026-12-08-touch-of-the-grave",
+    "date": "2026-12-08",
+    "type": "game",
+    "title": {
+      "es": "Toque de la tumba hace un 4 % de daño",
+      "en": "Touch of the Grave deals 4% damage"
+    },
+    "body": {
+      "es": "Blizzard ajusta la racial de los no-muertos al aumento de Aguante: ahora daña un 4 % de tu salud máxima (era un 5 %) y cura un 25 % más que ese daño.",
+      "en": "Blizzard adjusts the Undead racial to the Stamina increase: it now deals 4% of your maximum health as damage (was 5%) and heals 25% more than that damage."
+    },
+    "pages": [
+      "races"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "refs": [
+      "race:undead",
+      "source:blizzard-hotfixes-2026-11"
+    ],
+    "items": [
+      {
+        "ref": "race:undead",
+        "impact": "neutral",
+        "text": {
+          "es": "Menos daño y más curación relativa: la curación total no cambia, según las notas de Blizzard.",
+          "en": "Less damage and more relative healing: total healing does not change, according to Blizzard’s notes."
+        }
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-raid-prep",
     "date": "2026-12-07",
     "type": "guide",
@@ -19,6 +89,72 @@
       "build:raid-arcane-fire",
       "build:raid-arcane",
       "build:raid-fire"
+    ]
+  },
+  {
+    "id": "2026-12-01-hotfix",
+    "date": "2026-12-01",
+    "type": "game",
+    "title": {
+      "es": "Hotfix del 1 de diciembre: arreglos del Mago",
+      "en": "1 December hotfix: Mage fixes"
+    },
+    "body": {
+      "es": "Descarga de Pirofrío recibe una sola vez el beneficio de Explosión Arcana, Ventisca deja de tirar de más por Lanzamiento libre y Dedos de Escarcha tira una vez por oleada de Ventisca. Una segunda Piroexplosión seguida ya no usa las cargas de Calentamiento. Poder gélido pasa a ser Magia y se puede disipar, y Toque de la tumba no se activa contra controles que se rompen. Aguante da 15 de salud por punto y las bebidas dan un 25 % más de maná.",
+      "en": "Frostfire Bolt gets Arcane Blast’s benefit only once, Blizzard stops over-rolling for Clearcasting and Fingers of Frost rolls once per Blizzard wave. A second back-to-back Pyroblast no longer uses the Heating Up stacks. Frigid Power becomes Magic and can be dispelled, and Touch of the Grave cannot trigger on breakable crowd control. Stamina gives 15 health per point and drinks give 25% more mana."
+    },
+    "pages": [
+      "changes",
+      "talents-arcane",
+      "talents-fire",
+      "talents-frost",
+      "races",
+      "aoe-farming"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "refs": [
+      "change:frostfire-bolt",
+      "change:arcane-concentration",
+      "change:fingers-of-frost",
+      "change:heating-up",
+      "race:undead",
+      "source:blizzard-hotfixes-2026-11"
+    ],
+    "items": [
+      {
+        "ref": "change:frostfire-bolt",
+        "impact": "nerf",
+        "text": {
+          "es": "Las cargas de Explosión Arcana ya no cuentan el doble.",
+          "en": "Arcane Blast stacks no longer count twice."
+        }
+      },
+      {
+        "ref": "change:arcane-concentration",
+        "impact": "neutral",
+        "text": {
+          "es": "Ventisca ya no tira por Lanzamiento libre en rangos bajos ni dos veces en el rango máximo.",
+          "en": "Blizzard no longer rolls for Clearcasting at low ranks or twice at max rank."
+        }
+      },
+      {
+        "ref": "change:fingers-of-frost",
+        "impact": "nerf",
+        "text": {
+          "es": "Una tirada por oleada de Ventisca, no una por objetivo.",
+          "en": "One roll per Blizzard wave, not one per target."
+        }
+      },
+      {
+        "ref": "change:heating-up",
+        "impact": "nerf",
+        "text": {
+          "es": "La segunda Piroexplosión seguida ya no aprovecha tus cargas activas menos una.",
+          "en": "The second back-to-back Pyroblast no longer benefits from your active stacks minus 1."
+        }
+      }
     ]
   },
   {
@@ -67,6 +203,52 @@
     ],
     "refs": [
       "build:frost-dungeons-aoe"
+    ]
+  },
+  {
+    "id": "2026-11-13-hotfixes",
+    "date": "2026-11-13",
+    "type": "game",
+    "title": {
+      "es": "Hotfixes del 6, 9 y 13 de noviembre: Concentración Arcana y Nova de Escarcha",
+      "en": "Hotfixes of 6, 9 and 13 November: Arcane Concentration and Frost Nova"
+    },
+    "body": {
+      "es": "Concentración Arcana reparte su probabilidad entre el lanzamiento y cada proyectil (daba un 10 % por cada uno), los pulsos de Fogonazo en el suelo ya no gastan Lanzamiento libre y el daño de Ventisca y de los efectos automáticos rompe la Nova de Escarcha. Explosión Arcana dura de verdad 18 s, y el hechizo Investigar no existe: solo Estudiar.",
+      "en": "Arcane Concentration splits its chance between the cast and every bolt (it gave 10% on each), Flamestrike’s ground ticks no longer consume Clearcasting and damage from Blizzard and procs breaks Frost Nova. Arcane Blast really lasts 18 s, and the Research spell does not exist: only Study."
+    },
+    "pages": [
+      "changes",
+      "library",
+      "aoe-farming"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "refs": [
+      "change:arcane-concentration",
+      "change:arcane-blast",
+      "change:frost-nova",
+      "ability:frost-nova",
+      "source:blizzard-hotfixes-2026-11"
+    ],
+    "items": [
+      {
+        "ref": "change:arcane-concentration",
+        "impact": "nerf",
+        "text": {
+          "es": "La probabilidad se reparte entre el lanzamiento y cada proyectil.",
+          "en": "The chance is split between the cast and every bolt."
+        }
+      },
+      {
+        "ref": "change:frost-nova",
+        "impact": "neutral",
+        "text": {
+          "es": "El daño de Ventisca y de los efectos automáticos rompe la congelación.",
+          "en": "Damage from Blizzard and procs breaks the root."
+        }
+      }
     ]
   },
   {

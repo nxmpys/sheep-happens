@@ -204,7 +204,8 @@
     "level": 10,
     "changeIds": [
       "ice-lance",
-      "shatter"
+      "shatter",
+      "frost-nova"
     ],
     "spell": 122,
     "summary": {
@@ -215,7 +216,8 @@
     "sources": [
       "wiki-mage-abilities-classic",
       "blizzard-deep-dive-mage-es"
-    ]
+    ],
+    "updated": "2026-12-11"
   },
   {
     "id": "counterspell",

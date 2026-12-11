@@ -4,6 +4,26 @@
 
 Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de Blizzard que afectan al Mago (**Juego**).
 
+## 2026-12-11
+
+### [Guía] Revisión de fuentes: hotfixes del 6 de noviembre al 10 de diciembre
+
+Repaso de los hotfixes oficiales de Blizzard desde el lanzamiento. Las fichas de Concentración Arcana, Explosión Arcana, Descarga de Pirofrío, Calentamiento y Dedos de Escarcha recogen los arreglos del Mago, hay una ficha nueva para Nova de Escarcha, Toque de la tumba de los no-muertos pasa a las cifras del 8 de diciembre y las builds de Escarcha de área dejan de decir que Ventisca activa Dedos de Escarcha en todo el grupo. Estudiar sustituye a Investigar en Pergaminos y Profesiones.
+
+- **Datos afectados:** Concentración Arcana, Explosión Arcana, Descarga de Pirofrío, Calentamiento, Dedos de Escarcha, Nova de Escarcha, Nova de Escarcha, race:undead, build:frost-leveling-deep, build:frost-dungeons-aoe, WoW: Forever Hotfixes (November–December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
+## 2026-12-08
+
+### [Juego] Toque de la tumba hace un 4 % de daño
+
+Blizzard ajusta la racial de los no-muertos al aumento de Aguante: ahora daña un 4 % de tu salud máxima (era un 5 %) y cura un 25 % más que ese daño.
+
+- ◆ Igual: **race:undead**: Menos daño y más curación relativa: la curación total no cambia, según las notas de Blizzard.
+
+- **Datos afectados:** race:undead, WoW: Forever Hotfixes (November–December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
 ## 2026-12-07
 
 ### [Guía] Nueva guía: preparación para banda
@@ -11,6 +31,20 @@ Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de
 Nueva página en Guías con todo lo que necesita un Mago para las bandas del 9 de diciembre: las tres builds de banda más planeadas, el mejor equipo de Arcano y de Fuego con su versión económica, el conjunto de hechicero, los abalorios de cada banda, los encantamientos y los consumibles, con la Poción de purga elemental antes del combate. Builds nuevas: Arcano y Fuego de banda y Arcano profundo. Fuego profundo pasa a 16/32/3, con Combustión, como la de Wowhead. Todo es teórico hasta que abran las bandas.
 
 - **Datos afectados:** build:raid-arcane-fire, build:raid-arcane, build:raid-fire
+
+## 2026-12-01
+
+### [Juego] Hotfix del 1 de diciembre: arreglos del Mago
+
+Descarga de Pirofrío recibe una sola vez el beneficio de Explosión Arcana, Ventisca deja de tirar de más por Lanzamiento libre y Dedos de Escarcha tira una vez por oleada de Ventisca. Una segunda Piroexplosión seguida ya no usa las cargas de Calentamiento. Poder gélido pasa a ser Magia y se puede disipar, y Toque de la tumba no se activa contra controles que se rompen. Aguante da 15 de salud por punto y las bebidas dan un 25 % más de maná.
+
+- ▼ Empeora: **Descarga de Pirofrío**: Las cargas de Explosión Arcana ya no cuentan el doble.
+- ◆ Igual: **Concentración Arcana**: Ventisca ya no tira por Lanzamiento libre en rangos bajos ni dos veces en el rango máximo.
+- ▼ Empeora: **Dedos de Escarcha**: Una tirada por oleada de Ventisca, no una por objetivo.
+- ▼ Empeora: **Calentamiento**: La segunda Piroexplosión seguida ya no aprovecha tus cargas activas menos una.
+
+- **Datos afectados:** Descarga de Pirofrío, Concentración Arcana, Dedos de Escarcha, Calentamiento, race:undead, WoW: Forever Hotfixes (November–December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
 
 ## 2026-11-23
 
@@ -27,6 +61,18 @@ Las builds se agrupan en leveo, PvE (mazmorras y banda) y JcJ, y dentro de cada 
 Primera build de mazmorras de nivel 60: Escarcha con Ventisca mejorada, Alcance ártico, Canalización de Escarcha y Cono de frío mejorado para el área, Barrera de hielo para canalizar sin retrasos y 18 puntos en Arcano para el maná.
 
 - **Datos afectados:** build:frost-dungeons-aoe
+
+## 2026-11-13
+
+### [Juego] Hotfixes del 6, 9 y 13 de noviembre: Concentración Arcana y Nova de Escarcha
+
+Concentración Arcana reparte su probabilidad entre el lanzamiento y cada proyectil (daba un 10 % por cada uno), los pulsos de Fogonazo en el suelo ya no gastan Lanzamiento libre y el daño de Ventisca y de los efectos automáticos rompe la Nova de Escarcha. Explosión Arcana dura de verdad 18 s, y el hechizo Investigar no existe: solo Estudiar.
+
+- ▼ Empeora: **Concentración Arcana**: La probabilidad se reparte entre el lanzamiento y cada proyectil.
+- ◆ Igual: **Nova de Escarcha**: El daño de Ventisca y de los efectos automáticos rompe la congelación.
+
+- **Datos afectados:** Concentración Arcana, Explosión Arcana, Nova de Escarcha, Nova de Escarcha, WoW: Forever Hotfixes (November–December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
 
 ## 2026-11-10
 
