@@ -2,45 +2,45 @@
 pageId: aoe-farming
 locale: en
 title: Mage AoE farming
-seoTitle: Mage AoE Farming in WoW Forever, rotation and spots
-description: 'How to AoE farm as a Mage in WoW Forever: how to pull, which spells and talents you need, two rotations step by step, mana, macros and where to farm at each level.'
-lead: What you need, the rotations and where to do it.
+seoTitle: 'WoW Forever Mage AoE Farming: Leveling Spots and Gold'
+description: 'Mage AoE farming in WoW Forever: leveling spots from 10 to 60, level 60 gold in Dire Maul North and Silithus, rotations, build and macros.'
+lead: To level up or to make gold at level 60.
 gameVersion: forever-launch-2026-11
 published: 2026-10-15
-reviewed: 2026-11-29
+reviewed: 2026-12-17
 reviewedBy: Sheep Happens
 status: published
 verification: analysis
 wide: true
-sources: [blizzard-deep-dive-mage, blizzard-deep-dive-mage-es, blizzard-dev-notes, blizzard-hotfixes-2026-11, icyveins-world-first-60, conquestcapped-mage-leveling, maxroll-mage-leveling, mobalytics-kargoz-aoe, restedxp-forever-mage-aoe, forg-mage-aoe-spiders, wiki-arcane-concentration, icyveins-classic-aoe-leveling, wowhead-forever-talent-calc, blizzard-forums-revelation]
-tags: [aoe farming, mage aoe, aoe grinding, aoe leveling, grinding spots, farming spots, arcane explosion, blizzard, flamestrike, arcane concentration, world first 60, dreadmurk shore, lost rigger cove, dalson's tears, mage macros, rank 1 frostbolt, cannibalize, thrill of adventure]
+sources: [blizzard-deep-dive-mage, blizzard-deep-dive-mage-es, blizzard-dev-notes, blizzard-hotfixes-2026-11, blizzard-hotfixes-2026-12, blizzard-blackmaw-farm, conquestcapped-mage-aoe-farming, conquestcapped-solo-dungeon-farming, warcrafttavern-forever-mage-aoe, blizzard-forums-sunken-temple-farm, blizzard-forums-kroldok-farm, icyveins-world-first-60, conquestcapped-mage-leveling, maxroll-mage-leveling, mobalytics-kargoz-aoe, restedxp-forever-mage-aoe, forg-mage-aoe-spiders, wiki-arcane-concentration, icyveins-classic-aoe-leveling, wowhead-forever-talent-calc, blizzard-forums-revelation]
+tags: [aoe farming, mage aoe, aoe grinding, aoe leveling, grinding spots, farming spots, mage gold farm, gold farming, dire maul north, hyenas, crystal vale, silithus, sunken temple, krol'dok, 5 instances per hour, reset dungeon, arcane explosion, blizzard, flamestrike, arcane concentration, world first 60, dreadmurk shore, lost rigger cove, dalson's tears, mage macros, rank 1 frostbolt, cannibalize, thrill of adventure]
 ---
 
 <Tiles min={13}>
-<Tile title="How it works" icon="spell_frost_frostnova" to="aoe-farming" hash="how-it-works">
+<Tile title="Level up" icon="spell_frost_icestorm" to="aoe-farming" hash="where-to-farm" goal="xp">
 
-The idea in three steps.
+Spots from 10 to 60 by your level and faction.
+
+</Tile>
+<Tile title="Gold at level 60" icon="inv_misc_coin_17" to="aoe-farming" hash="where-to-farm" goal="gold">
+
+Dire Maul North, Silithus and what I do not recommend.
+
+</Tile>
+<Tile title="The rotations" icon="spell_frost_frostnova" to="aoe-farming" hash="the-rotations">
+
+Short, with Blizzard and the dungeon pull.
 
 </Tile>
 <Tile title="What you need" icon="spell_fire_selfdestruct" to="aoe-farming" hash="what-you-need">
 
-Spells and talents.
-
-</Tile>
-<Tile title="The rotations" icon="spell_frost_icestorm" to="aoe-farming" hash="the-rotations">
-
-Step by step, on a sketch.
-
-</Tile>
-<Tile title="Where to farm" icon="inv_misc_gem_emerald_01" to="aoe-farming" hash="where-to-farm">
-
-Spots by level and faction.
+Spells and talents from 10 to 60.
 
 </Tile>
 </Tiles>
 
-<Callout variant="warning" title="Measured in a group, not solo">
-  The world's first level 60s were three Mages, a Paladin and a Shaman who AoE farmed from level 35. Nobody has measured yet whether a solo Mage levels faster this way than questing. The rotations come from community guides and from my own analysis, and I will test them myself.
+<Callout variant="warning" title="Community numbers">
+  Nobody has measured yet how much experience per hour a solo Mage gets against questing. Gold per hour comes from community guides with late November prices, and it changes with every realm and every hotfix. I describe the routes in my own words and I will test them myself.
 </Callout>
 
 ## How it works
@@ -121,12 +121,12 @@ Up to 6% hit with all spells: fewer resisted Frost Novas, which is how pulls are
 </Tile>
 <Tile title="Ice Barrier" spell="Ice Barrier" school="frost">
 
-Replaces **Mana Shield** at the start of the pull, if you have it. It also raises your Frost damage by 15% for 1 min, and by 5% more while it holds. <Status status="verified" compact />
+Replaces **Mana Shield** at the start of the pull, if you have it. It also raises your Frost damage by 15% for 1 min, and by 5% more while it holds. Since 11 December its ranks 1 to 3 absorb more, like the low ranks of Mana Shield. <Status status="verified" compact />
 
 </Tile>
 <Tile title="Arcane Concentration" spell="Arcane Concentration" school="arcane">
 
-Saves mana, but no longer defines AoE farming: an area spell gets one chance to trigger it. <Status status="verified" compact />
+Saves mana, but no longer defines AoE farming: an area spell gets one chance to trigger it. Spend every Clearcasting on a top-rank Blizzard. <Status status="verified" compact />
 
 </Tile>
 <Tile title="Not Frostbite" spell="Frostbite" school="frost">
@@ -140,13 +140,15 @@ The leveling builds are in <BuildLink use="leveling">Builds</BuildLink>.
 
 ## The rotations
 
-The short one is the most reliable, according to community guides, and it works with any tree. Use the Blizzard one only when you have room to channel it fully: if they reach you first, switch to Arcane Explosion. Pick a step, or press Play. <Status status="reported" />
+The short one is the most reliable, according to community guides, and it works with any tree. Use the Blizzard one only when you have room to channel it fully: if they reach you first, switch to Arcane Explosion. The dungeon pull is the Dire Maul North hyenas one, at level 60. Pick a step, or press Play. <Status status="reported" />
 
 <AoeArena />
 
 **If one is left standing and you have Ice Lance,** finish it while it is still frozen or with a **Fingers of Frost** charge: it deals much more damage to frozen enemies. <Status status="reported" compact />
 
 **Blizzard pays per tick, not per enemy.** Four enemies taking all 8 ticks give you twice the damage per mana of four taking only 4. Cast it where they are going, not where they stand, and do not spend another one on a nearly dead pack: finish it with Cone of Cold or Arcane Explosion. <Status status="reported" compact />
+
+**Rank 1 Blizzard to gather, top rank to kill.** Guides use rank 1 to slow the front ones for little mana and the top rank for damage, because lower ranks do not trigger Clearcasting. <Status status="reported" compact />
 
 **If Frost Nova is resisted, reset the pull:** do not try to save it. **Blink** away, **Ice Block** if everything goes wrong, and **Cold Snap** if you need another Nova. <Status status="reported" compact />
 
@@ -160,6 +162,7 @@ Mana is what stops you most. Count the whole cycle, from pulling to finishing yo
 - **Mage Armor, from level 34**, if enemies barely reach you: in Forever, half of your regeneration keeps going while you cast. **Arcane Meditation** 3/3 adds another half. <Status status="verified" compact /> Whether they add up, nobody has checked. <Status status="pending" compact />
 - **Thrill of Adventure 5/5.** Every killing blow returns 5% of your health and mana over 10 s. <Status status="verified" compact /> Whether it stacks when you kill several at once is not known. <Status status="pending" compact /> It is in <PageLink to="legacy">Legacy</PageLink>.
 - **Undead: Cannibalize.** Next to a Humanoid or Undead corpse you recover 35% of your health and mana over 10 s, every 2 min. Nearly every spot on the list is Humanoids or Undead. <Status status="verified" compact />
+- **Drinks give 25% more mana** since 1 December. <Status status="verified" compact /> Whether that includes conjured water, I have not checked. <Status status="pending" compact />
 - **Drink while they respawn**, not after every pack. **Evocation** and your **mana gem** (level 28) chain one more. <Status status="reported" compact />
 - **Potions.** Mana and healing potions share a cooldown. With Engineering, bombs and grenades save pulls that go wrong. <Status status="reported" compact />
 - **If you always farm the same place, set up camp:** Alchemy's Mana Well restores mana and Tailoring's banner gives Spirit. See <PageLink to="professions">Professions</PageLink>. <Status status="reported" compact />
@@ -169,13 +172,16 @@ Mana is what stops you most. Count the whole cycle, from pulling to finishing yo
 
 ## Where to farm
 
-Pick the spot by **your spell ranks**, not by enemy color: what matters is whether your area spells kill them fast. Once the spot turns green, move on. <Status status="reported" />
-
-Up to level 22, AoE the enemies of kill quests: that is what RestedXP's Mage AoE routes for Forever do, in Darkshore, Westfall, Redridge, the Barrens and Stonetalon. <Status status="reported" compact />
+Pick **Leveling** or **Gold**, then your level range. Spots with a link have their route further down.
 
 <SpotFinder />
 
-The pending spots come from Classic and nobody has tested them in Forever. <Status status="pending" compact />
+### For leveling
+
+- **Pick the spot by your spell ranks**, not by enemy color: what matters is whether your area spells kill them fast. Once the spot turns green, move on. <Status status="reported" compact />
+- **Up to level 22**, AoE the enemies of kill quests: that is what RestedXP's Mage AoE routes for Forever do, in Darkshore, Westfall, Redridge, the Barrens and Stonetalon. <Status status="reported" compact />
+- **From 30 to 60**, the spots marked Community come from Warcraft Tavern's AoE guide for Forever, which includes Riverglades; the pending ones come from Classic and nobody has tested them in Forever. <Status status="pending" compact />
+- **Dungeons give little experience per enemy.** A kill in a dungeon gives less than in Classic, even after November's 50% increase. <Status status="reported" compact /> Since November it also gives nothing to anyone in the group if the enemies are trivial to any member. <Status status="verified" compact />
 
 ### The Thunder Bluff spiders
 
@@ -192,6 +198,70 @@ The AoE spot community guides cite most. Take the north elevator down from Thund
 
 They played as a group and switched layers to find fresh spawns: a solo Mage will not keep that pace. <Status status="analysis" compact />
 
+## Gold at level 60
+
+At level 60, AoE no longer gives experience: it gives gold, leather and loot to sell. The leveling AoE build works as it is: Improved Blizzard and Permafrost to slow, Ice Block, Cold Snap and Ice Barrier to survive, and Arcane Concentration and Arcane Meditation for mana. It is in <BuildLink use="leveling">Leveling builds</BuildLink>. <Status status="analysis" />
+
+### Before you go in: 5 entries an hour
+
+Since 20 November Blizzard limits entries to **5 per hour into each dungeon** (was 10). <Status status="verified" compact /> A community guide says since 16 December that it is 5 in total across all dungeons, and players report that Dire Maul East and North count as one. <Status status="reported" compact /> So aim for runs of about 12 minutes: going faster only makes you wait.
+
+To reset the dungeon you must lead the group and be outside. If you farm alone, invite an alt from your account, leave and reset from it. <Status status="reported" compact />
+
+### Dire Maul North hyenas
+
+The Mage gold farm most guides recommend, because the hyenas only melee and walk all the way to you. <Status status="reported" />
+
+<Pieces>
+
+- **Level and access.** Level 60; the **Gordok Mastiffs** are level 57 to 59 beasts in the courtyard past the entrance of Dire Maul North, in Feralas. Before your first run, get the **Crescent Key** from Pusillin in Dire Maul East: it opens the North door and a room with a vendor to repair and sell without leaving.
+- **Gear and consumables.** Intellect and Stamina before spell damage; **Enchant Boots - Minor Speed** so they do not catch you while you gather them; a **Superior Mana Potion** on every cooldown, a **Swiftness Potion** to get out if it goes wrong, and your **Mana Ruby** made before every run.
+- **The pull.** Shields up. Pull the patrol as it walks past the other packs so they all join. Rank 1 Blizzard on the front ones, one or two ticks, and keep walking: the back ones catch up. In a corner, **Ice Block** facing the way out until they are all on you; cancel it and Blink with the same key. Now they are stacked: two or three top-rank Blizzards, and Cone of Cold with Cold Snap to finish. It is in the sketch under <a href="#the-rotations">The rotations</a>.
+- **Run length.** About 12 minutes per run, which fits the entry limit.
+- **Gold per hour.** 35 to 50 gold with Skinning, according to ConquestCapped (prices from a PvP realm Auction House in late November, guide updated on 16 December). Players quote 32 to 70. Nearly all the value is **Rugged Leather**: without Skinning (285 to 295 skill) it is not worth it.
+- **What can go wrong.** Move right as you cancel Ice Block and the whole pack hits you, and the hyenas leave a bleed. Ice Block right against a wall and Blink can stop at it and leave you in the middle. If one breaks away, Polymorph it and finish it last. Dying costs you the pull and 10 to 20 minutes.
+
+</Pieces>
+
+**Guard Mol'dar**, the first ogre boss, drops blue weapons that sell well, but he hits hard, knocks you back and enrages: leave him until you have the pull down. <Status status="reported" compact />
+
+### The Crystal Vale
+
+The gold farm with no dungeon, in northwest Silithus: it does not count towards the entry limit. <Status status="reported" />
+
+<Pieces>
+
+- **Level and access.** From 55; **Desert Rumblers** (56-58) around (23, 14) and **Dust Stormers** (55-57) across the rest of the valley. They are elementals with no dangerous abilities.
+- **The pull.** 6 to 8 enemies with Ice Lance or your wand. Gather them on you with Arcane Explosion, Frost Nova and step away. Blizzard in the last second of the Nova, because its damage breaks it, and finish with Cone of Cold and Arcane Explosion: it is the Blizzard rotation of the sketch.
+- **Gold per hour.** 25 to 35 gold, mostly in essences and elemental materials, from the same guide and date. No Skinning needed.
+- **What can go wrong.** It is open world: other Mages and, on PvP realms, players of the other faction.
+
+</Pieces>
+
+### What I do not recommend
+
+Some pulls pay more, but they rely on enemies not being able to reach you from a ledge or high ground. Players argue whether that is abusing enemy pathing, and Blizzard has not answered. When a spot pays far more than the rest Blizzard tends to adjust it, and with Blackmaw Hold's mistaken loot it removed the gold and suspended accounts that farmed it knowingly. <Status status="verified" />
+
+<Pieces>
+
+- **Sunken Temple.** The dragonkin are dragged to the Shade of Eranikus and killed from a ledge. ConquestCapped estimates 35 to 50 gold an hour with Skinning; on the official forum, some players call it pathing abuse and others say it has always been there. <Status status="reported" compact />
+- **Krol'dok Stronghold.** A pull of 50 or 60 level 40 to 42 ogres that holds because they cannot climb up to you. People quote 50 to 80 gold an hour; one player reported it on the forum as abuse of broken pathing. <Status status="reported" compact />
+
+</Pieces>
+
+### No tested route
+
+<Pieces>
+
+- **Zul'Farrak graveyard.** Players quote up to about 60 gold an hour at level 60, but I found no Forever route I could check, and the Classic one also used high ground. <Status status="pending" compact />
+- **Dire Maul East lashers.** Only sites that do not explain where their numbers come from mention it. <Status status="pending" compact />
+- **The Shaper's Terrace.** Since 15 December its bosses drop Tarnished Undermine Reals, but I found no Mage pull I can verify. <Status status="pending" compact />
+- **Scarlet Monastery (34-41).** For leveling, given what dungeon enemies give, there is no data that it beats AoE in the world. <Status status="pending" compact />
+
+</Pieces>
+
+More ways to make gold as a Mage, without AoE, in <PageLink to="gold">Gold for Mages</PageLink>.
+
 ## Before you pull
 
 <Pieces>
@@ -200,8 +270,9 @@ They played as a group and switched layers to find fresh spawns: a solo Mage wil
 - **Count on respawns.** Blizzard sped them up for launch, more the lower the zone's level, and will bring the low zones back to usual rates once the rush of new characters settles. On 5 November it fixed some Dustwallow Marsh murlocs respawning too quickly. <Status status="verified" compact />
 - **Choose the ground.** No fears, knockbacks or ranged attacks, and open ground with no obstacles that split the pack. <Status status="analysis" compact />
 - **Watch the realm.** On PvP realms, contested spots attract Rogues waiting for you to run out of mana. <Status status="analysis" compact />
-- **Revelation is no longer worth it for Blizzard.** This weapon enchant (Enchanting 140) gave a whole Blizzard +100% crit chance; since 24 November it only empowers one tick, players report. Blizzard has not announced it. <Status status="reported" compact />
-- **Undead.** Touch of the Grave can break Frost Nova, according to one guide. <Status status="reported" compact /> See <PageLink to="races">Races</PageLink>.
+- **Revelation is no longer worth it for Blizzard.** This weapon enchant (Enchanting 140) gave a whole Blizzard +100% crit chance; since 24 November it only rolls once per wave and no longer affects the whole channel, according to the official 25 November hotfix. <Status status="verified" compact />
+- **World enemies hit 20% harder** since 1 December, and those in level 50+ dungeons 10% harder. In return, each point of Stamina gives 15 health instead of 10: Blizzard puts it at about 25% more health while leveling. <Status status="verified" compact />
+- **Undead.** Touch of the Grave no longer triggers on targets rooted by Frost Nova since 1 December. <Status status="verified" compact /> See <PageLink to="races">Races</PageLink>.
 
 </Pieces>
 
@@ -230,6 +301,21 @@ For the English client. Create them with `/macro` and drag them to your bar. <St
 #showtooltip Counterspell
 /stopcasting
 /cast [@mouseover,harm,nodead][] Counterspell
+```
+
+**Rank 1 Blizzard**, to slow the front ones and gather the pack:
+
+```
+#showtooltip Blizzard
+/cast Blizzard(Rank 1)
+```
+
+**Leave Ice Block with Blink** in one press, the core of the dungeon pull:
+
+```
+#showtooltip Blink
+/cancelaura Ice Block
+/cast Blink
 ```
 
 **A wand that does not switch off** when you press the key twice:
@@ -263,30 +349,36 @@ Blizzard deliberately cut Mage mass farming, because it was used for fast gold a
 ## What is not known yet
 
 <Pending
-  why="There is no experience-per-hour data for a solo Mage in Forever, and no damage values for the area spells. Nor is it known whether Thrill of Adventure stacks when you kill several at once, or whether Mage Armor and Arcane Meditation add up. Blizzard has not said when it will slow respawns in low-level zones, and it plans a large class tuning pass once it has data from players past level 30."
-  next="I will compare farming with questing, and test the spots for each level range and the macros."
+  why="There is no experience-per-hour data for a solo Mage in Forever. Nor is it known whether the limit is 5 entries per dungeon or 5 in total, whether Thrill of Adventure stacks when you kill several at once, whether Mage Armor and Arcane Meditation add up, or whether Blizzard will touch the ledge pulls of Sunken Temple and Krol'dok Stronghold."
+  next="I will test the Dire Maul North hyenas and the Crystal Vale, the entry limit and the pending spots from 30 to 60."
 />
 
 ## Frequently asked questions
 
 <Faq>
   <FaqItem q="Can Mages AoE farm in WoW Forever?" status="reported">
-    Yes, but with smaller packs than in Classic: 3 to 7 melee enemies, with Frost Nova, Flamestrike, Cone of Cold and Arcane Explosion. Huge Blizzard pulls no longer work.
-  </FaqItem>
-  <FaqItem q="Is it still the fastest way to level?" status="reported">
-    In a group, yes: the world's first level 60s were three Mages, a Paladin and a Shaman who AoE farmed from level 35 and got there in 52 hours. For a solo Mage, nobody has measured it yet.
+    Yes, but with smaller packs than in Classic: 3 to 7 melee enemies in the open world, with Frost Nova, Flamestrike, Cone of Cold and Arcane Explosion. Big pulls need Ice Block and a corner, like the Dire Maul North hyenas.
   </FaqItem>
   <FaqItem q="From what level can I AoE farm?" status="reported">
     From level 14, with Arcane Explosion and small packs. The Blizzard rotation needs Blizzard (level 20) and Improved Blizzard 3/3 in your talents.
   </FaqItem>
-  <FaqItem q="How do I get enemies to arrive together?" status="reported">
-    Pull the farthest one first with rank 1 Fireball, which has 35 yd range, and slow the ones running ahead with rank 1 Frostbolt. For casters, Counterspell them or break line of sight so they come to you.
+  <FaqItem q="What are the best AoE leveling spots?" status="reported">
+    From 23 to 30, the spiders on the plateau northwest of Thunder Bluff (Horde); for the Alliance, the Wetlands gnolls and Duskwood. From 35 to 60, the spots of the world first 60 route: Dreadmurk Shore, Ruins of Zul'Mamwe, Lost Rigger Cove and Dalson's Tears.
+  </FaqItem>
+  <FaqItem q="Where does a Mage farm gold at level 60?" status="reported">
+    On the Dire Maul North hyenas (35 to 50 gold an hour with Skinning) and, without a dungeon, in the Crystal Vale in Silithus (25 to 35). The numbers are ConquestCapped's, with late November prices.
+  </FaqItem>
+  <FaqItem q="How many times can I enter a dungeon per hour?" status="verified">
+    Five times per hour into each dungeon since 20 November, according to Blizzard. A community guide says it is five in total; that is unconfirmed.
+  </FaqItem>
+  <FaqItem q="Can I get banned for AoE farming?" status="verified">
+    Not for farming: Blizzard says finding good spots is part of the game. It does act on what is clearly a bug: it removed the gold and suspended accounts for knowingly farming a Blackmaw Hold pack that dropped elite loot by mistake. Pulls that rely on enemies not reaching you from a ledge are under discussion.
+  </FaqItem>
+  <FaqItem q="Does Revelation still work with Blizzard?" status="verified">
+    Only partly: since 25 November it rolls once per wave and its crit only covers that wave, not the whole channel.
   </FaqItem>
   <FaqItem q="Why does it not work like in Classic?" status="verified">
-    Blizzard cut Improved Blizzard's slow from 65% to 40%, shortened Cone of Cold and changed Permafrost, to rein in mass farming for gold and experience.
-  </FaqItem>
-  <FaqItem q="What is the best AoE farming spot?" status="reported">
-    From 23 to 30, the most popular is the spiders on the plateau northwest of Thunder Bluff (Horde); for the Alliance, the Wetlands gnolls and Duskwood. From 35 to 60, the spots of the world first 60 route: Dreadmurk Shore, Ruins of Zul'Mamwe, Lost Rigger Cove and Dalson's Tears.
+    Blizzard cut Improved Blizzard's slow from 65% to 40%, shortened Cone of Cold and changed Permafrost, to rein in mass farming for gold and experience. Since 13 November, Blizzard damage also breaks Frost Nova.
   </FaqItem>
 </Faq>
 

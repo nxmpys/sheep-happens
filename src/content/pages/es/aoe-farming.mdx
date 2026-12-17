@@ -2,45 +2,45 @@
 pageId: aoe-farming
 locale: es
 title: Farmeo en área
-seoTitle: Farmeo AoE de Mago en WoW Forever, rotación y zonas
-description: 'Farmeo en área con el Mago en WoW Forever: cómo atraer, hechizos y talentos, dos rotaciones paso a paso, maná, macros y dónde farmear en cada nivel.'
-lead: Qué necesitas, las rotaciones y dónde hacerlo.
+seoTitle: 'Farmeo AoE de Mago en WoW Forever: zonas, leveo y oro'
+description: 'Farmeo en área con el Mago en WoW Forever: zonas del 10 al 60 para subir de nivel, oro a nivel 60 en La Masacre Norte y Silithus, rotaciones, build y macros.'
+lead: Para subir de nivel o para hacer oro a nivel 60.
 gameVersion: forever-launch-2026-11
 published: 2026-10-15
-reviewed: 2026-11-29
+reviewed: 2026-12-17
 reviewedBy: Sheep Happens
 status: published
 verification: analysis
 wide: true
-sources: [blizzard-deep-dive-mage, blizzard-deep-dive-mage-es, blizzard-dev-notes, blizzard-hotfixes-2026-11, icyveins-world-first-60, conquestcapped-mage-leveling, maxroll-mage-leveling, mobalytics-kargoz-aoe, restedxp-forever-mage-aoe, forg-mage-aoe-spiders, wiki-arcane-concentration, icyveins-classic-aoe-leveling, wowhead-forever-talent-calc, blizzard-forums-revelation]
-tags: [farmeo aoe, farmeo en área, aoe mago, aoe farming, mage aoe, leveo en área, zonas de farmeo, grinding, deflagración arcana, ventisca, flamestrike, concentración arcana, primer 60 del mundo, playa tenebruma, cala del aparejo perdido, llanto de dalson, macros de mago, descarga de escarcha rango 1, canibalizar, emoción de la aventura]
+sources: [blizzard-deep-dive-mage, blizzard-deep-dive-mage-es, blizzard-dev-notes, blizzard-hotfixes-2026-11, blizzard-hotfixes-2026-12, blizzard-blackmaw-farm, conquestcapped-mage-aoe-farming, conquestcapped-solo-dungeon-farming, warcrafttavern-forever-mage-aoe, blizzard-forums-sunken-temple-farm, blizzard-forums-kroldok-farm, icyveins-world-first-60, conquestcapped-mage-leveling, maxroll-mage-leveling, mobalytics-kargoz-aoe, restedxp-forever-mage-aoe, forg-mage-aoe-spiders, wiki-arcane-concentration, icyveins-classic-aoe-leveling, wowhead-forever-talent-calc, blizzard-forums-revelation]
+tags: [farmeo aoe, farmeo en área, aoe mago, aoe farming, mage aoe, leveo en área, zonas de farmeo, grinding, oro mago, farmeo de oro, la masacre norte, hienas, vega de cristal, silithus, templo sumergido, krol'dok, 5 entradas por hora, reiniciar mazmorra, deflagración arcana, ventisca, flamestrike, concentración arcana, primer 60 del mundo, playa tenebruma, cala del aparejo perdido, llanto de dalson, macros de mago, descarga de escarcha rango 1, canibalizar, emoción de la aventura]
 ---
 
 <Tiles min={13}>
-<Tile title="Cómo funciona" icon="spell_frost_frostnova" to="aoe-farming" hash="cómo-funciona">
+<Tile title="Subir de nivel" icon="spell_frost_icestorm" to="aoe-farming" hash="dónde-farmear" goal="xp">
 
-La idea en tres pasos.
+Zonas del 10 al 60 según tu nivel y facción.
+
+</Tile>
+<Tile title="Oro a nivel 60" icon="inv_misc_coin_17" to="aoe-farming" hash="dónde-farmear" goal="gold">
+
+La Masacre Norte, Silithus y lo que no recomiendo.
+
+</Tile>
+<Tile title="Las rotaciones" icon="spell_frost_frostnova" to="aoe-farming" hash="las-rotaciones">
+
+Corta, con Ventisca y el tirón de mazmorra.
 
 </Tile>
 <Tile title="Qué necesitas" icon="spell_fire_selfdestruct" to="aoe-farming" hash="qué-necesitas">
 
-Hechizos y talentos.
-
-</Tile>
-<Tile title="Las rotaciones" icon="spell_frost_icestorm" to="aoe-farming" hash="las-rotaciones">
-
-Paso a paso, sobre un esquema.
-
-</Tile>
-<Tile title="Dónde farmear" icon="inv_misc_gem_emerald_01" to="aoe-farming" hash="dónde-farmear">
-
-Zonas por nivel y facción.
+Hechizos y talentos del 10 al 60.
 
 </Tile>
 </Tiles>
 
-<Callout variant="warning" title="Medido en grupo, no en solitario">
-  Los primeros nivel 60 del mundo fueron tres Magos, un Paladín y un Chamán que farmearon en área desde el nivel 35. Nadie ha medido todavía si un Mago solo sube así más rápido que con misiones. Las rotaciones salen de guías de la comunidad y de mi propio análisis, y las probaré yo mismo.
+<Callout variant="warning" title="Cifras de la comunidad">
+  Nadie ha medido todavía cuánta experiencia por hora saca un Mago solo frente a las misiones. El oro por hora sale de guías de la comunidad con precios de finales de noviembre, y cambia con cada reino y cada hotfix. Las rutas las describo con mis palabras y las probaré yo mismo.
 </Callout>
 
 ## Cómo funciona
@@ -121,12 +121,12 @@ Un 15 % más de crítico con Fogonazo. Con Trizar, 65 puntos más sobre el grupo
 </Tile>
 <Tile title="Barrera de hielo" spell="Ice Barrier" school="frost">
 
-Sustituye a **Escudo de maná** al empezar el tirón, si la tienes. Además, sube un 15 % tu daño de Escarcha durante 1 min, y un 5 % más mientras aguanta. <Status status="verified" compact />
+Sustituye a **Escudo de maná** al empezar el tirón, si la tienes. Además, sube un 15 % tu daño de Escarcha durante 1 min, y un 5 % más mientras aguanta. Desde el 11 de diciembre, sus rangos 1 a 3 absorben más, igual que los rangos bajos de Escudo de maná. <Status status="verified" compact />
 
 </Tile>
 <Tile title="Concentración Arcana" spell="Arcane Concentration" school="arcane">
 
-Ahorra maná, pero ya no define el farmeo en área: un hechizo de área tiene una sola oportunidad de activarla. <Status status="verified" compact />
+Ahorra maná, pero ya no define el farmeo en área: un hechizo de área tiene una sola oportunidad de activarla. Gasta cada Lanzamiento libre en una Ventisca de rango máximo. <Status status="verified" compact />
 
 </Tile>
 <Tile title="Mordiescarcha, no" spell="Frostbite" school="frost">
@@ -140,13 +140,15 @@ Las builds de leveo están en <BuildLink use="leveling">Builds</BuildLink>.
 
 ## Las rotaciones
 
-La corta es la más fiable, según las guías de la comunidad, y sirve con cualquier rama. La de Ventisca solo si tienes espacio para canalizarla entera: si te alcanzan antes, cambia a Deflagración Arcana. Elige un paso o pulsa Reproducir. <Status status="reported" />
+La corta es la más fiable, según las guías de la comunidad, y sirve con cualquier rama. La de Ventisca solo si tienes espacio para canalizarla entera: si te alcanzan antes, cambia a Deflagración Arcana. El tirón de mazmorra es el de las hienas de La Masacre Norte, a nivel 60. Elige un paso o pulsa Reproducir. <Status status="reported" />
 
 <AoeArena />
 
 **Si queda alguno suelto y tienes Lanza de hielo,** remátalo con ella mientras sigue congelado o con una carga de **Dedos de Escarcha**: contra enemigos congelados hace mucho más daño. <Status status="reported" compact />
 
 **Ventisca rinde por pulsos, no por enemigos.** Cuatro enemigos que reciben los 8 pulsos te dan el doble de daño por maná que cuatro que solo reciben 4. Lánzala donde van a estar, no donde están, y no gastes otra en un grupo casi muerto: remátalo con Cono de frío o Deflagración Arcana. <Status status="reported" compact />
+
+**Ventisca de rango 1 para juntar, de rango máximo para matar.** Las guías usan el rango 1 para frenar a los de delante por poco maná y el máximo para el daño, porque los rangos bajos no activan Lanzamiento libre. <Status status="reported" compact />
 
 **Si resisten la Nova de Escarcha, reinicia el tirón:** no intentes salvarlo. **Traslación** y aléjate; **Bloqueo de hielo** si todo se tuerce, y **Mordedura helada** si te hace falta otra Nova. <Status status="reported" compact />
 
@@ -160,6 +162,7 @@ El maná es lo que más te para. Cuenta el ciclo entero, de atraer a terminar de
 - **Armadura de mago, desde el nivel 34**, si los enemigos apenas te alcanzan: en Forever, la mitad de tu regeneración sigue mientras lanzas. **Meditación Arcana** 3/3 da otra mitad. <Status status="verified" compact /> Si se suman, nadie lo ha comprobado. <Status status="pending" compact />
 - **Emoción de la aventura 5/5.** Cada golpe de gracia te devuelve un 5 % de salud y maná en 10 s. <Status status="verified" compact /> No se sabe si se acumula al matar a varios a la vez. <Status status="pending" compact /> Está en <PageLink to="legacy">Legado</PageLink>.
 - **No-muertos: Canibalizar.** Junto al cadáver de un humanoide o un no-muerto recuperas un 35 % de salud y maná en 10 s, cada 2 min. Casi todas las zonas de la lista son de humanoides o no-muertos. <Status status="verified" compact />
+- **Las bebidas dan un 25 % más de maná** desde el 1 de diciembre. <Status status="verified" compact /> Si cuenta también para el agua conjurada, no lo he comprobado. <Status status="pending" compact />
 - **Bebe mientras reaparecen**, no al terminar cada grupo. **Evocación** y la **gema de maná** (nivel 28), para encadenar uno más. <Status status="reported" compact />
 - **Pociones.** Las de maná y las de curación comparten reutilización. Con Ingeniería, las bombas y granadas salvan tirones que se tuercen. <Status status="reported" compact />
 - **Si farmeas siempre en el mismo sitio, monta el campamento:** el Mana Well de Alquimia regenera maná y el estandarte de Sastrería da Espíritu. Ver <PageLink to="professions">Profesiones</PageLink>. <Status status="reported" compact />
@@ -169,13 +172,16 @@ El maná es lo que más te para. Cuenta el ciclo entero, de atraer a terminar de
 
 ## Dónde farmear
 
-Elige la zona por **tus rangos de hechizo**, no por el color de los enemigos: lo que importa es si tus hechizos de área los matan rápido. Cuando la zona se vuelva verde, cambia de sitio. <Status status="reported" />
-
-Hasta el nivel 22, haz el área sobre los enemigos de las misiones de «mata X»: es lo que hacen las rutas de Mago en área de RestedXP para Forever, en Costa Oscura, Páramos de Poniente, Montañas Crestagrana, Los Baldíos y Sierra Espolón. <Status status="reported" compact />
+Elige **Subir de nivel** u **Oro** y después tu tramo de nivel. Los sitios con enlace tienen su ruta más abajo.
 
 <SpotFinder />
 
-Las zonas pendientes vienen de Classic y nadie las ha probado en Forever. <Status status="pending" compact />
+### Para subir de nivel
+
+- **Elige la zona por tus rangos de hechizo**, no por el color de los enemigos: lo que importa es si tus hechizos de área los matan rápido. Cuando la zona se vuelva verde, cambia de sitio. <Status status="reported" compact />
+- **Hasta el nivel 22**, haz el área sobre los enemigos de las misiones de «mata X»: es lo que hacen las rutas de Mago en área de RestedXP para Forever, en Costa Oscura, Páramos de Poniente, Montañas Crestagrana, Los Baldíos y Sierra Espolón. <Status status="reported" compact />
+- **Del 30 al 60**, las zonas marcadas como Comunidad salen de la guía de área de Warcraft Tavern para Forever, que incluye Clarofluvial; las pendientes vienen de Classic y nadie las ha probado en Forever. <Status status="pending" compact />
+- **Las mazmorras dan poca experiencia por enemigo.** Matar en una mazmorra da menos que en Classic, incluso tras el aumento del 50 % de noviembre. <Status status="reported" compact /> Desde noviembre, además, no da nada a nadie del grupo si los enemigos son triviales para alguno de sus miembros. <Status status="verified" compact />
 
 ### Las arañas de Cima del Trueno
 
@@ -192,6 +198,70 @@ A las 52 horas del lanzamiento, tres Magos, un Paladín y un Chamán llegaron ju
 
 Iban en grupo y cambiaban de capa para encontrar enemigos recién aparecidos: un Mago solo no llevará ese ritmo. <Status status="analysis" compact />
 
+## Oro a nivel 60
+
+A nivel 60, el área ya no da experiencia: da oro, cuero y botín para vender. La build de área de leveo sirve tal cual: Ventisca mejorada y Escarcha permanente para frenar, Bloqueo de hielo, Mordedura helada y Barrera de hielo para aguantar, y Concentración Arcana y Meditación Arcana para el maná. Está en <BuildLink use="leveling">Builds de leveo</BuildLink>. <Status status="analysis" />
+
+### Antes de entrar: 5 entradas por hora
+
+Blizzard limita desde el 20 de noviembre las entradas a **5 por hora en cada mazmorra** (eran 10). <Status status="verified" compact /> Una guía de la comunidad dice desde el 16 de diciembre que son 5 en total, sumando todas las mazmorras, y los jugadores cuentan que La Masacre Este y Norte cuentan como una sola. <Status status="reported" compact /> Por eso conviene que cada vuelta dure unos 12 minutos: ir más rápido solo te hace esperar.
+
+Para reiniciar la mazmorra tienes que ser el líder del grupo y estar fuera. Si farmeas solo, invita a un personaje alternativo de tu cuenta, sal y reinicia desde él. <Status status="reported" compact />
+
+### Hienas de La Masacre Norte
+
+Es el farmeo de oro del Mago que más guías recomiendan, porque las hienas solo pegan cuerpo a cuerpo y llegan andando hasta ti. <Status status="reported" />
+
+<Pieces>
+
+- **Nivel y acceso.** Nivel 60; las **Masaduras Gordok** son bestias de nivel 57 a 59 en el patio que hay tras la entrada de La Masacre Norte, en Feralas. Antes de la primera vuelta, consigue la **Llave creciente** de Pusillín en La Masacre Este: abre la puerta del Norte y una sala con un vendedor para reparar y vender sin salir.
+- **Equipo y consumibles.** Intelecto y Aguante antes que daño de hechizos; **Encantar botas: velocidad menor** para que no te alcancen mientras los juntas; **Poción de maná superior** cada vez que esté lista, **Poción de velocidad** para salir si se tuerce y el **Rubí de maná** hecho antes de cada vuelta.
+- **El tirón.** Escudos puestos. Atrae la patrulla cuando pase junto a los demás grupos para que se sumen todos. Ventisca de rango 1 sobre los de delante, uno o dos pulsos, y sigue andando: los de atrás los alcanzan. En una esquina, **Bloqueo de hielo** mirando hacia la salida hasta que te rodeen todos; cancélalo y usa Traslación con la misma tecla. Ahora están apiñados: dos o tres Ventiscas de rango máximo, y Cono de frío con Mordedura helada para rematar. Lo tienes en el esquema de <a href="#las-rotaciones">Las rotaciones</a>.
+- **Duración.** Unos 12 minutos por vuelta, que encajan con el límite de entradas.
+- **Oro por hora.** De 35 a 50 de oro con Desollar, según ConquestCapped (precios de una subasta de un reino JcJ de finales de noviembre, guía actualizada el 16 de diciembre). Jugadores citan entre 32 y 70. Casi todo el valor es el **Cuero basto**: sin Desollar (285 a 295 de habilidad) no compensa.
+- **Qué puede salir mal.** Si te mueves justo al cancelar el Bloqueo, el grupo te golpea entero y las hienas dejan sangrado. Si usas el Bloqueo pegado a una pared, la Traslación puede chocar con ella y dejarte en medio. Si uno se escapa del grupo, conviértelo en oveja y remátalo al final. Morir te cuesta el tirón y de 10 a 20 minutos.
+
+</Pieces>
+
+El **Guardia Mol'dar**, el primer jefe ogro, suelta armas azules que se venden bien, pero pega fuerte, derriba y se enfurece: no lo intentes hasta dominar el tirón. <Status status="reported" compact />
+
+### La Vega de Cristal
+
+El farmeo de oro sin mazmorra, al noroeste de Silithus: no cuenta para el límite de entradas. <Status status="reported" />
+
+<Pieces>
+
+- **Nivel y acceso.** Desde el 55; **Estruendores del desierto** (56-58) hacia (23, 14) y **Sirocosos** (55-57) por el resto del valle. Son elementales sin habilidades peligrosas.
+- **El tirón.** De 6 a 8 enemigos con Lanza de hielo o la varita. Júntalos a tu alrededor con Deflagración Arcana, Nova de Escarcha y apártate. Ventisca en el último segundo de la Nova, porque su daño la rompe, y remata con Cono de frío y Deflagración Arcana: es la rotación con Ventisca del esquema.
+- **Oro por hora.** De 25 a 35 de oro, sobre todo en esencias y materiales elementales, según la misma guía y la misma fecha. No hace falta Desollar.
+- **Qué puede salir mal.** Es mundo abierto: otros Magos y, en reinos JcJ, jugadores de la otra facción.
+
+</Pieces>
+
+### Lo que no recomiendo
+
+Hay tirones que pagan más, pero dependen de que los enemigos no puedan alcanzarte desde una cornisa o un terreno alto. Los jugadores discuten si eso es abusar de las rutas de los enemigos, y Blizzard no ha respondido. Cuando un sitio da mucho más que el resto, Blizzard suele ajustarlo, y con el botín por error de Bastión Faucenegra retiró el oro y suspendió cuentas a quienes lo repitieron a sabiendas. <Status status="verified" />
+
+<Pieces>
+
+- **Templo Sumergido.** Se lleva a los dragonantes hasta la Sombra de Eranikus y se matan desde una cornisa. ConquestCapped estima de 35 a 50 de oro por hora con Desollar; en el foro oficial, unos jugadores lo llaman abuso de rutas y otros dicen que existe desde siempre. <Status status="reported" compact />
+- **Bastión Krol'dok.** Un tirón de 50 o 60 ogros de nivel 40 a 42 que se mantiene porque no pueden subir hasta ti. Se habla de 50 a 80 de oro por hora; un jugador lo denunció en el foro como abuso de rutas rotas. <Status status="reported" compact />
+
+</Pieces>
+
+### Sin ruta comprobada
+
+<Pieces>
+
+- **Zul'Farrak, el cementerio.** Jugadores citan hasta unos 60 de oro por hora a nivel 60, pero no hay una ruta de Forever que haya podido contrastar, y la de Classic también usaba el terreno alto. <Status status="pending" compact />
+- **La Masacre Este, los látigos.** Solo lo citan webs que no explican de dónde sacan sus cifras. <Status status="pending" compact />
+- **El Bancal del Creador.** Desde el 15 de diciembre sus jefes sueltan reales deslustrados, pero no he encontrado un tirón de Mago que pueda verificar. <Status status="pending" compact />
+- **Monasterio Escarlata (34-41).** Para subir de nivel, por lo que dan los enemigos de mazmorra, no hay datos de que compense frente al área en el mundo. <Status status="pending" compact />
+
+</Pieces>
+
+Más formas de hacer oro con el Mago, sin área, en <PageLink to="gold">Oro con el Mago</PageLink>.
+
 ## Antes de atraer
 
 <Pieces>
@@ -200,8 +270,9 @@ Iban en grupo y cambiaban de capa para encontrar enemigos recién aparecidos: un
 - **Cuenta con la reaparición.** Blizzard la ha acelerado para el lanzamiento, más cuanto más bajo es el nivel de la zona, y la devolverá a lo habitual en las zonas bajas cuando pase la avalancha de personajes nuevos. El 5 de noviembre corrigió que algunos múrlocs del Marjal Revolcafango reaparecieran demasiado rápido. <Status status="verified" compact />
 - **Elige el terreno.** Nada de miedos, derribos ni ataques a distancia, y zonas abiertas, sin obstáculos que separen al grupo. <Status status="analysis" compact />
 - **Mira el reino.** En reinos JcJ, las zonas disputadas atraen a pícaros que esperan a que estés sin maná. <Status status="analysis" compact />
-- **Revelación ya no compensa para Ventisca.** Este encantamiento de arma (Encantamiento 140) daba +100 % de crítico a toda una Ventisca; desde el 24 de noviembre solo potencia un pulso, según los jugadores. Blizzard no lo ha anunciado. <Status status="reported" compact />
-- **No-muertos.** Toque de la tumba (Touch of the Grave) puede romper la Nova de Escarcha, según una guía. <Status status="reported" compact /> Ver <PageLink to="races">Razas</PageLink>.
+- **Revelación ya no compensa para Ventisca.** Este encantamiento de arma (Encantamiento 140) daba +100 % de crítico a toda una Ventisca; desde el 24 de noviembre solo tira una vez por oleada y ya no afecta a toda la canalización, según el hotfix oficial del 25 de noviembre. <Status status="verified" compact />
+- **Los enemigos del mundo pegan un 20 % más** desde el 1 de diciembre, y los de mazmorras de nivel 50 o más, un 10 % más. A cambio, cada punto de Aguante da 15 de salud en vez de 10: Blizzard calcula un 25 % más de vida al subir de nivel. <Status status="verified" compact />
+- **No-muertos.** Toque de la tumba (Touch of the Grave) ya no se activa contra objetivos congelados por la Nova de Escarcha desde el 1 de diciembre. <Status status="verified" compact /> Ver <PageLink to="races">Razas</PageLink>.
 
 </Pieces>
 
@@ -230,6 +301,21 @@ Para el cliente en español. Créalas con `/macro` y arrástralas a tu barra. <S
 #showtooltip Contrahechizo
 /stopcasting
 /cast [@mouseover,harm,nodead][] Contrahechizo
+```
+
+**Ventisca de rango 1**, para frenar a los de delante y juntar el grupo:
+
+```
+#showtooltip Ventisca
+/cast Ventisca(Rango 1)
+```
+
+**Salir de Bloqueo de hielo con Traslación** en una sola pulsación, la base del tirón de mazmorra:
+
+```
+#showtooltip Traslación
+/cancelaura Bloqueo de hielo
+/cast Traslación
 ```
 
 **Varita que no se apaga** si pulsas la tecla dos veces:
@@ -263,30 +349,36 @@ Blizzard ha recortado a propósito el farmeo masivo de los magos, porque se usab
 ## Lo que aún no se sabe
 
 <Pending
-  why="No hay datos de experiencia por hora de un Mago solo en Forever, ni del daño de los hechizos de área. Tampoco se sabe si Emoción de la aventura se acumula al matar a varios a la vez, ni si Armadura de mago y Meditación Arcana se suman. Blizzard no ha dicho cuándo bajará la reaparición en las zonas de nivel bajo, y prevé un gran ajuste de clases cuando haya datos de jugadores por encima del nivel 30."
-  next="Compararé el farmeo con las misiones, probaré las zonas de cada tramo y las macros."
+  why="No hay datos de experiencia por hora de un Mago solo en Forever. Tampoco se sabe si el límite es de 5 entradas por mazmorra o 5 en total, si Emoción de la aventura se acumula al matar a varios a la vez, si Armadura de mago y Meditación Arcana se suman, ni si Blizzard tocará los tirones de cornisa del Templo Sumergido y Bastión Krol'dok."
+  next="Probaré las hienas de La Masacre Norte y la Vega de Cristal, el límite de entradas y las zonas pendientes del 30 al 60."
 />
 
 ## Preguntas frecuentes
 
 <Faq>
   <FaqItem q="¿Se puede farmear en área con el Mago en WoW Forever?" status="reported">
-    Sí, pero con grupos más pequeños que en Classic: de 3 a 7 enemigos cuerpo a cuerpo, con Nova de Escarcha, Fogonazo, Cono de frío y Deflagración Arcana. Los tirones enormes con Ventisca ya no funcionan.
-  </FaqItem>
-  <FaqItem q="¿Sigue siendo lo más rápido para subir?" status="reported">
-    En grupo, sí: los primeros nivel 60 del mundo fueron tres Magos, un Paladín y un Chamán que farmearon en área desde el nivel 35 y llegaron en 52 horas. Para un Mago solo, nadie lo ha medido todavía.
+    Sí, pero con grupos más pequeños que en Classic: de 3 a 7 enemigos cuerpo a cuerpo en el mundo, con Nova de Escarcha, Fogonazo, Cono de frío y Deflagración Arcana. Los tirones grandes necesitan Bloqueo de hielo y una esquina, como el de las hienas de La Masacre Norte.
   </FaqItem>
   <FaqItem q="¿Desde qué nivel puedo farmear en área?" status="reported">
     Desde el nivel 14, con Deflagración Arcana, y grupos pequeños. La rotación con Ventisca necesita Ventisca (nivel 20) y Ventisca mejorada 3/3 en tus talentos.
   </FaqItem>
-  <FaqItem q="¿Cómo consigo que los enemigos lleguen juntos?" status="reported">
-    Atrae primero al más lejano con Bola de Fuego de rango 1, que tiene 35 m de alcance, y frena a los que se adelantan con Descarga de Escarcha de rango 1. A los lanzadores, Contrahechizo o rómpeles la línea de visión para que vengan hacia ti.
+  <FaqItem q="¿Cuál es la mejor zona para subir de nivel con área?" status="reported">
+    Del 23 al 30, las arañas de la meseta al noroeste de Cima del Trueno (Horda); para la Alianza, los gnolls de Los Humedales y el Bosque del Ocaso. Del 35 al 60, las de la ruta del primer 60 del mundo: Playa Tenebruma, Ruinas de Zul'Mamwe, Cala del Aparejo Perdido y el Llanto de Dalson.
+  </FaqItem>
+  <FaqItem q="¿Dónde farmea oro un Mago a nivel 60?" status="reported">
+    En las hienas de La Masacre Norte (de 35 a 50 de oro por hora con Desollar) y, sin mazmorra, en la Vega de Cristal de Silithus (de 25 a 35). Las cifras son de ConquestCapped con precios de finales de noviembre.
+  </FaqItem>
+  <FaqItem q="¿Cuántas veces puedo entrar en una mazmorra por hora?" status="verified">
+    Cinco veces por hora en cada mazmorra desde el 20 de noviembre, según Blizzard. Una guía de la comunidad dice que son cinco en total; está sin comprobar.
+  </FaqItem>
+  <FaqItem q="¿Me pueden banear por farmear en área?" status="verified">
+    No por farmear: Blizzard dice que buscar buenos sitios forma parte del juego. Sí actúa contra lo que es claramente un error: retiró el oro y suspendió cuentas por repetir a propósito un grupo de Bastión Faucenegra que soltaba botín de élite por error. Los tirones que dependen de que los enemigos no te alcancen desde una cornisa están en discusión.
+  </FaqItem>
+  <FaqItem q="¿Sigue funcionando Revelación con Ventisca?" status="verified">
+    Solo a medias: desde el 25 de noviembre tira una vez por oleada y su crítico solo vale para esa oleada, no para toda la canalización.
   </FaqItem>
   <FaqItem q="¿Por qué ya no funciona como en Classic?" status="verified">
-    Blizzard redujo la ralentización de Ventisca mejorada del 65 % al 40 %, acortó Cono de frío y cambió Escarcha permanente, para frenar el farmeo masivo de oro y experiencia.
-  </FaqItem>
-  <FaqItem q="¿Cuál es la mejor zona para farmear en área?" status="reported">
-    Del 23 al 30, la más popular es la de las arañas de la meseta al noroeste de Cima del Trueno (Horda); para la Alianza, los gnolls de Los Humedales y el Bosque del Ocaso. Del 35 al 60, las de la ruta del primer 60 del mundo: Playa Tenebruma, Ruinas de Zul'Mamwe, Cala del Aparejo Perdido y el Llanto de Dalson.
+    Blizzard redujo la ralentización de Ventisca mejorada del 65 % al 40 %, acortó Cono de frío y cambió Escarcha permanente, para frenar el farmeo masivo de oro y experiencia. Desde el 13 de noviembre, además, el daño de Ventisca rompe la Nova de Escarcha.
   </FaqItem>
 </Faq>
 

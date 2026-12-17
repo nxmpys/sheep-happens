@@ -4,6 +4,78 @@
 
 Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de Blizzard que afectan al Mago (**Juego**).
 
+## 2026-12-17
+
+### [Guía] Puesta al día: hotfixes hasta el 16 de diciembre, Farmeo AoE y Oro con el Mago
+
+Repaso de toda la guía con los hotfixes oficiales hasta el 16 de diciembre: escudos de rango bajo, Escalofrío del invierno, bandas más fáciles, consumibles más baratos y la fecha del reino Hardcore. Farmeo AoE separa subir de nivel y hacer oro, llega al nivel 60 con el tirón de La Masacre Norte y la Vega de Cristal, avisa de los tirones de cornisa y recoge el límite de entradas. Página nueva: Oro con el Mago.
+
+- **Datos afectados:** Escalofrío del invierno, Barrera de hielo, Concentración Arcana, Escudo de maná, Custodia de Fuego / Custodia de Escarcha, Escudo de maná, Custodia de Fuego / Custodia de Escarcha, Bandas de nivel 60, Reino Hardcore, Entradas a mazmorras, build:raid-arcane-fire, build:raid-arcane, build:raid-fire
+- **Fuentes:** [WoW: Forever Hotfixes (December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment), [WoW: Forever Additional Raid Adjustments - December 16](https://us.forums.blizzard.com/en/wow/t/2452302) (Blizzard Entertainment), [The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4](https://worldofwarcraft.blizzard.com/en-us/news/24319210) (Blizzard Entertainment), [WoW Forever Mage AoE Farming Guide](https://conquestcapped.com/guides/wow-forever/mage-aoe-farming/) (ConquestCapped), [An In-Depth Mage AoE Guide - WoW Forever](https://www.warcrafttavern.com/forever/guides/mage-aoe/) (Warcraft Tavern), [ForeverChanges — Hotfix, December 10, 2026](https://foreverchanges.pro/patch-notes) (ForeverChanges)
+
+## 2026-12-16
+
+### [Juego] Bandas más fáciles y Hardcore el 4 de febrero
+
+Del 15 al 16 de diciembre, Blizzard recorta la vida y el daño de casi todos los encuentros de Barrow Deeps y Hyjal Summit, y de sus enemigos normales; Onyxia también pierde vida. Admite que el coste en consumibles era demasiado alto. Los jefes de Shaper’s Terrace sueltan reales deslustrados. El reino Hardcore abre el 4 de febrero y ya está en el PTR 1.60.2.
+
+- ▲ Mejora: **Bandas de nivel 60**: Menos vida y daño en las bandas: menos consumibles por noche.
+- ◆ Igual: **Reino Hardcore**: Fecha de un reino nuevo; no cambia al Mago.
+
+- **Datos afectados:** Bandas de nivel 60, Reino Hardcore, WoW: Forever Additional Raid Adjustments - December 16, The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4
+- **Fuentes:** [WoW: Forever Hotfixes (December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment), [WoW: Forever Additional Raid Adjustments - December 16](https://us.forums.blizzard.com/en/wow/t/2452302) (Blizzard Entertainment), [The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4](https://worldofwarcraft.blizzard.com/en-us/news/24319210) (Blizzard Entertainment)
+
+## 2026-12-14
+
+### [Juego] Escalofrío del invierno y botín de banda
+
+Los rangos rápidos de Descarga de Escarcha aplican Escalofrío del invierno con menos probabilidad: cargarlo tarda lo mismo con cualquier rango. La mayoría del botín de Barrow Deeps, Hyjal Summit y la Guarida de Onyxia mejora, y las piezas del conjunto de banda suben de nivel de objeto.
+
+- ▼ Empeora: **Escalofrío del invierno**: Bajar de rango la Descarga de Escarcha ya no carga Escalofrío más rápido.
+
+- **Datos afectados:** Escalofrío del invierno, WoW: Forever Hotfixes (December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment), [Manaflare Regalia — WoW Forever item set](https://www.wowhead.com/forever/item-set=2098/manaflare-regalia) (Wowhead)
+
+## 2026-12-11
+
+### [Guía] Revisión de fuentes: hotfixes del 6 de noviembre al 10 de diciembre
+
+Repaso de los hotfixes oficiales de Blizzard desde el lanzamiento. Las fichas de Concentración Arcana, Explosión Arcana, Descarga de Pirofrío, Calentamiento y Dedos de Escarcha recogen los arreglos del Mago, hay una ficha nueva para Nova de Escarcha, Toque de la tumba de los no-muertos pasa a las cifras del 8 de diciembre y las builds de Escarcha de área dejan de decir que Ventisca activa Dedos de Escarcha en todo el grupo. Estudiar sustituye a Investigar en Pergaminos y Profesiones.
+
+- **Datos afectados:** Concentración Arcana, Explosión Arcana, Descarga de Pirofrío, Calentamiento, Dedos de Escarcha, Nova de Escarcha, Nova de Escarcha, race:undead, build:frost-leveling-deep, build:frost-dungeons-aoe, WoW: Forever Hotfixes (November–December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
+### [Juego] Escudos de rango bajo más fuertes y elixires de 1 hora
+
+Los rangos bajos de Barrera de hielo, Escudo de maná, Custodia de Fuego y Custodia de Escarcha absorben más; los rangos máximos no cambian. Los elixires de estadísticas de 30 minutos pasan a durar 1 hora y los frascos, elixires y pociones de banda piden menos hierbas.
+
+- ▲ Mejora: **Barrera de hielo**: Rangos 1 y 2 +20 %, rango 3 +10 %.
+- ▲ Mejora: **Escudo de maná**: Rangos 1 a 4 +20 %, rango 5 +8 %.
+- ▲ Mejora: **Custodia de Fuego / Custodia de Escarcha**: Rangos 1 a 3 +30 %, rango 4 +15 %.
+
+- **Datos afectados:** Barrera de hielo, Escudo de maná, Custodia de Fuego / Custodia de Escarcha, Escudo de maná, Custodia de Fuego / Custodia de Escarcha
+- **Fuentes:** [WoW: Forever Hotfixes (December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
+## 2026-12-10
+
+### [Juego] El conjunto de banda del Mago suma daño de hechizos
+
+Según los datos del juego que lee ForeverChanges, el bonus de 4 piezas de Manaflare Regalia suma +14 al daño de hechizos, además de +21 contra elementales. Blizzard no lo menciona en sus notas.
+
+- **Datos afectados:** ForeverChanges — Hotfix, December 10, 2026, Manaflare Regalia — WoW Forever item set
+- **Fuentes:** [ForeverChanges — Hotfix, December 10, 2026](https://foreverchanges.pro/patch-notes) (ForeverChanges), [Manaflare Regalia — WoW Forever item set](https://www.wowhead.com/forever/item-set=2098/manaflare-regalia) (Wowhead)
+
+## 2026-12-08
+
+### [Juego] Toque de la tumba hace un 4 % de daño
+
+Blizzard ajusta la racial de los no-muertos al aumento de Aguante: ahora daña un 4 % de tu salud máxima (era un 5 %) y cura un 25 % más que ese daño.
+
+- ◆ Igual: **race:undead**: Menos daño y más curación relativa: la curación total no cambia, según las notas de Blizzard.
+
+- **Datos afectados:** race:undead, WoW: Forever Hotfixes (November–December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
 ## 2026-12-07
 
 ### [Guía] Nueva guía: preparación para banda
@@ -11,6 +83,20 @@ Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de
 Nueva página en Guías con todo lo que necesita un Mago para las bandas del 9 de diciembre: las tres builds de banda más planeadas, el mejor equipo de Arcano y de Fuego con su versión económica, el conjunto de hechicero, los abalorios de cada banda, los encantamientos y los consumibles, con la Poción de purga elemental antes del combate. Builds nuevas: Arcano y Fuego de banda y Arcano profundo. Fuego profundo pasa a 16/32/3, con Combustión, como la de Wowhead. Todo es teórico hasta que abran las bandas.
 
 - **Datos afectados:** build:raid-arcane-fire, build:raid-arcane, build:raid-fire
+
+## 2026-12-01
+
+### [Juego] Hotfix del 1 de diciembre: arreglos del Mago
+
+Descarga de Pirofrío recibe una sola vez el beneficio de Explosión Arcana, Ventisca deja de tirar de más por Lanzamiento libre y Dedos de Escarcha tira una vez por oleada de Ventisca. Una segunda Piroexplosión seguida ya no usa las cargas de Calentamiento. Poder gélido pasa a ser Magia y se puede disipar, y Toque de la tumba no se activa contra controles que se rompen. Aguante da 15 de salud por punto y las bebidas dan un 25 % más de maná.
+
+- ▼ Empeora: **Descarga de Pirofrío**: Las cargas de Explosión Arcana ya no cuentan el doble.
+- ◆ Igual: **Concentración Arcana**: Ventisca ya no tira por Lanzamiento libre en rangos bajos ni dos veces en el rango máximo.
+- ▼ Empeora: **Dedos de Escarcha**: Una tirada por oleada de Ventisca, no una por objetivo.
+- ▼ Empeora: **Calentamiento**: La segunda Piroexplosión seguida ya no aprovecha tus cargas activas menos una.
+
+- **Datos afectados:** Descarga de Pirofrío, Concentración Arcana, Dedos de Escarcha, Calentamiento, race:undead, WoW: Forever Hotfixes (November–December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
 
 ## 2026-11-23
 
@@ -27,6 +113,18 @@ Las builds se agrupan en leveo, PvE (mazmorras y banda) y JcJ, y dentro de cada 
 Primera build de mazmorras de nivel 60: Escarcha con Ventisca mejorada, Alcance ártico, Canalización de Escarcha y Cono de frío mejorado para el área, Barrera de hielo para canalizar sin retrasos y 18 puntos en Arcano para el maná.
 
 - **Datos afectados:** build:frost-dungeons-aoe
+
+## 2026-11-13
+
+### [Juego] Hotfixes del 6, 9 y 13 de noviembre: Concentración Arcana y Nova de Escarcha
+
+Concentración Arcana reparte su probabilidad entre el lanzamiento y cada proyectil (daba un 10 % por cada uno), los pulsos de Fogonazo en el suelo ya no gastan Lanzamiento libre y el daño de Ventisca y de los efectos automáticos rompe la Nova de Escarcha. Explosión Arcana dura de verdad 18 s, y el hechizo Investigar no existe: solo Estudiar.
+
+- ▼ Empeora: **Concentración Arcana**: La probabilidad se reparte entre el lanzamiento y cada proyectil.
+- ◆ Igual: **Nova de Escarcha**: El daño de Ventisca y de los efectos automáticos rompe la congelación.
+
+- **Datos afectados:** Concentración Arcana, Explosión Arcana, Nova de Escarcha, Nova de Escarcha, WoW: Forever Hotfixes (November–December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
 
 ## 2026-11-10
 

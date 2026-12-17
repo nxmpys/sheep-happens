@@ -1,7 +1,12 @@
 ---
 /**
- * Where to farm: the AoE spots filtered by faction and level, each with its range
- * on a 10-60 bar. Without JavaScript the filters stay hidden and all spots show.
+ * Where to farm: the AoE spots filtered by goal (leveling or gold), faction and
+ * level, each with its range on a 10-60 bar. The level filter is a row of
+ * buttons rather than a slider, so on a phone two taps (goal, then level) show
+ * your spot. Any link with `data-spot-goal` on the page (the intent tiles at
+ * the top) also sets the goal, and `?goal=gold` preselects it. Spots with a
+ * route on the page link to it. Without JavaScript the filters stay hidden and
+ * every spot shows.
  */
 import GameIcon from './GameIcon.astro';
 import StatusBadge from '../guide/StatusBadge.astro';
@@ -14,100 +19,188 @@ const locale = getLocale(Astro);
 const es = locale === 'es';
 const CREST = { alliance: 'achievement_pvp_a_14', horde: 'achievement_pvp_h_14' } as const;
 type Faction = 'alliance' | 'horde' | 'both';
+type Goal = 'xp' | 'gold' | 'both';
 interface Spot {
   min: number;
   max: number;
   faction: Faction;
+  goal: Goal;
   zone: string;
   /** Map coordinates; several camps separated by « · ». */
   coords?: string;
   enemies: string;
   status: Status;
   featured?: boolean;
+  /** Gold per hour as a source reports it, for gold spots. */
+  gold?: string;
+  /** Heading id of the route on this page. */
+  to?: string;
+  /** A spot I do not recommend (terrain tricks that may count as abuse). */
+  avoid?: boolean;
 }
+const ROUTE = {
+  mastiffs: es ? 'hienas-de-la-masacre-norte' : 'dire-maul-north-hyenas',
+  vale: es ? 'la-vega-de-cristal' : 'the-crystal-vale',
+  avoid: es ? 'lo-que-no-recomiendo' : 'what-i-do-not-recommend',
+  untested: es ? 'sin-ruta-comprobada' : 'no-tested-route',
+};
 const spots: Spot[] = es
   ? [
-      { min: 10, max: 20, faction: 'horde', zone: 'Los Baldíos', coords: '53, 30', enemies: 'Leones y zancudos', status: 'reported' },
-      { min: 10, max: 20, faction: 'alliance', zone: 'Costa Oscura', coords: '40, 55', enemies: 'Fúrbolgs', status: 'reported' },
-      { min: 14, max: 20, faction: 'alliance', zone: 'Páramos de Poniente', enemies: 'Campamentos Defias', status: 'reported' },
-      { min: 16, max: 19, faction: 'horde', zone: 'Los Baldíos, Mina Pedrusco', coords: '66, 14', enemies: 'Obreros de Ventura y Cía., fuera de la mina', status: 'pending' },
-      { min: 16, max: 20, faction: 'alliance', zone: 'Páramos de Poniente, sur', coords: '60, 72', enemies: 'Gnolls Riverpaw, sin sus lanzadores', status: 'pending' },
-      { min: 20, max: 30, faction: 'horde', zone: 'Laderas de Trabalomas', coords: '33, 43', enemies: 'Granjeros de los campos de Trabalomas', status: 'reported' },
-      { min: 20, max: 30, faction: 'alliance', zone: 'Los Humedales', coords: '62, 60', enemies: 'Gnolls (Mosshide)', status: 'reported' },
-      { min: 20, max: 30, faction: 'alliance', zone: 'Bosque del Ocaso', coords: '22, 36 · 63, 72', enemies: 'Cementerio del Cerro del Cuervo y huargos del Vergel Pútrido', status: 'reported' },
-      { min: 23, max: 30, faction: 'horde', zone: 'Mulgore, noroeste de Cima del Trueno', coords: '33, 11', enemies: 'Arañas Gloomrise (27-29). Nueva en Forever', status: 'reported', featured: true },
-      { min: 26, max: 30, faction: 'horde', zone: 'Laderas de Trabalomas, Mina Azur', coords: '27, 56', enemies: 'Humanoides. Dentro de la mina hay poco sitio para fallar', status: 'pending' },
-      { min: 30, max: 34, faction: 'both', zone: 'Laderas de Trabalomas, Playa del Oeste', coords: '45, 66', enemies: 'Múrlocs Torn Fin, mejor los cuerpo a cuerpo', status: 'pending' },
-      { min: 30, max: 37, faction: 'both', zone: 'Tierras Altas de Arathi', coords: '55, 39 · 60, 55', enemies: "Granja de Dabyrie (Horda) y Granja Go'shek (Alianza)", status: 'pending' },
-      { min: 35, max: 40, faction: 'both', zone: 'Marjal Revolcafango, Playa Tenebruma', coords: '54, 16', enemies: 'Múrlocs Ancalodo (35-38). Ruta del primer 60 del mundo', status: 'reported' },
-      { min: 39, max: 44, faction: 'both', zone: "Vega de Tuercespina, Ruinas de Zul'Mamwe", enemies: 'Trols Machacacráneos (39-42). Ruta del primer 60 del mundo', status: 'reported' },
-      { min: 40, max: 45, faction: 'both', zone: 'Tanaris, Campo del Manantial', coords: '63, 31', enemies: 'Humanos Deambuladores (40-45)', status: 'pending' },
-      { min: 41, max: 46, faction: 'both', zone: 'Pantano de las Penas, Playa Juncobruma', coords: '84, 91', enemies: 'Múrlocs de la marisma', status: 'pending' },
-      { min: 44, max: 49, faction: 'both', zone: 'Tanaris, Cala del Aparejo Perdido', coords: '73, 45', enemies: 'Piratas del Mar del Sur (44-45). Ruta del primer 60 del mundo', status: 'reported' },
-      { min: 50, max: 54, faction: 'both', zone: 'Tierras de la Peste del Oeste, Colina de las Penas', coords: '51, 77', enemies: 'No-muertos', status: 'pending' },
-      { min: 53, max: 60, faction: 'both', zone: 'Tierras de la Peste del Oeste', coords: '45, 53', enemies: 'No-muertos del Llanto de Dalson y de la Gangrena de Gahrron. Ruta del primer 60 del mundo', status: 'reported' },
-      { min: 55, max: 58, faction: 'both', zone: 'Tierras de la Peste del Oeste, Aserradero Crestanorte', enemies: 'Leñadores Escarlata', status: 'pending' },
-      { min: 57, max: 60, faction: 'both', zone: 'Tierras de la Peste del Oeste, Vega del Amparo', coords: '46, 15', enemies: 'Trabajadores Escarlata. Cuidado con los élites y las patrullas', status: 'pending' },
+      { min: 10, max: 20, faction: 'horde', goal: 'xp', zone: 'Los Baldíos', coords: '53, 30', enemies: 'Leones y zancudos', status: 'reported' },
+      { min: 10, max: 20, faction: 'alliance', goal: 'xp', zone: 'Costa Oscura', coords: '40, 55', enemies: 'Fúrbolgs', status: 'reported' },
+      { min: 14, max: 20, faction: 'alliance', goal: 'xp', zone: 'Páramos de Poniente', coords: '61.6, 72.9 · 52.4, 13.4', enemies: 'Campamentos Defias y de gnolls', status: 'reported' },
+      { min: 16, max: 19, faction: 'horde', goal: 'xp', zone: 'Los Baldíos, Mina Pedrusco', coords: '66, 14', enemies: 'Obreros de Ventura y Cía., fuera de la mina', status: 'pending' },
+      { min: 20, max: 30, faction: 'horde', goal: 'xp', zone: 'Laderas de Trabalomas', coords: '31.7, 41.4', enemies: 'Granjeros de los campos de Trabalomas (23-25)', status: 'reported' },
+      { min: 20, max: 30, faction: 'alliance', goal: 'xp', zone: 'Los Humedales', coords: '62, 60', enemies: 'Gnolls (Mosshide)', status: 'reported' },
+      { min: 20, max: 30, faction: 'alliance', goal: 'xp', zone: 'Bosque del Ocaso', coords: '20.7, 35.9 · 64.3, 70.2', enemies: 'Cementerio del Cerro del Cuervo y huargos del Vergel Pútrido', status: 'reported' },
+      { min: 23, max: 30, faction: 'horde', goal: 'xp', zone: 'Mulgore, noroeste de Cima del Trueno', coords: '33, 11', enemies: 'Arañas Gloomrise (27-29). Nueva en Forever', status: 'reported', featured: true },
+      { min: 26, max: 30, faction: 'horde', goal: 'xp', zone: 'Laderas de Trabalomas, Mina Azur', coords: '27.2, 58.5', enemies: 'Humanos. Dentro de la mina hay poco sitio para fallar', status: 'reported' },
+      { min: 30, max: 34, faction: 'both', goal: 'xp', zone: 'Laderas de Trabalomas, Playa del Oeste', coords: '45, 66', enemies: 'Múrlocs Torn Fin (28-32), mejor los cuerpo a cuerpo', status: 'pending' },
+      { min: 30, max: 35, faction: 'both', goal: 'xp', zone: 'Tierras Altas de Arathi', coords: '55, 39 · 60, 55', enemies: "Granja de Dabyrie (30-32, Horda) y Granja Go'shek (Alianza)", status: 'pending' },
+      { min: 34, max: 37, faction: 'both', goal: 'xp', zone: 'Montañas de Alterac, Dominios de los Aplastacresta', coords: '44.9, 45.6', enemies: 'Ogros (34-36). Hay élites entre ellos: atrae solo los normales', status: 'reported' },
+      { min: 35, max: 40, faction: 'both', goal: 'xp', zone: 'Marjal Revolcafango, Playa Tenebruma', coords: '58.1, 15.3', enemies: 'Múrlocs Ancalodo (35-38). Ruta del primer 60 del mundo', status: 'reported' },
+      { min: 35, max: 40, faction: 'both', goal: 'xp', zone: 'Marjal Revolcafango, Colina de las Brujas', coords: '58.5, 21.4', enemies: 'Campamentos de múrlocs, junto a la Playa Tenebruma', status: 'reported' },
+      { min: 37, max: 41, faction: 'alliance', goal: 'xp', zone: 'Clarofluvial', coords: '66.9, 44.1', enemies: "Campamento de aprendices de Rog'mar (38-39). Zona nueva de Forever", status: 'reported' },
+      { min: 37, max: 41, faction: 'horde', goal: 'xp', zone: 'Clarofluvial', coords: '51.3, 69.6', enemies: 'Campamento de exploradores de Farholde (38-39). Zona nueva de Forever', status: 'reported' },
+      { min: 39, max: 44, faction: 'both', goal: 'xp', zone: "Vega de Tuercespina, Ruinas de Zul'Mamwe", enemies: 'Trols Machacacráneos (39-42). Ruta del primer 60 del mundo', status: 'reported' },
+      { min: 40, max: 45, faction: 'both', goal: 'xp', zone: 'Tanaris, Campo del Manantial', coords: '63, 31', enemies: 'Humanos Deambuladores (40-45)', status: 'pending' },
+      { min: 41, max: 46, faction: 'both', goal: 'xp', zone: 'Pantano de las Penas, Playa Juncobruma', coords: '84, 91', enemies: 'Múrlocs de la marisma', status: 'pending' },
+      { min: 44, max: 49, faction: 'both', goal: 'xp', zone: 'Tanaris, Cala del Aparejo Perdido', coords: '72.0, 47.8', enemies: 'Piratas del Mar del Sur (44-45). Ruta del primer 60 del mundo', status: 'reported' },
+      { min: 50, max: 54, faction: 'both', goal: 'xp', zone: 'Tierras de la Peste del Oeste, Campo de Piedramácula', coords: '37.0, 56.8', enemies: 'No-muertos (desde 50)', status: 'reported' },
+      { min: 50, max: 54, faction: 'both', goal: 'xp', zone: 'Tierras de la Peste del Oeste, Colina de las Penas', coords: '51, 77', enemies: 'No-muertos', status: 'pending' },
+      { min: 52, max: 60, faction: 'both', goal: 'both', zone: 'Templo Sumergido', enemies: 'Dragonantes alrededor de la Sombra de Eranikus (49-51). Depende de una cornisa', status: 'reported', gold: '35-50 de oro/h con Desollar', to: ROUTE.avoid, avoid: true },
+      { min: 53, max: 60, faction: 'both', goal: 'xp', zone: 'Tierras de la Peste del Oeste', coords: '46.2, 52.9', enemies: 'No-muertos del Llanto de Dalson y de la Gangrena de Gahrron. Ruta del primer 60 del mundo', status: 'reported' },
+      { min: 54, max: 58, faction: 'both', goal: 'xp', zone: 'Tierras de la Peste del Oeste, Aserradero Crestanorte', coords: '47.9, 32.0', enemies: 'Leñadores Escarlata (54-56)', status: 'reported' },
+      { min: 55, max: 60, faction: 'both', goal: 'both', zone: 'Silithus, La Vega de Cristal', coords: '23, 14', enemies: 'Estruendores del desierto (56-58) y Sirocosos (55-57)', status: 'reported', gold: '25-35 de oro/h', to: ROUTE.vale },
+      { min: 57, max: 60, faction: 'both', goal: 'xp', zone: 'Tierras de la Peste del Oeste, Vega del Amparo', coords: '46, 15', enemies: 'Trabajadores Escarlata (55-57). Cuidado con los élites y las patrullas', status: 'pending' },
+      { min: 60, max: 60, faction: 'both', goal: 'gold', zone: 'La Masacre Norte', enemies: 'Masaduras Gordok (57-59), las hienas del patio', status: 'reported', gold: '35-50 de oro/h con Desollar', to: ROUTE.mastiffs, featured: true },
+      { min: 60, max: 60, faction: 'both', goal: 'gold', zone: "Bastión Krol'dok", enemies: 'Ogros (40-42) en un tirón enorme. Depende de que no puedan alcanzarte', status: 'reported', gold: '50-80 de oro/h', to: ROUTE.avoid, avoid: true },
+      { min: 60, max: 60, faction: 'both', goal: 'gold', zone: "Zul'Farrak, el cementerio", enemies: 'Sin ruta probada en Forever', status: 'pending', to: ROUTE.untested },
+      { min: 60, max: 60, faction: 'both', goal: 'gold', zone: 'La Masacre Este, los látigos', enemies: 'Sin ruta de Mago contrastada', status: 'pending', to: ROUTE.untested },
     ]
   : [
-      { min: 10, max: 20, faction: 'horde', zone: 'The Barrens', coords: '53, 30', enemies: 'Lions and plainstriders', status: 'reported' },
-      { min: 10, max: 20, faction: 'alliance', zone: 'Darkshore', coords: '40, 55', enemies: 'Furbolgs', status: 'reported' },
-      { min: 14, max: 20, faction: 'alliance', zone: 'Westfall', enemies: 'Defias camps', status: 'reported' },
-      { min: 16, max: 19, faction: 'horde', zone: 'The Barrens, Boulder Lode Mine', coords: '66, 14', enemies: 'Venture Co. workers, outside the mine', status: 'pending' },
-      { min: 16, max: 20, faction: 'alliance', zone: 'Southern Westfall', coords: '60, 72', enemies: 'Riverpaw gnolls, without their casters', status: 'pending' },
-      { min: 20, max: 30, faction: 'horde', zone: 'Hillsbrad Foothills', coords: '33, 43', enemies: 'Farmers in Hillsbrad Fields', status: 'reported' },
-      { min: 20, max: 30, faction: 'alliance', zone: 'Wetlands', coords: '62, 60', enemies: 'Mosshide gnolls', status: 'reported' },
-      { min: 20, max: 30, faction: 'alliance', zone: 'Duskwood', coords: '22, 36 · 63, 72', enemies: 'Raven Hill Cemetery and the Rotting Orchard worgen', status: 'reported' },
-      { min: 23, max: 30, faction: 'horde', zone: 'Mulgore, northwest of Thunder Bluff', coords: '33, 11', enemies: 'Gloomrise spiders (27-29). New in Forever', status: 'reported', featured: true },
-      { min: 26, max: 30, faction: 'horde', zone: 'Hillsbrad Foothills, Azurelode Mine', coords: '27, 56', enemies: 'Humanoids. Inside the mine there is little room for mistakes', status: 'pending' },
-      { min: 30, max: 34, faction: 'both', zone: 'Hillsbrad Foothills, Western Strand', coords: '45, 66', enemies: 'Torn Fin murlocs, melee ones first', status: 'pending' },
-      { min: 30, max: 37, faction: 'both', zone: 'Arathi Highlands', coords: '55, 39 · 60, 55', enemies: "Dabyrie's Farmstead (Horde) and Go'Shek Farm (Alliance)", status: 'pending' },
-      { min: 35, max: 40, faction: 'both', zone: 'Dustwallow Marsh, Dreadmurk Shore', coords: '54, 16', enemies: 'Mirefin murlocs (35-38). World first 60 route', status: 'reported' },
-      { min: 39, max: 44, faction: 'both', zone: "Stranglethorn Vale, Ruins of Zul'Mamwe", enemies: 'Skullsplitter trolls (39-42). World first 60 route', status: 'reported' },
-      { min: 40, max: 45, faction: 'both', zone: 'Tanaris, Waterspring Field', coords: '63, 31', enemies: 'Wastewander humans (40-45)', status: 'pending' },
-      { min: 41, max: 46, faction: 'both', zone: 'Swamp of Sorrows, Misty Reed Strand', coords: '84, 91', enemies: 'Marsh murlocs', status: 'pending' },
-      { min: 44, max: 49, faction: 'both', zone: 'Tanaris, Lost Rigger Cove', coords: '73, 45', enemies: 'Southsea pirates (44-45). World first 60 route', status: 'reported' },
-      { min: 50, max: 54, faction: 'both', zone: 'Western Plaguelands, Sorrow Hill', coords: '51, 77', enemies: 'Undead', status: 'pending' },
-      { min: 53, max: 60, faction: 'both', zone: 'Western Plaguelands', coords: '45, 53', enemies: "Undead at Dalson's Tears and Gahrron's Withering. World first 60 route", status: 'reported' },
-      { min: 55, max: 58, faction: 'both', zone: 'Western Plaguelands, Northridge Lumber Camp', enemies: 'Scarlet lumberjacks', status: 'pending' },
-      { min: 57, max: 60, faction: 'both', zone: 'Western Plaguelands, Hearthglen', coords: '46, 15', enemies: 'Scarlet workers. Watch for the elites and patrols', status: 'pending' },
+      { min: 10, max: 20, faction: 'horde', goal: 'xp', zone: 'The Barrens', coords: '53, 30', enemies: 'Lions and plainstriders', status: 'reported' },
+      { min: 10, max: 20, faction: 'alliance', goal: 'xp', zone: 'Darkshore', coords: '40, 55', enemies: 'Furbolgs', status: 'reported' },
+      { min: 14, max: 20, faction: 'alliance', goal: 'xp', zone: 'Westfall', coords: '61.6, 72.9 · 52.4, 13.4', enemies: 'Defias and gnoll camps', status: 'reported' },
+      { min: 16, max: 19, faction: 'horde', goal: 'xp', zone: 'The Barrens, Boulder Lode Mine', coords: '66, 14', enemies: 'Venture Co. workers, outside the mine', status: 'pending' },
+      { min: 20, max: 30, faction: 'horde', goal: 'xp', zone: 'Hillsbrad Foothills', coords: '31.7, 41.4', enemies: 'Farmers in Hillsbrad Fields (23-25)', status: 'reported' },
+      { min: 20, max: 30, faction: 'alliance', goal: 'xp', zone: 'Wetlands', coords: '62, 60', enemies: 'Mosshide gnolls', status: 'reported' },
+      { min: 20, max: 30, faction: 'alliance', goal: 'xp', zone: 'Duskwood', coords: '20.7, 35.9 · 64.3, 70.2', enemies: 'Raven Hill Cemetery and the Rotting Orchard worgen', status: 'reported' },
+      { min: 23, max: 30, faction: 'horde', goal: 'xp', zone: 'Mulgore, northwest of Thunder Bluff', coords: '33, 11', enemies: 'Gloomrise spiders (27-29). New in Forever', status: 'reported', featured: true },
+      { min: 26, max: 30, faction: 'horde', goal: 'xp', zone: 'Hillsbrad Foothills, Azurelode Mine', coords: '27.2, 58.5', enemies: 'Humans. Inside the mine there is little room for mistakes', status: 'reported' },
+      { min: 30, max: 34, faction: 'both', goal: 'xp', zone: 'Hillsbrad Foothills, Western Strand', coords: '45, 66', enemies: 'Torn Fin murlocs (28-32), melee ones first', status: 'pending' },
+      { min: 30, max: 35, faction: 'both', goal: 'xp', zone: 'Arathi Highlands', coords: '55, 39 · 60, 55', enemies: "Dabyrie's Farmstead (30-32, Horde) and Go'Shek Farm (Alliance)", status: 'pending' },
+      { min: 34, max: 37, faction: 'both', goal: 'xp', zone: 'Alterac Mountains, Crushridge Hold', coords: '44.9, 45.6', enemies: 'Ogres (34-36). There are elites among them: pull only the normal ones', status: 'reported' },
+      { min: 35, max: 40, faction: 'both', goal: 'xp', zone: 'Dustwallow Marsh, Dreadmurk Shore', coords: '58.1, 15.3', enemies: 'Mirefin murlocs (35-38). World first 60 route', status: 'reported' },
+      { min: 35, max: 40, faction: 'both', goal: 'xp', zone: 'Dustwallow Marsh, Witch Hill', coords: '58.5, 21.4', enemies: 'Murloc camps next to Dreadmurk Shore', status: 'reported' },
+      { min: 37, max: 41, faction: 'alliance', goal: 'xp', zone: 'Riverglades', coords: '66.9, 44.1', enemies: "Rog'mar Trainee camp (38-39). New zone in Forever", status: 'reported' },
+      { min: 37, max: 41, faction: 'horde', goal: 'xp', zone: 'Riverglades', coords: '51.3, 69.6', enemies: 'Farholde Scout camp (38-39). New zone in Forever', status: 'reported' },
+      { min: 39, max: 44, faction: 'both', goal: 'xp', zone: "Stranglethorn Vale, Ruins of Zul'Mamwe", enemies: 'Skullsplitter trolls (39-42). World first 60 route', status: 'reported' },
+      { min: 40, max: 45, faction: 'both', goal: 'xp', zone: 'Tanaris, Waterspring Field', coords: '63, 31', enemies: 'Wastewander humans (40-45)', status: 'pending' },
+      { min: 41, max: 46, faction: 'both', goal: 'xp', zone: 'Swamp of Sorrows, Misty Reed Strand', coords: '84, 91', enemies: 'Marsh murlocs', status: 'pending' },
+      { min: 44, max: 49, faction: 'both', goal: 'xp', zone: 'Tanaris, Lost Rigger Cove', coords: '72.0, 47.8', enemies: 'Southsea pirates (44-45). World first 60 route', status: 'reported' },
+      { min: 50, max: 54, faction: 'both', goal: 'xp', zone: 'Western Plaguelands, Felstone Field', coords: '37.0, 56.8', enemies: 'Undead (from 50)', status: 'reported' },
+      { min: 50, max: 54, faction: 'both', goal: 'xp', zone: 'Western Plaguelands, Sorrow Hill', coords: '51, 77', enemies: 'Undead', status: 'pending' },
+      { min: 52, max: 60, faction: 'both', goal: 'both', zone: 'Sunken Temple', enemies: 'Dragonkin around the Shade of Eranikus (49-51). Relies on a ledge', status: 'reported', gold: '35-50 gold/h with Skinning', to: ROUTE.avoid, avoid: true },
+      { min: 53, max: 60, faction: 'both', goal: 'xp', zone: 'Western Plaguelands', coords: '46.2, 52.9', enemies: "Undead at Dalson's Tears and Gahrron's Withering. World first 60 route", status: 'reported' },
+      { min: 54, max: 58, faction: 'both', goal: 'xp', zone: 'Western Plaguelands, Northridge Lumber Camp', coords: '47.9, 32.0', enemies: 'Scarlet Lumberjacks (54-56)', status: 'reported' },
+      { min: 55, max: 60, faction: 'both', goal: 'both', zone: 'Silithus, the Crystal Vale', coords: '23, 14', enemies: 'Desert Rumblers (56-58) and Dust Stormers (55-57)', status: 'reported', gold: '25-35 gold/h', to: ROUTE.vale },
+      { min: 57, max: 60, faction: 'both', goal: 'xp', zone: 'Western Plaguelands, Hearthglen', coords: '46, 15', enemies: 'Scarlet Workers (55-57). Watch for the elites and patrols', status: 'pending' },
+      { min: 60, max: 60, faction: 'both', goal: 'gold', zone: 'Dire Maul North', enemies: 'Gordok Mastiffs (57-59), the courtyard hyenas', status: 'reported', gold: '35-50 gold/h with Skinning', to: ROUTE.mastiffs, featured: true },
+      { min: 60, max: 60, faction: 'both', goal: 'gold', zone: "Krol'dok Stronghold", enemies: 'Ogres (40-42) in one huge pull. Relies on them not reaching you', status: 'reported', gold: '50-80 gold/h', to: ROUTE.avoid, avoid: true },
+      { min: 60, max: 60, faction: 'both', goal: 'gold', zone: "Zul'Farrak, the graveyard", enemies: 'No tested route in Forever', status: 'pending', to: ROUTE.untested },
+      { min: 60, max: 60, faction: 'both', goal: 'gold', zone: 'Dire Maul East, the lashers', enemies: 'No Mage route I could check', status: 'pending', to: ROUTE.untested },
     ];
+const BANDS = [
+  [10, 19],
+  [20, 29],
+  [30, 39],
+  [40, 49],
+  [50, 60],
+] as const;
 const faction = FACTION_LABELS[locale];
 const copy = es
-  ? { all: 'Todas', level: 'Tu nivel', any: 'cualquiera', reset: 'Ver todos', none: 'Ningún sitio documentado para este nivel y facción.', both: 'Ambas', levels: 'Niveles' }
-  : { all: 'All', level: 'Your level', any: 'any', reset: 'Show all', none: 'No documented spot for this level and faction.', both: 'Both', levels: 'Levels' };
+  ? {
+      all: 'Todas',
+      xp: 'Subir de nivel',
+      gold: 'Oro',
+      goal: 'Para qué',
+      levels: 'Niveles',
+      level: 'Tu nivel',
+      anyLevel: 'Todos',
+      none: 'Ningún sitio documentado para este nivel y facción.',
+      route: 'Cómo se hace',
+      why: 'Por qué no',
+      avoid: 'No lo recomiendo',
+    }
+  : {
+      all: 'All',
+      xp: 'Leveling',
+      gold: 'Gold',
+      goal: 'Goal',
+      levels: 'Levels',
+      level: 'Your level',
+      anyLevel: 'All',
+      none: 'No documented spot for this level and faction.',
+      route: 'How it is done',
+      why: 'Why not',
+      avoid: 'I do not recommend it',
+    };
 const left = (level: number) => ((level - 10) / 50) * 100;
 ---
 
-<spot-finder class="finder" data-any={copy.any} data-no-spell-links>
+<spot-finder class="finder" data-no-spell-links>
   <div class="finder__filters" hidden data-filters>
-    <div class="finder__factions" role="group" aria-label={es ? 'Facción' : 'Faction'}>
+    <div class="finder__row" role="group" aria-label={copy.goal}>
+      <button type="button" class="finder__goal" data-goal-pick="xp" aria-pressed="true">{copy.xp}</button>
+      <button type="button" class="finder__goal" data-goal-pick="gold" aria-pressed="false">{copy.gold}</button>
+    </div>
+    <div class="finder__row" role="group" aria-label={es ? 'Facción' : 'Faction'}>
       <button type="button" data-faction-pick="all" aria-pressed="true">{copy.all}</button>
       <button type="button" data-faction-pick="alliance" aria-pressed="false"><GameIcon icon={CREST.alliance} size={20} /> {faction.alliance}</button>
       <button type="button" data-faction-pick="horde" aria-pressed="false"><GameIcon icon={CREST.horde} size={20} /> {faction.horde}</button>
     </div>
-    {/* `for` is needed: without it the label would name the <output>, its first labelable child. */}
-    <label class="finder__level" for="finder-level">
-      <span>{copy.level}: <output data-level>{copy.any}</output></span>
-      <input id="finder-level" type="range" min="10" max="60" value="10" />
-    </label>
-    <button type="button" class="finder__reset" data-reset hidden>{copy.reset}</button>
+    <div class="finder__row finder__bands" role="group" aria-label={copy.level} data-bands>
+      <button type="button" data-band="" aria-pressed="true">{copy.anyLevel}</button>
+      {BANDS.map(([from, to]) => <button type="button" data-band={`${from}-${to}`} aria-pressed="false">{from}-{to}</button>)}
+    </div>
   </div>
   <ul class="finder__spots">
     {
       spots.map((spot) => (
-        <li class:list={['spot', { 'spot--featured': spot.featured }]} data-min={spot.min} data-max={spot.max} data-side={spot.faction}>
+        <li
+          class:list={['spot', { 'spot--featured': spot.featured, 'spot--avoid': spot.avoid }]}
+          data-min={spot.min}
+          data-max={spot.max}
+          data-side={spot.faction}
+          data-goal={spot.goal}
+          data-rank={spot.featured ? 0 : spot.avoid ? 3 : spot.status === 'pending' ? 2 : 1}
+        >
           <span class="spot__crests">
             {spot.faction !== 'horde' && <GameIcon icon={CREST.alliance} size={32} alt={faction.alliance} />}
             {spot.faction !== 'alliance' && <GameIcon icon={CREST.horde} size={32} alt={faction.horde} />}
           </span>
           <span class="spot__text">
-            <span class="spot__zone">{spot.zone}{spot.coords && <span class="spot__coords"> ({spot.coords})</span>}</span>
+            <span class="spot__zone">
+              {spot.zone}
+              {spot.coords && <span class="spot__coords"> ({spot.coords.replaceAll(', ', ',\u00a0')})</span>}
+            </span>
             <span class="spot__enemies">{spot.enemies}</span>
+            {(spot.gold || spot.to) && (
+              <span class="spot__extra">
+                {spot.avoid && <span class="spot__avoid">{copy.avoid}</span>}
+                {spot.gold && <span class="spot__gold">{spot.gold}</span>}
+                {spot.to && <a href={`#${spot.to}`}>{spot.avoid ? copy.why : copy.route}</a>}
+              </span>
+            )}
           </span>
           <span class="spot__range">
-            <span class="spot__levels">{copy.levels} {spot.min}-{spot.max}</span>
-            <i><b style={`left: ${left(spot.min)}%; width: ${left(spot.max) - left(spot.min)}%`}></b></i>
+            <span class="spot__levels">
+              {copy.levels} {spot.min === spot.max ? spot.min : `${spot.min}-${spot.max}`}
+            </span>
+            <i>
+              <b style={`left: ${left(spot.min)}%; width: ${Math.max(left(spot.max) - left(spot.min), 2)}%`} />
+            </i>
           </span>
           <StatusBadge status={spot.status} />
         </li>
@@ -121,14 +214,15 @@ const left = (level: number) => ((level - 10) / 50) * 100;
   class SpotFinder extends HTMLElement {
     connectedCallback() {
       this.querySelector<HTMLElement>('[data-filters]')!.hidden = false;
-      const pickers = [...this.querySelectorAll<HTMLButtonElement>('[data-faction-pick]')];
+      const goals = [...this.querySelectorAll<HTMLButtonElement>('[data-goal-pick]')];
+      const factions = [...this.querySelectorAll<HTMLButtonElement>('[data-faction-pick]')];
+      const bands = [...this.querySelectorAll<HTMLButtonElement>('[data-band]')];
+      const bandRow = this.querySelector<HTMLElement>('[data-bands]')!;
       const spots = [...this.querySelectorAll<HTMLElement>('.spot')];
-      const input = this.querySelector('input')!;
-      const output = this.querySelector('[data-level]')!;
-      const reset = this.querySelector<HTMLButtonElement>('[data-reset]')!;
       const none = this.querySelector<HTMLElement>('[data-none]')!;
+      let goal = new URLSearchParams(location.search).get('goal') === 'gold' ? 'gold' : 'xp';
       let faction = 'all';
-      let level: number | undefined;
+      let band = '';
       // The same choice the faction switch on other pages remembers.
       try {
         const saved = localStorage.getItem('sh-faction');
@@ -136,21 +230,37 @@ const left = (level: number) => ((level - 10) / 50) * 100;
       } catch {}
 
       const update = () => {
-        for (const picker of pickers) picker.setAttribute('aria-pressed', String(picker.dataset.factionPick === faction));
-        output.textContent = level === undefined ? (this.dataset.any ?? '') : String(level);
-        reset.hidden = level === undefined;
+        for (const button of goals) button.setAttribute('aria-pressed', String(button.dataset.goalPick === goal));
+        for (const button of factions) button.setAttribute('aria-pressed', String(button.dataset.factionPick === faction));
+        for (const button of bands) button.setAttribute('aria-pressed', String(button.dataset.band === band));
+        // Gold farms are a level 55-60 affair: the level row only helps when leveling.
+        bandRow.hidden = goal === 'gold';
+        const [from, to] = goal === 'xp' && band ? band.split('-').map(Number) : [undefined, undefined];
         let shown = 0;
         for (const spot of spots) {
           const side = spot.dataset.side;
-          const hit = (faction === 'all' || side === 'both' || side === faction) && (level === undefined || (level >= Number(spot.dataset.min) && level <= Number(spot.dataset.max)));
+          const min = Number(spot.dataset.min);
+          const max = Number(spot.dataset.max);
+          const hit =
+            (spot.dataset.goal === 'both' || spot.dataset.goal === goal) &&
+            (faction === 'all' || side === 'both' || side === faction) &&
+            (from === undefined || to === undefined || (min <= to && max >= from));
           spot.hidden = !hit;
+          // For gold, the recommended farm first and the ones I advise against last; leveling keeps level order.
+          spot.style.order = goal === 'gold' ? (spot.dataset.rank ?? '') : '';
           if (hit) shown += 1;
         }
         none.hidden = shown > 0;
       };
-      for (const picker of pickers) {
-        picker.addEventListener('click', () => {
-          faction = picker.dataset.factionPick!;
+      for (const button of goals) {
+        button.addEventListener('click', () => {
+          goal = button.dataset.goalPick!;
+          update();
+        });
+      }
+      for (const button of factions) {
+        button.addEventListener('click', () => {
+          faction = button.dataset.factionPick!;
           try {
             if (faction === 'all') localStorage.removeItem('sh-faction');
             else localStorage.setItem('sh-faction', faction);
@@ -158,13 +268,17 @@ const left = (level: number) => ((level - 10) / 50) * 100;
           update();
         });
       }
-      input.addEventListener('input', () => {
-        level = Number(input.value);
-        update();
-      });
-      reset.addEventListener('click', () => {
-        level = undefined;
-        input.value = '10';
+      for (const button of bands) {
+        button.addEventListener('click', () => {
+          band = button.dataset.band!;
+          update();
+        });
+      }
+      // The intent tiles at the top of the page jump here and pick the goal.
+      document.addEventListener('click', (event) => {
+        const link = (event.target as Element | null)?.closest<HTMLElement>('[data-spot-goal]');
+        if (!link) return;
+        goal = link.dataset.spotGoal === 'gold' ? 'gold' : 'xp';
         update();
       });
       update();
@@ -179,21 +293,19 @@ const left = (level: number) => ((level - 10) / 50) * 100;
     gap: var(--space-3);
   }
   .finder__filters {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: end;
-    gap: var(--space-3) var(--space-5);
+    display: grid;
+    gap: var(--space-2);
   }
-  .finder__filters[hidden] {
+  .finder__filters[hidden],
+  .finder__row[hidden] {
     display: none;
   }
-  .finder__factions {
+  .finder__row {
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-1);
   }
-  .finder__factions button,
-  .finder__reset {
+  .finder__row button {
     display: inline-flex;
     align-items: center;
     gap: var(--space-1);
@@ -208,27 +320,18 @@ const left = (level: number) => ((level - 10) / 50) * 100;
     font-weight: 600;
     cursor: pointer;
   }
-  .finder__factions button[aria-pressed='true'] {
+  .finder__row button[aria-pressed='true'] {
     border-color: var(--accent);
     background: var(--accent);
     color: var(--accent-contrast);
   }
-  .finder__reset[hidden] {
-    display: none;
+  .finder__row .finder__goal {
+    min-height: 44px;
+    padding: 0 1.2em;
+    font-size: var(--step-0);
   }
-  .finder__level {
-    flex: 1 1 14rem;
-    display: grid;
-    gap: 2px;
-    font-size: var(--step--1);
-    font-weight: 700;
-  }
-  .finder__level input {
-    width: 100%;
-    height: 28px;
-    margin: 0;
-    accent-color: var(--accent);
-    cursor: pointer;
+  .finder__bands button {
+    font-variant-numeric: tabular-nums;
   }
   :global(.prose) .finder__spots {
     display: grid;
@@ -255,6 +358,9 @@ const left = (level: number) => ((level - 10) / 50) * 100;
     border-color: var(--accent);
     box-shadow: inset 3px 0 0 var(--accent);
   }
+  :global(.prose) .spot--avoid {
+    border-style: dashed;
+  }
   .spot__crests {
     display: flex;
     gap: var(--space-1);
@@ -272,12 +378,29 @@ const left = (level: number) => ((level - 10) / 50) * 100;
     font-weight: 500;
     color: var(--text-muted);
     font-variant-numeric: tabular-nums;
-    white-space: nowrap;
   }
   .spot__enemies {
     font-size: var(--step--1);
     color: var(--text-muted);
     line-height: 1.35;
+  }
+  .spot__extra {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1) var(--space-3);
+    font-size: var(--step--1);
+  }
+  .spot__gold {
+    font-weight: 700;
+    color: var(--text);
+  }
+  .spot__avoid {
+    font-weight: 700;
+    color: var(--nerf);
+  }
+  .spot__extra a {
+    font-weight: 650;
   }
   .spot__range {
     display: grid;

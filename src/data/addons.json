@@ -11,10 +11,16 @@
     "url": "https://www.curseforge.com/wow/addons/mageprocs",
     "host": "CurseForge",
     "listing": "live",
-    "version": "1.6.0",
+    "version": "2.0.0",
     "release": "release",
-    "game": { "version": "1.60.1", "interface": 16001 },
-    "languages": ["es", "en"],
+    "game": {
+      "version": "1.60.1",
+      "interface": 16001
+    },
+    "languages": [
+      "es",
+      "en"
+    ],
     "icon": "/addons/mageprocs/icon.webp",
     "screenshots": [
       {
@@ -98,49 +104,152 @@
     ],
     "procs": [
       {
-        "name": { "es": "Calentamiento", "en": "Heating Up" },
+        "name": {
+          "es": "Calentamiento",
+          "en": "Heating Up"
+        },
         "spec": "fire",
-        "what": { "es": "Piroexplosión más rápida, hasta 3 acumulaciones. Cada Explosión de Fuego suma una.", "en": "Faster Pyroblast, up to 3 stacks. Every Fire Blast adds one." },
+        "what": {
+          "es": "Piroexplosión más rápida, hasta 3 acumulaciones. Cada Explosión de Fuego suma una.",
+          "en": "Faster Pyroblast, up to 3 stacks. Every Fire Blast adds one."
+        },
         "on": true
       },
       {
-        "name": { "es": "Lanzamiento libre", "en": "Clearcasting" },
+        "name": {
+          "es": "Lanzamiento libre",
+          "en": "Clearcasting"
+        },
         "spec": "arcane",
-        "what": { "es": "Tu próximo hechizo de daño no cuesta maná.", "en": "Your next damage spell costs no mana." },
+        "what": {
+          "es": "Tu próximo hechizo de daño no cuesta maná.",
+          "en": "Your next damage spell costs no mana."
+        },
         "on": false
       },
       {
-        "name": { "es": "Tromba de misiles", "en": "Missile Barrage" },
+        "name": {
+          "es": "Tromba de misiles",
+          "en": "Missile Barrage"
+        },
         "spec": "arcane",
-        "what": { "es": "Misiles Arcanos el doble de rápido y gratis. Talento de la fila 2, al alcance de cualquier rama con 5 puntos en Arcano.", "en": "Arcane Missiles twice as fast and free. A row 2 talent, within reach of any tree with 5 points in Arcane." },
+        "what": {
+          "es": "Misiles Arcanos el doble de rápido y gratis. Talento de la fila 2, al alcance de cualquier rama con 5 puntos en Arcano.",
+          "en": "Arcane Missiles twice as fast and free. A row 2 talent, within reach of any tree with 5 points in Arcane."
+        },
         "on": false
       },
       {
-        "name": { "es": "Presencia mental", "en": "Presence of Mind" },
+        "name": {
+          "es": "Presencia mental",
+          "en": "Presence of Mind"
+        },
         "spec": "arcane",
-        "what": { "es": "Tu próximo hechizo con tiempo de lanzamiento es instantáneo.", "en": "Your next cast-time spell is instant." },
+        "what": {
+          "es": "Tu próximo hechizo con tiempo de lanzamiento es instantáneo.",
+          "en": "Your next cast-time spell is instant."
+        },
         "on": false
       },
       {
-        "name": { "es": "Contador de Explosión Arcana", "en": "Arcane Blast tracker" },
+        "name": {
+          "es": "Contador de Explosión Arcana",
+          "en": "Arcane Blast tracker"
+        },
         "spec": "arcane",
-        "what": { "es": "Cuenta tus cargas de daño de hechizos (hasta 4) y los 15 s desde la primera.", "en": "Counts your spell damage stacks (up to 4) and the 15 s from the first one." },
+        "what": {
+          "es": "Cuenta tus cargas de daño de hechizos (hasta 4) y los 15 s desde la primera.",
+          "en": "Counts your spell damage stacks (up to 4) and the 15 s from the first one."
+        },
         "on": false
       },
       {
-        "name": { "es": "Dedos de Escarcha", "en": "Fingers of Frost" },
+        "name": {
+          "es": "Dedos de Escarcha",
+          "en": "Fingers of Frost"
+        },
         "spec": "frost",
-        "what": { "es": "El objetivo cuenta como congelado: momento de Lanza de hielo.", "en": "The target counts as frozen: time for Ice Lance." },
+        "what": {
+          "es": "El objetivo cuenta como congelado: momento de Lanza de hielo.",
+          "en": "The target counts as frozen: time for Ice Lance."
+        },
+        "on": false
+      },
+      {
+        "name": {
+          "es": "Vulnerabilidad al Fuego",
+          "en": "Fire Vulnerability"
+        },
+        "spec": "fire",
+        "what": {
+          "es": "Las cargas de Chamuscar mejorado en tu objetivo (hasta 5) y su tiempo.",
+          "en": "Your Improved Scorch stacks on the target (up to 5) and their time."
+        },
+        "on": false
+      },
+      {
+        "name": {
+          "es": "Escalofrío del invierno",
+          "en": "Winter's Chill"
+        },
+        "spec": "frost",
+        "what": {
+          "es": "Las cargas en tu objetivo (hasta 5) que consume tu siguiente Cono de frío.",
+          "en": "The stacks on your target (up to 5) that your next Cone of Cold consumes."
+        },
         "on": false
       }
     ],
     "commands": [
-      { "command": "/mp", "what": { "es": "Abre las opciones (también /mageprocs).", "en": "Opens the options (also /mageprocs)." } },
-      { "command": "/mp test", "what": { "es": "Prueba las alertas activadas.", "en": "Previews the enabled alerts." } },
-      { "command": "/mp move", "what": { "es": "Coloca las alertas sobre una cuadrícula.", "en": "Places the alerts over a grid." } },
-      { "command": "/mp reset", "what": { "es": "Vuelve a los lugares y tamaños por defecto.", "en": "Back to the default places and sizes." } },
-      { "command": "/mp buffs", "what": { "es": "Lista tus beneficios fuera de combate con su ID; útil si informas de un fallo.", "en": "Lists your buffs out of combat with their ID; handy for bug reports." } },
-      { "command": "/mp status", "what": { "es": "Qué puede leer de cada proc y si lo ve en combate; inclúyelo si informas de un fallo.", "en": "What it can read for each proc and whether it sees it in combat; include it in bug reports." } }
+      {
+        "command": "/mp",
+        "what": {
+          "es": "Abre las opciones (también /mageprocs).",
+          "en": "Opens the options (also /mageprocs)."
+        }
+      },
+      {
+        "command": "/mp test",
+        "what": {
+          "es": "Prueba las alertas activadas.",
+          "en": "Previews the enabled alerts."
+        }
+      },
+      {
+        "command": "/mp move",
+        "what": {
+          "es": "Coloca las alertas sobre una cuadrícula.",
+          "en": "Places the alerts over a grid."
+        }
+      },
+      {
+        "command": "/mp reset",
+        "what": {
+          "es": "Vuelve a los lugares y tamaños por defecto.",
+          "en": "Back to the default places and sizes."
+        }
+      },
+      {
+        "command": "/mp buffs",
+        "what": {
+          "es": "Lista tus beneficios fuera de combate con su ID; útil si informas de un fallo.",
+          "en": "Lists your buffs out of combat with their ID; handy for bug reports."
+        }
+      },
+      {
+        "command": "/mp status",
+        "what": {
+          "es": "Qué puede leer de cada proc y si lo ve en combate; inclúyelo si informas de un fallo.",
+          "en": "What it can read for each proc and whether it sees it in combat; include it in bug reports."
+        }
+      },
+      {
+        "command": "/mp errors",
+        "what": {
+          "es": "Lista los errores que ha guardado MageProcs; inclúyelos si informas de un fallo. /mp errors clear los borra.",
+          "en": "Lists the errors MageProcs has kept; include them in bug reports. /mp errors clear wipes them."
+        }
+      }
     ],
     "install": [
       {
@@ -166,6 +275,6 @@
         "en": "It leaves out Combustion, Arcane Power and effects on the target, such as Impact, Frostbite or Winter's Chill."
       }
     ],
-    "checked": "2026-10-22"
+    "checked": "2026-12-17"
   }
 ]

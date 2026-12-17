@@ -21,6 +21,7 @@ import ClassQuestList from './guide/ClassQuestList.astro';
 import CommunityBuilds from './guide/CommunityBuilds.astro';
 import CritCalculator from './guide/CritCalculator.astro';
 import HitCalculator from './guide/HitCalculator.astro';
+import GoldCalculator from './guide/GoldCalculator.astro';
 import Evidence from './guide/Evidence.astro';
 import FactList from './guide/FactList.astro';
 import FactionFilter from './guide/FactionFilter.astro';
@@ -129,6 +130,7 @@ export const mdxComponents = {
   CommunityBuilds,
   CritCalculator,
   HitCalculator,
+  GoldCalculator,
   Evidence,
   FactList,
   FactionFilter,

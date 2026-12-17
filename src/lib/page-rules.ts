@@ -62,6 +62,7 @@ export const MDX_COMPONENTS = [
   'CommunityBuilds',
   'CritCalculator',
   'HitCalculator',
+  'GoldCalculator',
   'Evidence',
   'FactList',
   'FactionFilter',

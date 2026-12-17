@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "id": "hardcore-launch",
+    "start": "2026-12-17T00:00:00+01:00",
+    "end": "2027-02-06T00:00:00+01:00",
+    "variant": "info",
+    "title": {
+      "es": "Hardcore abre el 4 de febrero",
+      "en": "Hardcore opens on 4 February"
+    },
+    "before": {
+      "es": "Una sola vida y sin resurrecciones. Si vas a empezar un Mago allí, repasa los",
+      "en": "One life, no resurrections. If you will start a Mage there, go over the"
+    },
+    "link": {
+      "page": "leveling",
+      "label": {
+        "es": "primeros pasos",
+        "en": "first steps"
+      }
+    },
+    "after": {
+      "es": ": ya puedes probarlo en el PTR.",
+      "en": ": you can already try it on the PTR."
+    },
+    "times": [
+      {
+        "label": {
+          "es": "4 de febrero, 15:00 PST",
+          "en": "4 February, 3:00 PM PST"
+        },
+        "at": "2027-02-04T23:00:00Z"
+      }
+    ]
+  }
+]

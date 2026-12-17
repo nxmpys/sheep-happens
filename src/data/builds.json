@@ -745,8 +745,8 @@
       {
         "point": 27,
         "text": {
-          "es": "Un solo punto, y no por la ralentización: convierte Ventisca en un efecto de enfriamiento, así que también activa Mordiescarcha y Dedos de Escarcha en todo el grupo. Además es el punto 20 de Escarcha, el que abre Dedos de Escarcha.",
-          "en": "A single point, and not for the slow: it makes Blizzard a Chill effect, so it also triggers Frostbite and Fingers of Frost on the whole pack. It is also the 20th Frost point, the one that opens Fingers of Frost."
+          "es": "Un solo punto, y no por la ralentización: convierte Ventisca en un efecto de enfriamiento, así que también activa Mordiescarcha en todo el grupo y Dedos de Escarcha una vez por oleada. Además es el punto 20 de Escarcha, el que abre Dedos de Escarcha.",
+          "en": "A single point, and not for the slow: it makes Blizzard a Chill effect, so it also triggers Frostbite on the whole pack and Fingers of Frost once per wave. It is also the 20th Frost point, the one that opens Fingers of Frost."
         }
       }
     ],
@@ -811,8 +811,8 @@
           "improved-blizzard"
         ],
         "text": {
-          "es": "Canalización de Escarcha abarata un 15 % tus hechizos de Escarcha y Alcance ártico les da un 20 % más de alcance. Un punto en Ventisca mejorada basta para que Ventisca ralentice y active Mordiescarcha y Dedos de Escarcha en todo el grupo.",
-          "en": "Frost Channeling makes your Frost spells 15% cheaper and Arctic Reach gives them 20% more range. One point in Improved Blizzard is enough for Blizzard to slow and trigger Frostbite and Fingers of Frost on the whole pack."
+          "es": "Canalización de Escarcha abarata un 15 % tus hechizos de Escarcha y Alcance ártico les da un 20 % más de alcance. Un punto en Ventisca mejorada basta para que Ventisca ralentice y active Mordiescarcha en todo el grupo y Dedos de Escarcha una vez por oleada.",
+          "en": "Frost Channeling makes your Frost spells 15% cheaper and Arctic Reach gives them 20% more range. One point in Improved Blizzard is enough for Blizzard to slow and trigger Frostbite on the whole pack and Fingers of Frost once per wave."
         }
       },
       {
@@ -912,7 +912,7 @@
       "wowhead-forever-talent-calc",
       "icyveins-forever-frost-leveling"
     ],
-    "updated": "2026-11-23"
+    "updated": "2026-12-11"
   },
   {
     "id": "arcane-leveling",
@@ -1803,8 +1803,8 @@
     },
     "intro": [
       {
-        "es": "Para mazmorras con muchos grupos. Todo gira en torno a la amenaza: Ventisca y Cono de frío generan un 30 % menos y cuestan un 15 % menos, llegan más lejos y activan Dedos de Escarcha en todo el grupo. No lleva Mordiescarcha ni Escalofrío del invierno: contra jefes rinde menos.",
-        "en": "For dungeons with many packs. Everything revolves around threat: Blizzard and Cone of Cold cause 30% less and cost 15% less, reach further and trigger Fingers of Frost on the whole pack. It has no Frostbite or Winter’s Chill: it does less against bosses."
+        "es": "Para mazmorras con muchos grupos. Todo gira en torno a la amenaza: Ventisca y Cono de frío generan un 30 % menos y cuestan un 15 % menos, llegan más lejos y activan Dedos de Escarcha una vez por oleada de Ventisca. No lleva Mordiescarcha ni Escalofrío del invierno: contra jefes rinde menos.",
+        "en": "For dungeons with many packs. Everything revolves around threat: Blizzard and Cone of Cold cause 30% less and cost 15% less, reach further and trigger Fingers of Frost once per Blizzard wave. It has no Frostbite or Winter’s Chill: it does less against bosses."
       }
     ],
     "level": 60,
@@ -1869,8 +1869,8 @@
           "improved-cone-of-cold"
         ],
         "text": {
-          "es": "Ventisca mejorada hace que Ventisca ralentice un 40 %, y ese enfriamiento activa Dedos de Escarcha en todo el grupo. Alcance ártico da un 20 % más de alcance a Ventisca y de radio a Cono de frío, que hace un 35 % más de daño.",
-          "en": "Improved Blizzard makes Blizzard slow by 40%, and that Chill triggers Fingers of Frost on the whole pack. Arctic Reach gives Blizzard 20% more range and Cone of Cold 20% more radius, and Cone of Cold deals 35% more damage."
+          "es": "Ventisca mejorada hace que Ventisca ralentice un 40 %, y ese enfriamiento activa Dedos de Escarcha una vez por oleada de Ventisca. Alcance ártico da un 20 % más de alcance a Ventisca y de radio a Cono de frío, que hace un 35 % más de daño.",
+          "en": "Improved Blizzard makes Blizzard slow by 40%, and that Chill triggers Fingers of Frost once per Blizzard wave. Arctic Reach gives Blizzard 20% more range and Cone of Cold 20% more radius, and Cone of Cold deals 35% more damage."
         }
       },
       {
@@ -1975,7 +1975,7 @@
       "icyveins-forever-frost-rotation",
       "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-23"
+    "updated": "2026-12-11"
   },
   {
     "id": "dungeons-arcane-fire",
@@ -2218,8 +2218,8 @@
     },
     "intro": [
       {
-        "es": "La que propone la guía de Arcano de Wowhead y la más etiquetada para PvE en Talents Forever junto a Arcano profundo. Explosión de Fuego carga Calentamiento para Piroexplosiones de 1,5 s, y Explosión Arcana, Tromba de misiles y Cólera Arcana llenan el resto. Teórica hasta que abran las bandas.",
-        "en": "The one Wowhead’s Arcane guide puts forward and, with Deep Arcane, the most tagged for PvE on Talents Forever. Fire Blast builds Heating Up for 1.5 s Pyroblasts, and Arcane Blast, Missile Barrage and Arcane Wrath fill the rest. Theory until raids open."
+        "es": "La que propone la guía de Arcano de Wowhead y la más etiquetada para PvE en Talents Forever junto a Arcano profundo. Explosión de Fuego carga Calentamiento para Piroexplosiones de 1,5 s, y Explosión Arcana, Tromba de misiles y Cólera Arcana llenan el resto. Las bandas ya están abiertas, pero aún no la he comparado con registros de combate.",
+        "en": "The one Wowhead’s Arcane guide puts forward and, with Deep Arcane, the most tagged for PvE on Talents Forever. Fire Blast builds Heating Up for 1.5 s Pyroblasts, and Arcane Blast, Missile Barrage and Arcane Wrath fill the rest. Raids are open, but I have not compared it with combat logs yet."
       }
     ],
     "level": 60,
@@ -2431,7 +2431,7 @@
       "wowhead-mage-arcane-guide",
       "talentsforever-mage-builds"
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-17"
   },
   {
     "id": "raid-arcane",
@@ -2457,8 +2457,8 @@
     },
     "intro": [
       {
-        "es": "La build de PvE más etiquetada en Talents Forever. No usa Fuego y tiene la rotación más sencilla, pero según Wowhead rinde menos que Arcano y Fuego y gasta más maná. Wowhead la proponía para jefes inmunes al Fuego, pero Blizzard ha dicho que ningún jefe de las bandas de lanzamiento tendrá inmunidades de daño. Teórica hasta que abran las bandas.",
-        "en": "The most tagged PvE build on Talents Forever. It uses no Fire and has the simplest rotation, but Wowhead finds it deals less than Arcane Fire and spends more mana. Wowhead suggested it for Fire-immune bosses, but Blizzard has said no boss in the launch raids will have damage immunities. Theory until raids open."
+        "es": "La build de PvE más etiquetada en Talents Forever. No usa Fuego y tiene la rotación más sencilla, pero según Wowhead rinde menos que Arcano y Fuego y gasta más maná. Wowhead la proponía para jefes inmunes al Fuego, pero Blizzard ha dicho que ningún jefe de las bandas de lanzamiento tendrá inmunidades de daño. Las bandas ya están abiertas, pero aún no la he comparado con registros de combate.",
+        "en": "The most tagged PvE build on Talents Forever. It uses no Fire and has the simplest rotation, but Wowhead finds it deals less than Arcane Fire and spends more mana. Wowhead suggested it for Fire-immune bosses, but Blizzard has said no boss in the launch raids will have damage immunities. Raids are open, but I have not compared it with combat logs yet."
       }
     ],
     "level": 60,
@@ -2657,7 +2657,7 @@
       "wowhead-mage-arcane-talents",
       "wowhead-mage-arcane-guide"
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-17"
   },
   {
     "id": "raid-fire",
@@ -2685,8 +2685,8 @@
     },
     "intro": [
       {
-        "es": "La de la guía de Fuego de Wowhead y la de Fuego más etiquetada para PvE en Talents Forever. Bola de Fuego de relleno, 5 cargas de Chamuscar mejorado en el jefe, Ignición con cada crítico y Combustión para abrir. Teórica hasta que abran las bandas.",
-        "en": "The one in Wowhead’s Fire guide and the most tagged Fire build for PvE on Talents Forever. Fireball as filler, 5 Improved Scorch stacks on the boss, Ignite on every crit and Combustion to open. Theory until raids open."
+        "es": "La de la guía de Fuego de Wowhead y la de Fuego más etiquetada para PvE en Talents Forever. Bola de Fuego de relleno, 5 cargas de Chamuscar mejorado en el jefe, Ignición con cada crítico y Combustión para abrir. Las bandas ya están abiertas, pero aún no la he comparado con registros de combate.",
+        "en": "The one in Wowhead’s Fire guide and the most tagged Fire build for PvE on Talents Forever. Fireball as filler, 5 Improved Scorch stacks on the boss, Ignite on every crit and Combustion to open. Raids are open, but I have not compared it with combat logs yet."
       }
     ],
     "level": 60,
@@ -2716,8 +2716,8 @@
       "en": "Steady damage and mana for long fights"
     },
     "downside": {
-      "es": "Teórica: las bandas abren el 9 de diciembre",
-      "en": "Theory: raids open on 9 December"
+      "es": "Sin comparar aún con registros de banda",
+      "en": "Not compared with raid logs yet"
     },
     "keyTalents": [
       "ignite",
@@ -2727,8 +2727,8 @@
       "master-of-elements"
     ],
     "summary": {
-      "es": "Build de banda de nivel 60 con 32 puntos en Fuego, 16 en Arcano y 3 en Escarcha: Ignición, Chamuscar mejorado, Calentamiento, Maestro de los elementos y Combustión, con Precisión 3/3. Teórica hasta el 9 de diciembre.",
-      "en": "Level 60 raid build with 32 points in Fire, 16 in Arcane and 3 in Frost: Ignite, Improved Scorch, Heating Up, Master of Elements and Combustion, with Precision 3/3. Theory until 9 December."
+      "es": "Build de banda de nivel 60 con 32 puntos en Fuego, 16 en Arcano y 3 en Escarcha: Ignición, Chamuscar mejorado, Calentamiento, Maestro de los elementos y Combustión, con Precisión 3/3. Sin comparar aún con registros de banda.",
+      "en": "Level 60 raid build with 32 points in Fire, 16 in Arcane and 3 in Frost: Ignite, Improved Scorch, Heating Up, Master of Elements and Combustion, with Precision 3/3. Not compared with raid logs yet."
     },
     "reasons": [
       {
@@ -2892,7 +2892,7 @@
       "forever-hub-tier-list",
       "wowhead-forever-talent-calc"
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-17",
     "page": "raid-prep"
   },
   {

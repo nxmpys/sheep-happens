@@ -16,7 +16,8 @@ const pages = PRIMARY_NAV.find((group) => group.key === 'guides')?.items ?? [];
 const cards: Partial<Record<PageId, { image: string; text: Record<'es' | 'en', string> }>> = {
   'level-60': { image: 'd-1', text: { es: 'Equipo, oro y bandas tras el último nivel.', en: 'Gear, gold and raids after the last level.' } },
   'raid-prep': { image: 'd-5', text: { es: 'Builds, equipo y consumibles de banda.', en: 'Raid builds, gear and consumables.' } },
-  'aoe-farming': { image: 'hl-aoe', text: { es: 'Lugares, rotaciones y rutas.', en: 'Spots, rotations and routes.' } },
+  'aoe-farming': { image: 'hl-aoe', text: { es: 'Zonas para subir y oro a nivel 60.', en: 'Leveling spots and gold at level 60.' } },
+  gold: { image: 'd-6', text: { es: 'Oro por hora y cuánto tardas.', en: 'Gold per hour and how long it takes.' } },
   races: { image: 'q-races', text: { es: 'La mejor raza para lo que juegues.', en: 'The best race for how you play.' } },
   professions: { image: 'q-professions', text: { es: 'Las dos que te convienen.', en: 'The two that suit you.' } },
   legacy: { image: 'hl-legacy', text: { es: 'Puntos de cuenta y ventajas.', en: 'Account points and perks.' } },
@@ -186,6 +187,19 @@ const cards: Partial<Record<PageId, { image: string; text: Record<'es' | 'en', s
     .mosaic__go {
       right: var(--space-5);
       bottom: var(--space-4);
+    }
+    /* Ten guides: the same two rows, then five across. */
+    .mosaic:has(> .mosaic__card:nth-child(10)) {
+      grid-template-columns: repeat(20, minmax(0, 1fr));
+    }
+    .mosaic:has(> .mosaic__card:nth-child(10)) .mosaic__card {
+      grid-column: span 5;
+    }
+    .mosaic:has(> .mosaic__card:nth-child(10)) .mosaic__card:nth-child(1) {
+      grid-column: span 10;
+    }
+    .mosaic:has(> .mosaic__card:nth-child(10)) .mosaic__card:nth-child(n + 6) {
+      grid-column: span 4;
     }
   }
   @media (prefers-reduced-motion: no-preference) {

@@ -24,6 +24,10 @@
       {
         "es": "Según Blizzard, la mayoría de los talentos que afectan a Fuego o a Escarcha también le benefician.",
         "en": "According to Blizzard, most talents that affect either Fire or Frost also benefit it."
+      },
+      {
+        "es": "Desde el 1 de diciembre, las cargas de Explosión Arcana le dan su beneficio normal: antes recibía el doble.",
+        "en": "Since 1 December Arcane Blast stacks give it their normal benefit: it used to get twice as much."
       }
     ],
     "notes": [
@@ -46,9 +50,10 @@
     "sources": [
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
-      "blizzard-deep-dive-mage-es"
+      "blizzard-deep-dive-mage-es",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-12-11"
   },
   {
     "id": "comprehension",
@@ -124,6 +129,84 @@
       "blizzard-dev-notes"
     ],
     "updated": "2026-11-06"
+  },
+  {
+    "id": "frost-nova",
+    "name": "Frost Nova",
+    "tree": "baseline",
+    "category": "ability",
+    "kinds": [
+      "adjusted"
+    ],
+    "summary": {
+      "es": "Desde el 13 de noviembre, el daño de los efectos que se activan solos y el de Ventisca rompen su congelación, como cualquier otro daño.",
+      "en": "Since 13 November, damage from procs and from Blizzard breaks its root, like any other damage."
+    },
+    "details": [
+      {
+        "es": "Antes, ese daño no la rompía: ahora sí, tal como estaba previsto.",
+        "en": "Before, that damage did not break it: it now does, as intended."
+      }
+    ],
+    "notes": [
+      {
+        "status": "analysis",
+        "text": {
+          "es": "Ya no puedes mantener a un grupo congelado mientras Ventisca lo castiga: la Nova sirve para ganar distancia, no para quedarte quieto.",
+          "en": "You can no longer keep a pack rooted while Blizzard punishes it: Nova buys you distance, not a spot to stand in."
+        }
+      }
+    ],
+    "status": "verified",
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "updated": "2026-12-11"
+  },
+  {
+    "id": "mana-shield",
+    "name": "Mana Shield",
+    "tree": "baseline",
+    "category": "ability",
+    "kinds": [
+      "adjusted"
+    ],
+    "summary": {
+      "es": "Desde el 11 de diciembre, los rangos 1 a 4 absorben un 20 % más y el rango 5, un 8 % más. El rango 6 no cambia.",
+      "en": "Since 11 December, ranks 1 to 4 absorb 20% more and rank 5 8% more. Rank 6 is unchanged."
+    },
+    "details": [
+      {
+        "es": "Blizzard ajusta los escudos de rango bajo a la salud que tienen ahora los personajes: mejora el leveo sin subir el poder a nivel 60.",
+        "en": "Blizzard adjusts low-rank shields to the health characters have now: it helps leveling without raising power at level 60."
+      }
+    ],
+    "notes": [],
+    "status": "verified",
+    "sources": [
+      "blizzard-hotfixes-2026-12"
+    ],
+    "updated": "2026-12-17"
+  },
+  {
+    "id": "fire-frost-ward",
+    "name": "Fire Ward / Frost Ward",
+    "tree": "baseline",
+    "category": "ability",
+    "kinds": [
+      "adjusted"
+    ],
+    "summary": {
+      "es": "Desde el 11 de diciembre, los rangos 1 a 3 absorben un 30 % más y el rango 4, un 15 % más. El rango 5 no cambia.",
+      "en": "Since 11 December, ranks 1 to 3 absorb 30% more and rank 4 15% more. Rank 5 is unchanged."
+    },
+    "details": [],
+    "notes": [],
+    "status": "verified",
+    "sources": [
+      "blizzard-hotfixes-2026-12"
+    ],
+    "updated": "2026-12-17"
   },
   {
     "id": "mage-armor",
@@ -394,6 +477,14 @@
       {
         "es": "Misiles Arcanos puede activarlo, pero no gasta tu Lanzamiento libre mientras Tromba de misiles está activa: lo guardas para el siguiente hechizo.",
         "en": "Arcane Missiles can trigger it, but does not spend your Clearcasting while Missile Barrage is up: you keep it for the next spell."
+      },
+      {
+        "es": "Desde el 9 de noviembre, su probabilidad se reparte entre el lanzamiento y cada proyectil (antes daba un 10 % al lanzar y otro 10 % por proyectil). Los pulsos de Fogonazo en el suelo ya no gastan Lanzamiento libre.",
+        "en": "Since 9 November its chance is split across the cast and every bolt (it used to grant 10% on the cast and 10% per bolt). Flamestrike’s ticks on the ground no longer consume Clearcasting."
+      },
+      {
+        "es": "El 1 de diciembre, Blizzard corrigió que Ventisca siguiera tirando por Lanzamiento libre en rangos bajos y que tirara dos veces en el rango máximo.",
+        "en": "On 1 December Blizzard fixed Blizzard still rolling for Clearcasting at lower ranks and rolling twice at max rank."
       }
     ],
     "notes": [
@@ -410,14 +501,23 @@
           "es": "En el farmeo de área se activa bastante menos: Deflagración Arcana contra un grupo de 6 ya no son 6 oportunidades, sino una.",
           "en": "It triggers much less while AoE farming: Arcane Explosion on a pack of 6 is no longer 6 chances, just one."
         }
+      },
+      {
+        "status": "reported",
+        "text": {
+          "es": "ConquestCapped entiende que, desde el arreglo del 1 de diciembre, los rangos bajos de Ventisca no lo activan nunca. La nota de Blizzard solo dice que Ventisca «seguía tirando» en rangos bajos y que tiraba dos veces en el máximo.",
+          "en": "ConquestCapped reads the 1 December fix as lower ranks of Blizzard never triggering it. Blizzard’s note only says Blizzard «was still rolling» at lower ranks and rolled twice at max rank."
+        }
       }
     ],
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11",
+      "conquestcapped-mage-aoe-farming"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-17"
   },
   {
     "id": "arcane-resilience",
@@ -507,6 +607,10 @@
       {
         "es": "El efecto se acumula hasta 4 veces y dura 18 s desde que se aplica por primera vez, aunque lances otros hechizos.",
         "en": "The effect stacks up to 4 times and lasts 18 s from its first application, even while you cast other spells."
+      },
+      {
+        "es": "El 6 de noviembre corrigieron un fallo: su efecto no duraba de verdad 18 s.",
+        "en": "On 6 November a bug was fixed: its effect did not really last 18 s."
       }
     ],
     "notes": [
@@ -531,9 +635,10 @@
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
       "blizzard-dev-notes",
-      "wowhead-forever-talent-calc"
+      "wowhead-forever-talent-calc",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-11"
   },
   {
     "id": "arcane-shielding",
@@ -1017,6 +1122,10 @@
       {
         "es": "Ya no se gasta si lanzas Piroexplosión con Presencia mental activa.",
         "en": "It is no longer consumed if you cast Pyroblast with Presence of Mind active."
+      },
+      {
+        "es": "Desde el 1 de diciembre, una Piroexplosión lanzada justo después de otra ya no se beneficia de tus cargas activas de Calentamiento menos una.",
+        "en": "Since 1 December a Pyroblast cast right after another one no longer benefits from your active Heating Up stacks minus 1."
       }
     ],
     "notes": [
@@ -1032,9 +1141,10 @@
     "sources": [
       "blizzard-deep-dive-mage",
       "warcrafttavern-mage-deep-dive",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-11"
   },
   {
     "id": "blast-wave",
@@ -1208,6 +1318,10 @@
       {
         "es": "Según Blizzard, es un motivo para bajar hasta el final del árbol de Escarcha en JcE.",
         "en": "According to Blizzard, it gives you a reason to go all the way down the Frost tree for PvE."
+      },
+      {
+        "es": "Desde el 11 de diciembre, los rangos 1 y 2 absorben un 20 % más y el rango 3, un 10 % más; el rango 4 no cambia. Blizzard lo hace para el leveo, sin subir el poder a nivel 60.",
+        "en": "Since 11 December, ranks 1 and 2 absorb 20% more and rank 3 10% more; rank 4 is unchanged. Blizzard did it for leveling, without raising power at level 60."
       }
     ],
     "notes": [
@@ -1217,16 +1331,25 @@
           "es": "Que el escudo escale con tu daño de hechizos de Escarcha sale de los datos del cliente: las notas de Blizzard no lo dicen.",
           "en": "That the shield scales with your Frost spell damage comes from the client data: Blizzard’s notes do not say so."
         }
+      },
+      {
+        "status": "analysis",
+        "text": {
+          "es": "Poder gélido (Frigid Power), el hechizo de Mago de nivel 40 que da +15 % de daño de Escarcha, es según los datos del cliente el bufo de este talento. Desde el 1 de diciembre es Magia y se puede disipar.",
+          "en": "Frigid Power, the level 40 Mage spell that grants +15% Frost damage, is this talent’s buff according to the client data. Since 1 December it is Magic and can be dispelled."
+        }
       }
     ],
     "status": "verified",
     "sources": [
+      "blizzard-hotfixes-2026-12",
+      "blizzard-hotfixes-2026-11",
       "foreverchanges-hotfix-2026-10-30",
       "foreverchanges-hotfix-2026-10-20",
       "wowhead-forever-talent-calc",
       "blizzard-dev-notes"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-17"
   },
   {
     "id": "arctic-reach",
@@ -1476,6 +1599,10 @@
       {
         "es": "Se activa también con el enfriamiento de Armadura de Escarcha y Armadura de hielo, igual que Mordiescarcha.",
         "en": "It also triggers from the Chill of Frost Armor and Ice Armor, as does Frostbite."
+      },
+      {
+        "es": "Desde el 1 de diciembre, un hechizo de área ya no tira una vez por cada objetivo alcanzado: Ventisca tira una vez por oleada. Blizzard avisa de que seguirá siendo muy probable que se active durante todo el canal, pero así no se encadenan activaciones.",
+        "en": "Since 1 December an area spell no longer rolls once for every target struck: Blizzard rolls once per wave. Blizzard warns it is still very likely to trigger during the whole channel, but this stops the proc from being spammed."
       }
     ],
     "notes": [
@@ -1490,9 +1617,10 @@
     "status": "verified",
     "sources": [
       "blizzard-deep-dive-mage",
-      "blizzard-dev-notes"
+      "blizzard-dev-notes",
+      "blizzard-hotfixes-2026-11"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-11"
   },
   {
     "id": "winters-chill",
@@ -1514,6 +1642,10 @@
       {
         "es": "Sigue beneficiando solo al Mago que lo aplica.",
         "en": "It still only benefits the Mage who applies it."
+      },
+      {
+        "es": "Desde el 14 de diciembre, la probabilidad de que Descarga de Escarcha lo aplique depende de su tiempo de lanzamiento frente al del rango máximo: los rangos rápidos lo aplican menos. Según Blizzard, una Descarga de 1 s (con Descarga de Escarcha mejorada) tiene un 40 % y una de 1,5 s sin ese talento, un 50 %, así que tardas lo mismo en llegar a 5 cargas con cualquier rango.",
+        "en": "Since 14 December, Frostbolt’s chance to apply it depends on its cast time compared to the top rank’s: faster ranks apply it less often. According to Blizzard, a 1-second Frostbolt (with Improved Frostbolt) has a 40% chance and a 1.5-second one without that talent 50%, so reaching 5 stacks takes as long with any rank."
       }
     ],
     "notes": [
@@ -1523,16 +1655,24 @@
           "es": "Convierte Cono de frío en un remate: 5 Descargas de Escarcha y después Cono de frío. Está en la fila 6, así que no llega hasta unos 25 puntos en Escarcha.",
           "en": "It turns Cone of Cold into a finisher: 5 Frostbolts, then Cone of Cold. It sits in row 6, so it is out of reach until about 25 points in Frost."
         }
+      },
+      {
+        "status": "analysis",
+        "text": {
+          "es": "Bajar de rango la Descarga de Escarcha ya no carga Escalofrío del invierno más deprisa: solo ahorra maná.",
+          "en": "Downranking Frostbolt no longer stacks Winter’s Chill faster: it only saves mana."
+        }
       }
     ],
     "status": "verified",
     "sources": [
+      "blizzard-hotfixes-2026-12",
       "foreverchanges-hotfix-2026-10-30",
       "blizzard-deep-dive-mage",
       "blizzard-dev-notes",
       "wowhead-forever-talent-calc",
       "foreverchanges-hotfix-2026-10-20"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-12-17"
   }
 ]

@@ -1,6 +1,6 @@
 # Hoja de ruta del contenido
 
-> Creado: 2026-10-12 · Revisión: 2026-11-29 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
+> Creado: 2026-10-12 · Revisión: 2026-12-17 · Versión de juego: `forever-launch-2026-11` (lanzamiento el 4 de noviembre de 2026, cliente 1.60.1.70790)
 
 Lista viva de lo que falta, de lo que hay que quitar al lanzar y de lo que hay que vigilar con el tiempo, para que la guía esté siempre al día y dé a cada lector lo que busca:
 
@@ -62,7 +62,7 @@ Las reglas de siempre siguen vigentes: cada dato lleva su estado de verificació
 - [ ] Probar en el juego los usos del rango 1 de `leveling` (2026-10-30, de Mobalytics) y si la penalización de rango reduce la ralentización de Ventisca mejorada.
 - [ ] Mazmorras, bandas y PvP nuevos de Forever.
 - [x] Zonas y rutas de farmeo del 10 al 30: página Farmeo AoE (`aoe-farming`, 2026-10-15), con las dos rotaciones, Concentración Arcana y las arañas de Cima del Trueno. Del 30 al 60, las zonas son de Classic y están «Pendiente».
-- [ ] Farmeo AoE del 31 al 60: probar las zonas, comparar con las misiones (experiencia por hora) y ordenar las opciones de área (aviso pendiente en Combate y en `aoe-farming`).
+- [ ] Farmeo AoE del 31 al 60: probar las zonas, comparar con las misiones (experiencia por hora) y ordenar las opciones de área (aviso pendiente en Combate y en `aoe-farming`). El 2026-12-17 se resolvieron con la guía de Warcraft Tavern para Forever Mina Azur, Dominios de los Aplastacresta, Colina de las Brujas, Clarofluvial (Rog'mar y Farholde), Campo de Piedramácula y Aserradero Crestanorte; siguen pendientes Playa del Oeste, Arathi, Campo del Manantial, Playa Juncobruma, Colina de las Penas y Vega del Amparo.
 
 ### Sistemas
 
@@ -119,7 +119,7 @@ Las reglas de siempre siguen vigentes: cada dato lleva su estado de verificació
 - [x] Talentos: «nadie ha podido probarlas por encima del nivel 30» y el aviso pendiente de builds.
 - [x] Combate: aviso «Análisis sin probar… sin acceso a los niveles 31 a 60».
 - [x] Cambios: aviso «Información de beta».
-- [ ] Farmeo AoE: aviso «Información de beta», rotaciones y zonas sacadas de la beta (pasarlas a «Probado en juego» o corregirlas) y la tabla de zonas del 30 al 60 («Pendiente»).
+- [ ] Farmeo AoE: rotaciones y zonas sacadas de la beta (pasarlas a «Probado en juego» o corregirlas). El 2026-12-17 la página se separó en subir de nivel y oro, llegó al 60 y las rotaciones recogen los hotfixes; falta probarlas.
 - [x] Equipo: aviso pendiente que cita el nivel 60 de la beta.
 - [ ] Arcano, Fuego y Escarcha: secciones «Lo que falta por saber».
 - [ ] Pergaminos: los bloques de «Análisis» salen de los datos del cliente de la beta (5 s de lanzamiento, habilidad que pide cada pergamino, Pergamino de Comprensión, apilamiento). Comprobarlos en el juego y pasarlos a «Probado en juego», y revisar el nombre del hechizo en el cliente en español («Entender pergamino» en la beta, «Comprender pergamino» en el artículo de Blizzard).
@@ -218,20 +218,41 @@ No hace falta tocar el diseño ni las páginas: la tarjeta y los filtros salen d
 
 - [x] Equipo antes de las bandas por ranura (`prebis.json`, componente `PreBisTable`), abalorios según el enemigo, encantamientos y consumibles de banda (Equipo); recompensas de Xylem; reputación de campos de batalla y semanal en JcJ; bufos de mundo y tier de banda en Al llegar a 60; Revelación en Farmeo AoE.
 - [ ] **Build JcJ de ráfaga Arcano y Fuego** («Piro + Presencia mental»): Wowhead la propone como la de JcJ de Arcano y de Fuego; hoy solo hay builds de Escarcha. Decidir si se añade (familias C y D de `docs/pvp-research.md`).
-- [ ] **Conjunto de banda del Mago** (datos minados de Wowhead, provisionales): 2 piezas +1 % de golpe, 3 Contrahechizo −5 s, 4 +21 contra elementales, 5 mejora Descarga de Pirofrío. Añadirlo cuando abran las bandas, si se confirma.
-- [ ] Revelación: Blizzard no ha anunciado el cambio del 24 de noviembre; confirmarlo en el juego.
+- [x] **Conjunto de banda del Mago**: añadido el 2026-12-17 con sus bonificaciones actuales; la de 5 piezas ya no mejora Descarga de Pirofrío (ver «Puesta al día del 2026-12-17»).
+- [x] Revelación: Blizzard lo confirmó en el hotfix del 25 de noviembre (resuelto el 2026-12-17).
 
 #### Revisión del 2026-12-07
 
 - [x] Página «Preparación para banda» (`raid-prep`, en Guías): las tres builds de banda más etiquetadas para PvE en Talents Forever (Arcano y Fuego 32/16/3, Arcano profundo 38/10/3 y Fuego profundo 16/32/3, alineada con Wowhead), el conjunto de Arcano y de Fuego con su versión económica (`raid-bis.json`), T0.5, abalorios por banda, encantamientos y consumibles. Los de banda salen de Equipo y quedan aquí.
 - [ ] Al abrir las bandas (9 de diciembre): comparar las tres builds con los primeros registros, añadir el botín de Mago de cada banda, comprobar qué consumibles se acumulan y cómo se consiguen los frascos de Hyjal Summit.
 
+#### Revisión del 2026-12-11
+
+- [x] Hotfixes oficiales del 6 de noviembre al 10 de diciembre: Concentración Arcana, Explosión Arcana, Descarga de Pirofrío, Calentamiento, Dedos de Escarcha, Nova de Escarcha (ficha nueva) y Toque de la tumba, en `changes.json` y `races.json`. Estudiar sustituye a Investigar en Pergaminos y Profesiones.
+- [x] **Poder gélido** (Frigid Power) pasa a Magia y se puede disipar (hotfix del 1 de diciembre, en JcJ). Resuelto el 2026-12-17: en los datos del cliente es el hechizo de Mago de nivel 40 que da +15 % de daño de Escarcha, el bufo de Barrera de hielo. Nota en `change:ice-barrier` y en JcJ (como análisis).
+- [ ] **Bebidas +25 % de maná** (1 de diciembre) y **15 de salud por punto de Aguante**: comprobar en el juego si el agua conjurada por el Mago cuenta como bebida y cómo cambia el descanso al subir (Agua del Mago, Primeros pasos y Al llegar a 60).
+- [x] **Conjunto de banda del Mago**: resuelto el 2026-12-17. Manaflare Regalia (6 piezas) en Preparación para banda con las bonificaciones de la base de datos de Wowhead: 2 +1 % de golpe, 3 Contrahechizo −5 s, 4 +14 al daño de hechizos (desde el 10 de diciembre, según ForeverChanges) y +21 contra elementales, 5 Poder Arcano −60 s, Combustión hasta 4 críticos y +5 % de Dedos de Escarcha. `raid-bis.json` no lo incluye: no hay datos de qué jefe suelta cada pieza.
+- [ ] **Ventisca y Concentración Arcana**: tras el arreglo del 1 de diciembre, comprobar si Ventisca de rango bajo sigue activando Lanzamiento libre. ConquestCapped dice que no lo activa nunca; la ficha lo recoge como nota de la comunidad.
+
+#### Puesta al día del 2026-12-17
+
+- [x] Hotfixes oficiales del 11 al 16 de diciembre: escudos de rango bajo (fichas nuevas `mana-shield` y `fire-frost-ward`, nota en `ice-barrier`), Escalofrío del invierno según el tiempo de lanzamiento, consumibles más baratos y elixires de 1 hora, bandas más fáciles y mejor botín, Onyxia incluida, reales en El Bancal del Creador. Datos `raid-unlock`, `hardcore` y `dungeon-entries`.
+- [x] Revelación (24 de noviembre): Blizzard lo confirmó en el hotfix del 25 de noviembre; pasa a «Oficial» en Farmeo AoE.
+- [x] Farmeo AoE separado en subir de nivel y oro, con AoeKit hasta el 60, filtro de experiencia u oro en SpotFinder, el tirón de mazmorra en AoeArena, las hienas de La Masacre Norte y la Vega de Cristal, los tirones de cornisa que no recomiendo y el límite de entradas.
+- [x] Página nueva «Oro con el Mago» (`gold`, `/es/oro/`, `/en/gold/`) con calculadora de horas (`src/lib/gold.ts`).
+- [x] Textos de hechizos y talentos regenerados (`npm run spells:text`, `npm run talents:text`) con el cliente del 14 de diciembre.
+- [x] MageProcs 2.0.0 (publicada en CurseForge el 4 de diciembre) en Addons.
+- [ ] **Límite de entradas**: Blizzard escribió «5 veces por hora en cada mazmorra» (20 nov); ConquestCapped dice desde el 16 de diciembre que son 5 en total. Comprobarlo en el juego.
+- [ ] **Leer línea Ley** (Cielonato): los datos del cliente dicen 0,5 s de lanzamiento y `races.json` dice 2 s. Comprobarlo antes de corregir la racial.
+- [ ] **Hardcore** (4 de febrero de 2027): decidir si se hace una guía del Mago para Hardcore (propuesta en el PR del 17 de diciembre).
+- [ ] **Capturas nuevas de MageProcs 2.0** para Addons y CurseForge.
+
 #### Pendiente de probar en el juego
 
 - [ ] **Armadura de hielo y procs**: solo BlazingBoost dice que su enfriamiento sobre quien te golpea activa Mordiescarcha y Dedos de Escarcha. Las builds lo citan como suyo; confirmarlo o quitarlo.
 - [ ] **Escarcha AoE de leveo**: ritmo real del 22 al 40 sin Mordiescarcha ni Barrera de hielo (llega al 41), y si Precisión primero compensa frente a Descarga de Escarcha mejorada.
 - [ ] **Arcano y Fuego de mazmorras**: maná en jefes largos con Explosión Arcana cargada y si Ignición 2/5 merece más que Alma ardiente.
-- [ ] **Fuego profundo (banda)**: teórica hasta el 9 de diciembre. Tope de golpe contra jefes, valor de Combustión frente al tercer punto de Precisión y si Chamuscar mejorado de cada Mago se apila por separado como dice su texto. Si el daño de hechizos de Explosión Arcana (12 % del Intelecto durante 18 s) cuenta también para tus hechizos de Fuego, como sugiere su texto; si no, ese punto vuelve a Absorción mágica.
+- [ ] **Fuego profundo (banda)**: las bandas abrieron el 9 de diciembre; falta compararla con registros. Tope de golpe contra jefes, valor de Combustión frente al tercer punto de Precisión y si Chamuscar mejorado de cada Mago se apila por separado como dice su texto. Si el daño de hechizos de Explosión Arcana (12 % del Intelecto durante 18 s) cuenta también para tus hechizos de Fuego, como sugiere su texto; si no, ese punto vuelve a Absorción mágica.
 - [ ] **Escarcha con Contrahechizo**: si compensa la variante con Precisión contra jugadores de nivel 60 (prueba 8 de `docs/pvp-research.md`).
 - [ ] **Escarcha profunda de mundo**: maná al pelear mientras farmeas y si Incineración 5/5 en Lanza de hielo rinde más que Contrahechizo mejorado.
 - [ ] **Equipo de nivel 60 de mazmorra y banda**: aún sin datos fiables; las builds lo dicen en «Equipo».
@@ -287,7 +308,7 @@ Publicada el 2026-10-13 con las raciales de la beta. Hay que revisarla con cada 
 - [ ] **Armadura de hielo y procs**: solo BlazingBoost dice que su enfriamiento sobre quien te golpea activa Mordiescarcha y Dedos de Escarcha. Las builds lo citan como suyo; confirmarlo o quitarlo.
 - [ ] **Escarcha AoE de leveo**: ritmo real del 22 al 40 sin Mordiescarcha ni Barrera de hielo (llega al 41), y si Precisión primero compensa frente a Descarga de Escarcha mejorada.
 - [ ] **Arcano y Fuego de mazmorras**: maná en jefes largos con Explosión Arcana cargada y si Ignición 2/5 merece más que Alma ardiente.
-- [ ] **Fuego profundo (banda)**: teórica hasta el 9 de diciembre. Tope de golpe contra jefes, valor de Combustión frente al tercer punto de Precisión y si Chamuscar mejorado de cada Mago se apila por separado como dice su texto. Si el daño de hechizos de Explosión Arcana (12 % del Intelecto durante 18 s) cuenta también para tus hechizos de Fuego, como sugiere su texto; si no, ese punto vuelve a Absorción mágica.
+- [ ] **Fuego profundo (banda)**: las bandas abrieron el 9 de diciembre; falta compararla con registros. Tope de golpe contra jefes, valor de Combustión frente al tercer punto de Precisión y si Chamuscar mejorado de cada Mago se apila por separado como dice su texto. Si el daño de hechizos de Explosión Arcana (12 % del Intelecto durante 18 s) cuenta también para tus hechizos de Fuego, como sugiere su texto; si no, ese punto vuelve a Absorción mágica.
 - [ ] **Escarcha con Contrahechizo**: si compensa la variante con Precisión contra jugadores de nivel 60 (prueba 8 de `docs/pvp-research.md`).
 - [ ] **Escarcha profunda de mundo**: maná al pelear mientras farmeas y si Incineración 5/5 en Lanza de hielo rinde más que Contrahechizo mejorado.
 - [ ] **Equipo de nivel 60 de mazmorra y banda**: aún sin datos fiables; las builds lo dicen en «Equipo».

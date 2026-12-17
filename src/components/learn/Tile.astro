@@ -16,15 +16,17 @@ interface Props {
   to?: PageId;
   hash?: string;
   school?: 'arcane' | 'fire' | 'frost';
+  /** On the AoE farming page: the link also switches the spot finder to leveling or gold. */
+  goal?: 'xp' | 'gold';
 }
 
-const { title, spell, icon, num, to, hash, school } = Astro.props;
+const { title, spell, icon, num, to, hash, school, goal } = Astro.props;
 const locale = getLocale(Astro);
 const url = to ? `${href(to, locale)}${hash ? `#${hash}` : ''}` : undefined;
 ---
 
 <div class:list={['tile', school && ['tile--school', `school-${school}`]]}>
   {num !== undefined ? <span class="tile__num" aria-hidden="true">{num}</span> : <GameIcon spell={spell} icon={icon} size={44} plain={Boolean(to)} />}
-  <p class="tile__title">{url ? <a class="tile__link" href={url}>{title}</a> : title}</p>
+  <p class="tile__title">{url ? <a class="tile__link" href={url} data-spot-goal={goal}>{title}</a> : title}</p>
   <div class="tile__body"><slot /></div>
 </div>

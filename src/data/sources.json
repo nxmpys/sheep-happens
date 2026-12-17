@@ -769,15 +769,15 @@
   },
   {
     "id": "blizzard-hotfixes-2026-11",
-    "title": "WoW: Forever Hotfixes (November 2026)",
+    "title": "WoW: Forever Hotfixes (November–December 2026)",
     "publisher": "Blizzard Entertainment",
     "url": "https://us.forums.blizzard.com/en/wow/t/2403040",
     "kind": "official",
     "published": "2026-11-06",
-    "accessed": "2026-11-29",
+    "accessed": "2026-12-17",
     "notes": {
-      "es": "Hotfixes del 5 al 25 de noviembre. Para el nivel 60: más oro en las misiones desde el nivel 48 (sin oro por experiencia al 60), 5 entradas por hora en cada mazmorra, el cambio de Sortija de la Luz bendita por Anillo de canalizador en Pix Xizzix y el descuento de Honorable en la Equitación de oficial. El 5 corrige que algunos múrlocs del Marjal Revolcafango reaparecieran demasiado rápido. El 23, los bufos de mundo dejan de perderse al cambiar de zona (sí al entrar en una banda).",
-      "en": "Hotfixes from 5 to 25 November. For level 60: more quest gold from level 48 (no gold for experience at 60), 5 entries per hour into each dungeon, the Blessed Band of Light to Channeler’s Ring exchange at Pix Xizzix, and the Honored discount on Journeyman Riding. On the 5th, some Dustwallow Marsh murlocs no longer respawn too quickly. On the 23rd, world buffs no longer fall off when you change zones (they still do when you enter a raid)."
+      "es": "Hotfixes del 5 al 25 de noviembre. Para el nivel 60: más oro en las misiones desde el nivel 48 (sin oro por experiencia al 60), 5 entradas por hora en cada mazmorra (20 nov), el cambio de Sortija de la Luz bendita por Anillo de canalizador en Pix Xizzix y el descuento de Honorable en la Equitación de oficial. El 5 corrige que algunos múrlocs del Marjal Revolcafango reaparecieran demasiado rápido. El 23, los bufos de mundo dejan de perderse al cambiar de zona (sí al entrar en una banda). Mago: 6 nov, el hechizo Investigar no existe (solo Estudiar) y Explosión Arcana dura 18 s; 9 nov, Concentración Arcana reparte su probabilidad entre el lanzamiento y cada proyectil; 13 nov, el daño de Ventisca y de los efectos automáticos rompe la Nova de Escarcha; 25 nov, Revelación tira una vez por oleada y deja de afectar a toda la canalización; 1 dic, arreglos de Descarga de Pirofrío, Piroexplosión, Lanzamiento libre y Dedos de Escarcha con Ventisca, Poder gélido pasa a Magia y Toque de la tumba no se activa contra controles que se rompen; 8 dic, Toque de la tumba hace un 4 % de daño (era 5 %). El 1 dic, +15 de salud por punto de Aguante y +25 % de maná de las bebidas.",
+      "en": "Hotfixes from 5 to 25 November. For level 60: more quest gold from level 48 (no gold for experience at 60), 5 entries per hour into each dungeon (20 Nov), the Blessed Band of Light to Channeler’s Ring exchange at Pix Xizzix, and the Honored discount on Journeyman Riding. On the 5th, some Dustwallow Marsh murlocs no longer respawn too quickly. On the 23rd, world buffs no longer fall off when you change zones (they still do when you enter a raid). Mage: on 6 Nov the Research spell does not exist (only Study) and Arcane Blast lasts 18 s; 9 Nov, Arcane Concentration splits its chance across the cast and every bolt; 13 Nov, damage from Blizzard and procs breaks Frost Nova; 25 Nov, Revelation rolls once per wave and no longer affects the whole channel; 1 Dec, fixes for Frostfire Bolt, Pyroblast, Clearcasting and Fingers of Frost with Blizzard, Frigid Power becomes Magic and Touch of the Grave does not trigger on breakable crowd control; 8 Dec, Touch of the Grave deals 4% damage (was 5%). On 1 Dec, 15 health per Stamina point and +25% mana from drinks."
     }
   },
   {
@@ -1253,10 +1253,164 @@
     "publisher": "Blizzard forums (players)",
     "url": "https://us.forums.blizzard.com/en/wow/t/2428157",
     "kind": "community",
-    "accessed": "2026-11-29",
+    "accessed": "2026-12-17",
     "notes": {
-      "es": "Jugadores cuentan que desde el 24 de noviembre Revelación solo potencia un pulso de los hechizos canalizados, como Ventisca, en vez de toda la canalización. Blizzard no lo ha anunciado.",
-      "en": "Players report that since 24 November Revelation only empowers one tick of channeled spells such as Blizzard, instead of the whole channel. Blizzard has not announced it."
+      "es": "Jugadores contaron que desde el 24 de noviembre Revelación solo potenciaba un pulso de los hechizos canalizados, como Ventisca. Blizzard lo confirmó en el hotfix del 25 de noviembre (ver blizzard-hotfixes-2026-11).",
+      "en": "Players reported that since 24 November Revelation only empowered one tick of channeled spells such as Blizzard. Blizzard confirmed it in the 25 November hotfix (see blizzard-hotfixes-2026-11)."
+    }
+  },
+  {
+    "id": "blizzard-hotfixes-2026-12",
+    "title": "WoW: Forever Hotfixes (December 2026)",
+    "publisher": "Blizzard Entertainment",
+    "url": "https://us.forums.blizzard.com/en/wow/t/2403040",
+    "kind": "official",
+    "published": "2026-12-01",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Hotfixes del 1 al 16 de diciembre. Mago: 11 dic, los rangos bajos de Barrera de hielo, Escudo de maná y las custodias absorben más; 14 dic, Escalofrío del invierno depende del tiempo de lanzamiento de Descarga de Escarcha. También: 1 dic, enemigos del mundo +20 % de daño y de mazmorras de nivel 50+ +10 %; 11 dic, elixires de estadísticas de 1 h y consumibles de banda más baratos; 14 dic, mejor botín en las tres bandas; 15 y 16 dic, bandas más fáciles, Shaper’s Terrace da reales y Beren’s Peril reaparece más despacio.",
+      "en": "Hotfixes from 1 to 16 December. Mage: 11 Dec, the lower ranks of Ice Barrier, Mana Shield and the wards absorb more; 14 Dec, Winter’s Chill depends on Frostbolt’s cast time. Also: 1 Dec, world enemies +20% damage and level 50+ dungeons +10%; 11 Dec, 1-hour stat elixirs and cheaper raid consumables; 14 Dec, better loot in all three raids; 15 and 16 Dec, easier raids, Shaper’s Terrace drops Reals and Beren’s Peril respawns more slowly."
+    }
+  },
+  {
+    "id": "blizzard-raid-adjustments-2026-12-16",
+    "title": "WoW: Forever Additional Raid Adjustments - December 16",
+    "publisher": "Blizzard Entertainment",
+    "url": "https://us.forums.blizzard.com/en/wow/t/2452302",
+    "kind": "official",
+    "published": "2026-12-16",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Blizzard admite que las bandas eran demasiado difíciles y caras en consumibles, y anuncia más vida y daño recortados en casi todos los encuentros de Barrow Deeps y Hyjal Summit (no en Umbrinoth).",
+      "en": "Blizzard admits the raids were too hard and too costly in consumables, and announces further health and damage cuts to almost every Barrow Deeps and Hyjal Summit encounter (not Umbrinoth)."
+    }
+  },
+  {
+    "id": "blizzard-hardcore-announcement",
+    "title": "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
+    "publisher": "Blizzard Entertainment",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24319210",
+    "kind": "official",
+    "published": "2026-12-16",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "El reino Hardcore abre el 4 de febrero a las 15:00 PST: muerte permanente, modo Self-Found, mazmorras con bloqueo de 24 h por debajo del 60 y 12 puntos de Legado propios. Ya está en el PTR 1.60.2.",
+      "en": "The Hardcore ruleset opens on 4 February at 3:00 PM PST: permanent death, Self-Found mode, 24-hour dungeon lockouts below 60 and 12 Legacy points of its own. It is already on the 1.60.2 PTR."
+    }
+  },
+  {
+    "id": "foreverchanges-hotfix-2026-12-10",
+    "title": "ForeverChanges — Hotfix, December 10, 2026",
+    "publisher": "ForeverChanges",
+    "url": "https://foreverchanges.pro/patch-notes",
+    "kind": "community",
+    "published": "2026-12-10",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Datos del juego: el bonus de 4 piezas de los conjuntos de tela de banda, Manaflare Regalia incluida, suma +14 al daño de hechizos. Blizzard no lo menciona en sus notas.",
+      "en": "Game data: the 4-piece bonus of the cloth raid sets, Manaflare Regalia included, adds +14 spell damage. Blizzard’s notes do not mention it."
+    }
+  },
+  {
+    "id": "wowhead-forever-manaflare",
+    "title": "Manaflare Regalia — WoW Forever item set",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/item-set=2098/manaflare-regalia",
+    "kind": "tool",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Conjunto de banda del Mago (6 piezas, nivel de objeto 70-72 tras el 14 de diciembre) y sus bonificaciones en los datos del cliente.",
+      "en": "The Mage raid set (6 pieces, item level 70-72 after 14 December) and its bonuses in the client data."
+    }
+  },
+  {
+    "id": "conquestcapped-mage-aoe-farming",
+    "title": "WoW Forever Mage AoE Farming Guide",
+    "publisher": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/wow-forever/mage-aoe-farming/",
+    "kind": "community",
+    "published": "2026-11-26",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Actualizada el 16 de diciembre. Cuatro farmeos a nivel 60 con su tirón (hienas de La Masacre Norte, Templo Sumergido, Krol’dok y el Valle de Cristal) y oro por hora estimado con su subasta de finales de noviembre. La web también vende oro.",
+      "en": "Updated 16 December. Four level 60 farms with their pull (Dire Maul North hyenas, Sunken Temple, Krol’dok and the Crystal Vale) and gold per hour estimated from its late November auction scan. The site also sells gold."
+    }
+  },
+  {
+    "id": "conquestcapped-solo-dungeon-farming",
+    "title": "WoW Forever Solo Dungeon Farming",
+    "publisher": "ConquestCapped",
+    "url": "https://conquestcapped.com/guides/wow-forever/solo-dungeon-farming/",
+    "kind": "community",
+    "published": "2026-11-26",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Actualizada el 7 de diciembre. Farmeos en solitario por clase, cómo reiniciar una mazmorra solo y qué vender. Dice «5 entradas por mazmorra»; su guía de área del Mago dice «5 en total».",
+      "en": "Updated 7 December. Solo farms by class, how to reset a dungeon alone and what to sell. It says «5 entries per dungeon»; its Mage AoE guide says «5 in total»."
+    }
+  },
+  {
+    "id": "warcrafttavern-forever-mage-aoe",
+    "title": "An In-Depth Mage AoE Guide - WoW Forever",
+    "publisher": "Warcraft Tavern",
+    "url": "https://www.warcrafttavern.com/forever/guides/mage-aoe/",
+    "kind": "community",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Zonas de área con coordenadas, incluidas las de Riverglades (nueva en Forever), y rotaciones por rama. Sin fecha.",
+      "en": "AoE spots with coordinates, including Riverglades (new in Forever), and rotations by tree. Undated."
+    }
+  },
+  {
+    "id": "blizzard-forums-sunken-temple-farm",
+    "title": "Solo Mage Sunken Temple Farm 100g+ Per Hour",
+    "publisher": "World of Warcraft Forums",
+    "url": "https://us.forums.blizzard.com/en/wow/t/2422599",
+    "kind": "community",
+    "published": "2026-11-19",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Jugadores discuten si el tirón del Templo Sumergido sobre la cornisa es un abuso de rutas. Unos hablan de más de 100 de oro por hora; otros, de 40 a 50 sin Desollar y 70 con él. Blizzard no ha respondido.",
+      "en": "Players argue whether the Sunken Temple ledge pull is pathing abuse. Some claim over 100 gold an hour; others 40 to 50 without Skinning and 70 with it. Blizzard has not replied."
+    }
+  },
+  {
+    "id": "blizzard-forums-kroldok-farm",
+    "title": "Krol’dok Stronghold bridge (mage aoe farm)",
+    "publisher": "World of Warcraft Forums",
+    "url": "https://us.forums.blizzard.com/en/wow/t/2423774",
+    "kind": "community",
+    "published": "2026-11-20",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Un jugador denuncia el tirón de Krol’dok como abuso de rutas rotas. Blizzard no ha respondido.",
+      "en": "A player reports the Krol’dok pull as abuse of broken pathing. Blizzard has not replied."
+    }
+  },
+  {
+    "id": "wowhead-weekly-gold-quest-2026-12-15",
+    "title": "Weekly Gold Quest Returns to Blackmaw Hold, Sunken Temple and Shaper’s Terrace",
+    "publisher": "Wowhead",
+    "url": "https://www.wowhead.com/forever/news/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in-384237",
+    "kind": "press",
+    "published": "2026-12-15",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "La semanal de Pix pasa por Blackmaw Hold, el Templo Sumergido y Shaper’s Terrace; la semana anterior fue Cumbre de Roca Negra. Su registro de botín da un 50 % de probabilidad de 10 de oro en la bolsa.",
+      "en": "Pix’s weekly goes to Blackmaw Hold, Sunken Temple and Shaper’s Terrace; the week before it was Blackrock Spire. Its loot tracker shows about a 50% chance of 10 gold in the satchel."
+    }
+  },
+  {
+    "id": "foreverchanges-hotfix-2026-12-15",
+    "title": "ForeverChanges — Hotfix, December 15, 2026, update 4",
+    "publisher": "ForeverChanges",
+    "url": "https://foreverchanges.pro/patch-notes",
+    "kind": "community",
+    "published": "2026-12-15",
+    "accessed": "2026-12-17",
+    "notes": {
+      "es": "Datos del juego: el equipo JcJ épico sube a nivel de objeto 68 (pecho y piernas, 70) y las armas del rango 14 a 68 con más Aguante, como anunció Blizzard.",
+      "en": "Game data: epic PvP armor rises to item level 68 (chests and legs 70) and Rank 14 weapons to 68 with more Stamina, as Blizzard announced."
     }
   }
 ]

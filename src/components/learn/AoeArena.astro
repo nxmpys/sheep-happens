@@ -1,7 +1,8 @@
 ---
 /**
- * The two AoE rotations, step by step, on a top-down sketch of the fight: where
- * the Mage stands, where the pack is, what is frozen and where each spell lands.
+ * The AoE rotations (short, with Blizzard and the level 60 dungeon pull), step by
+ * step, on a top-down sketch of the fight: where the Mage stands, where the pack
+ * is, what is frozen and where each spell lands.
  * Each step is a button; Play walks through them. Without JavaScript the sketch
  * stays hidden and the steps read as two lists.
  */
@@ -23,7 +24,11 @@ interface Frame {
   spread: number;
   frozen?: boolean;
   shield?: boolean;
-  fx?: ('nova' | 'flame' | 'cone' | 'blizzard' | 'explosion')[];
+  /** The Mage inside Ice Block. */
+  block?: boolean;
+  /** Draw the corner the dungeon pull stacks the pack in. */
+  wall?: boolean;
+  fx?: ('nova' | 'flame' | 'cone' | 'blizzard' | 'explosion' | 'storm')[];
   hp: number;
 }
 interface Step {
@@ -38,6 +43,7 @@ interface Rotation {
   title: string;
   sub: string;
   school: 'frost' | 'baseline';
+  status: 'reported' | 'analysis';
   steps: Step[];
 }
 
@@ -48,12 +54,13 @@ const rotations: Rotation[] = [
     title: es ? 'Rotación corta' : 'Short rotation',
     sub: es ? 'Grupos de 3 a 7 · desde el nivel 14 · cualquier rama' : 'Packs of 3 to 7 · from level 14 · any tree',
     school: 'baseline',
+    status: 'reported',
     steps: [
       {
         spell: 'Mana Shield',
         text: es
-          ? `Antes de atraer: ${name('Mana Shield')}, o Barrera de hielo si la tienes. Vas a recibir golpes.`
-          : 'Before you pull: Mana Shield, or Ice Barrier if you have it. You are going to take hits.',
+          ? `Antes de atraer: ${name('Mana Shield')}, o ${name('Ice Barrier')} si la tienes. Vas a recibir golpes; desde el 11 de diciembre sus rangos bajos absorben más.`
+          : 'Before you pull: Mana Shield, or Ice Barrier if you have it. You are going to take hits; since 11 December their low ranks absorb more.',
         frame: { mage: [270, 140], pack: [560, 140], spread: 46, shield: true, hp: 100 },
       },
       {
@@ -91,6 +98,7 @@ const rotations: Rotation[] = [
     title: es ? 'Con Ventisca' : 'With Blizzard',
     sub: es ? 'Desde el nivel 22 · Ventisca mejorada 3/3 · una Ventisca por grupo' : 'From level 22 · Improved Blizzard 3/3 · one Blizzard per pull',
     school: 'frost',
+    status: 'reported',
     steps: [
       {
         spell: 'Arcane Explosion',
@@ -105,8 +113,8 @@ const rotations: Rotation[] = [
       {
         spell: 'Blizzard',
         text: es
-          ? 'En el último segundo de la Nova, donde tendrán que cruzarla para llegar a ti. Solo si puedes canalizarla entera.'
-          : 'In the last second of the Nova, where they have to walk through it to reach you. Only if you can channel it fully.',
+          ? 'En el último segundo de la Nova, donde tendrán que cruzarla para llegar a ti: su daño rompe la congelación, así que antes los soltarías. Solo si puedes canalizarla entera.'
+          : 'In the last second of the Nova, where they have to walk through it to reach you: its damage breaks the freeze, so any earlier would set them loose. Only if you can channel it fully.',
         frame: { mage: [70, 140], pack: [240, 140], spread: 28, fx: ['blizzard'], hp: 55 },
       },
       {
@@ -123,6 +131,65 @@ const rotations: Rotation[] = [
         spell: 'Arcane Explosion',
         text: es ? 'Cono de frío y dos Deflagraciones Arcanas para rematar. Después bebes.' : 'Cone of Cold and two Arcane Explosions to finish. Then you drink.',
         frame: { mage: [70, 140], pack: [100, 140], spread: 24, fx: ['explosion'], hp: 0 },
+      },
+    ],
+  },
+  {
+    id: 'dungeon',
+    title: es ? 'Tirón de mazmorra' : 'Dungeon pull',
+    sub: es ? 'Nivel 60 · Bloqueo de hielo y Mordedura helada · un tirón grande' : 'Level 60 · Ice Block and Cold Snap · one big pull',
+    school: 'frost',
+    status: 'reported',
+    steps: [
+      {
+        spell: 'Ice Barrier',
+        text: es
+          ? `${name('Ice Barrier')} y ${name('Mana Shield')} antes de empezar. Gema de maná hecha y bebida llena.`
+          : 'Ice Barrier and Mana Shield before you start. Mana gem made and mana full.',
+        frame: { mage: [470, 140], pack: [590, 140], spread: 46, shield: true, wall: true, hp: 100 },
+      },
+      {
+        icon: 'ability_mount_ridinghorse',
+        name: es ? 'Atrae' : 'Pull',
+        text: es
+          ? 'Atrae la patrulla cuando pase cerca de los demás grupos, para que se sumen todos a la vez.'
+          : 'Pull the patrol as it walks past the other packs, so they all join at once.',
+        frame: { mage: [380, 140], pack: [520, 140], spread: 50, shield: true, wall: true, hp: 100 },
+      },
+      {
+        spell: 'Blizzard',
+        text: es
+          ? 'Ventisca de rango 1 sobre los de delante, uno o dos pulsos: se frenan y los de atrás los alcanzan. Sigue andando.'
+          : 'Rank 1 Blizzard on the front ones, one or two ticks: they slow down and the back ones catch up. Keep walking.',
+        frame: { mage: [250, 140], pack: [390, 140], spread: 34, shield: true, wall: true, fx: ['storm'], hp: 97 },
+      },
+      {
+        spell: 'Ice Block',
+        text: es
+          ? 'Bloqueo de hielo en la esquina, mirando hacia la salida, y espera dentro a que te rodeen todos.'
+          : 'Ice Block in the corner, facing the way out, and wait inside until all of them are on you.',
+        frame: { mage: [90, 140], pack: [110, 140], spread: 22, block: true, wall: true, hp: 97 },
+      },
+      {
+        spell: 'Blink',
+        text: es
+          ? 'Cancela el Bloqueo y Traslación con la misma tecla: el grupo queda apiñado detrás de ti.'
+          : 'Cancel Ice Block and Blink with the same key: the pack is left stacked behind you.',
+        frame: { mage: [300, 140], pack: [120, 140], spread: 18, wall: true, hp: 97 },
+      },
+      {
+        spell: 'Blizzard',
+        text: es
+          ? 'Ventisca de rango máximo dos o tres veces sobre la esquina. Cada Lanzamiento libre, en otra Ventisca de rango máximo.'
+          : 'Top-rank Blizzard two or three times on the corner. Every Clearcasting goes on another top-rank Blizzard.',
+        frame: { mage: [330, 140], pack: [170, 140], spread: 18, wall: true, fx: ['storm'], hp: 45 },
+      },
+      {
+        spell: 'Cone of Cold',
+        text: es
+          ? 'Cono de frío, Mordedura helada y otro Cono para rematar. Si se te tuerce, Mordedura helada te da un segundo Bloqueo.'
+          : 'Cone of Cold, Cold Snap and another Cone to finish. If it goes wrong, Cold Snap gives you a second Ice Block.',
+        frame: { mage: [320, 140], pack: [250, 140], spread: 20, wall: true, fx: ['cone'], hp: 0 },
       },
     ],
   },
@@ -156,7 +223,9 @@ const copy = es
       <defs>
         <clipPath id="arena-mage"><rect x="-22" y="-22" width="44" height="44" rx="6"></rect></clipPath>
       </defs>
+      <path class="arena__wall" data-wall d="M18 22 H72 V258 H18 Z"></path>
       <g class="fx" data-fx="blizzard"><circle cx="170" cy="140" r="78"></circle></g>
+      <g class="fx" data-fx="storm"><circle data-at-pack r="70"></circle></g>
       <g class="fx" data-fx="flame"><circle data-at-pack r="78"></circle></g>
       <g class="fx" data-fx="nova"><circle data-at-origin r="96"></circle></g>
       <g class="fx" data-fx="explosion"><circle data-at-mage r="92"></circle></g>
@@ -172,6 +241,7 @@ const copy = es
       }
       <g class="mage" data-mage>
         <circle class="mage__shield" r="34"></circle>
+        <rect class="mage__block" x="-30" y="-30" width="60" height="60" rx="8"></rect>
         <image href={iconPath('classicon_mage')} x="-22" y="-22" width="44" height="44" clip-path="url(#arena-mage)"></image>
       </g>
     </svg>
@@ -190,7 +260,7 @@ const copy = es
       <section class={`rotation school-${rotation.school}`} data-rotation={rotation.id} data-frames={JSON.stringify(rotation.steps.map((s) => s.frame))}>
         <header class="rotation__head">
           <p class="rotation__title">{rotation.title}</p>
-          <StatusBadge status="reported" />
+          <StatusBadge status={rotation.status} />
         </header>
         <ol class="rotation__steps">
           {rotation.steps.map((step, index) => (
@@ -218,6 +288,8 @@ const copy = es
     spread: number;
     frozen?: boolean;
     shield?: boolean;
+    block?: boolean;
+    wall?: boolean;
     fx?: string[];
     hp: number;
   }
@@ -236,6 +308,7 @@ const copy = es
       const toggle = this.querySelector<HTMLButtonElement>('[data-toggle]')!;
       const toggleLabel = this.querySelector<HTMLElement>('[data-toggle-label]')!;
       const fxs = [...this.querySelectorAll<SVGGElement>('[data-fx]')];
+      const wall = this.querySelector<SVGPathElement>('[data-wall]')!;
       let section = sections[0]!;
       let frames: Frame[] = [];
       let current = 0;
@@ -247,6 +320,8 @@ const copy = es
         const frame = frames[index]!;
         place(mage, frame.mage[0], frame.mage[1]);
         mage.classList.toggle('has-shield', Boolean(frame.shield));
+        mage.classList.toggle('has-block', Boolean(frame.block));
+        wall.classList.toggle('is-on', Boolean(frame.wall));
         for (const enemy of enemies) {
           const x = frame.pack[0] + Number(enemy.dataset.dx) * frame.spread;
           const y = frame.pack[1] + Number(enemy.dataset.dy) * frame.spread;
@@ -390,6 +465,26 @@ const copy = es
   .mage.has-shield .mage__shield {
     opacity: 1;
   }
+  .mage__block {
+    fill: color-mix(in srgb, var(--frost) 45%, transparent);
+    stroke: #fff;
+    stroke-width: 2;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .mage.has-block .mage__block {
+    opacity: 1;
+  }
+  .arena__wall {
+    fill: color-mix(in srgb, var(--text-muted) 35%, transparent);
+    stroke: var(--text-muted);
+    stroke-width: 2;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .arena__wall.is-on {
+    opacity: 1;
+  }
   .enemy circle:first-child {
     fill: var(--nerf);
     stroke: color-mix(in srgb, var(--nerf) 60%, #000);
@@ -420,6 +515,12 @@ const copy = es
     opacity: 1;
   }
   [data-fx='blizzard'] circle {
+    fill: color-mix(in srgb, var(--frost) 30%, transparent);
+    stroke: var(--frost);
+    stroke-dasharray: 6 5;
+    stroke-width: 2;
+  }
+  [data-fx='storm'] circle {
     fill: color-mix(in srgb, var(--frost) 30%, transparent);
     stroke: var(--frost);
     stroke-dasharray: 6 5;
