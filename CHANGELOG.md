@@ -4,6 +4,38 @@
 
 Cambios de la web (**Web**), del contenido de la guía (**Guía**) y anuncios de Blizzard que afectan al Mago (**Juego**).
 
+## 2026-12-17
+
+### [Guía] Puesta al día: hotfixes hasta el 16 de diciembre, Farmeo AoE y Oro con el Mago
+
+Repaso de toda la guía con los hotfixes oficiales hasta el 16 de diciembre: escudos de rango bajo, Escalofrío del invierno, bandas más fáciles, consumibles más baratos y la fecha del reino Hardcore. Farmeo AoE separa subir de nivel y hacer oro, llega al nivel 60 con el tirón de La Masacre Norte y la Vega de Cristal, avisa de los tirones de cornisa y recoge el límite de entradas. Página nueva: Oro con el Mago.
+
+- **Datos afectados:** Escalofrío del invierno, Barrera de hielo, Concentración Arcana, Escudo de maná, Custodia de Fuego / Custodia de Escarcha, Escudo de maná, Custodia de Fuego / Custodia de Escarcha, Bandas de nivel 60, Reino Hardcore, Entradas a mazmorras, build:raid-arcane-fire, build:raid-arcane, build:raid-fire
+- **Fuentes:** [WoW: Forever Hotfixes (December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment), [WoW: Forever Additional Raid Adjustments - December 16](https://us.forums.blizzard.com/en/wow/t/2452302) (Blizzard Entertainment), [The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4](https://worldofwarcraft.blizzard.com/en-us/news/24319210) (Blizzard Entertainment), [WoW Forever Mage AoE Farming Guide](https://conquestcapped.com/guides/wow-forever/mage-aoe-farming/) (ConquestCapped), [An In-Depth Mage AoE Guide - WoW Forever](https://www.warcrafttavern.com/forever/guides/mage-aoe/) (Warcraft Tavern), [ForeverChanges — Hotfix, December 10, 2026](https://foreverchanges.pro/patch-notes) (ForeverChanges)
+
+## 2026-12-16
+
+### [Juego] Bandas más fáciles y Hardcore el 4 de febrero
+
+Del 15 al 16 de diciembre, Blizzard recorta la vida y el daño de casi todos los encuentros de Barrow Deeps y Hyjal Summit, y de sus enemigos normales; Onyxia también pierde vida. Admite que el coste en consumibles era demasiado alto. Los jefes de Shaper’s Terrace sueltan reales deslustrados. El reino Hardcore abre el 4 de febrero y ya está en el PTR 1.60.2.
+
+- ▲ Mejora: **Bandas de nivel 60**: Menos vida y daño en las bandas: menos consumibles por noche.
+- ◆ Igual: **Reino Hardcore**: Fecha de un reino nuevo; no cambia al Mago.
+
+- **Datos afectados:** Bandas de nivel 60, Reino Hardcore, WoW: Forever Additional Raid Adjustments - December 16, The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4
+- **Fuentes:** [WoW: Forever Hotfixes (December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment), [WoW: Forever Additional Raid Adjustments - December 16](https://us.forums.blizzard.com/en/wow/t/2452302) (Blizzard Entertainment), [The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4](https://worldofwarcraft.blizzard.com/en-us/news/24319210) (Blizzard Entertainment)
+
+## 2026-12-14
+
+### [Juego] Escalofrío del invierno y botín de banda
+
+Los rangos rápidos de Descarga de Escarcha aplican Escalofrío del invierno con menos probabilidad: cargarlo tarda lo mismo con cualquier rango. La mayoría del botín de Barrow Deeps, Hyjal Summit y la Guarida de Onyxia mejora, y las piezas del conjunto de banda suben de nivel de objeto.
+
+- ▼ Empeora: **Escalofrío del invierno**: Bajar de rango la Descarga de Escarcha ya no carga Escalofrío más rápido.
+
+- **Datos afectados:** Escalofrío del invierno, WoW: Forever Hotfixes (December 2026)
+- **Fuentes:** [WoW: Forever Hotfixes (December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment), [Manaflare Regalia — WoW Forever item set](https://www.wowhead.com/forever/item-set=2098/manaflare-regalia) (Wowhead)
+
 ## 2026-12-11
 
 ### [Guía] Revisión de fuentes: hotfixes del 6 de noviembre al 10 de diciembre
@@ -12,6 +44,26 @@ Repaso de los hotfixes oficiales de Blizzard desde el lanzamiento. Las fichas de
 
 - **Datos afectados:** Concentración Arcana, Explosión Arcana, Descarga de Pirofrío, Calentamiento, Dedos de Escarcha, Nova de Escarcha, Nova de Escarcha, race:undead, build:frost-leveling-deep, build:frost-dungeons-aoe, WoW: Forever Hotfixes (November–December 2026)
 - **Fuentes:** [WoW: Forever Hotfixes (November–December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
+### [Juego] Escudos de rango bajo más fuertes y elixires de 1 hora
+
+Los rangos bajos de Barrera de hielo, Escudo de maná, Custodia de Fuego y Custodia de Escarcha absorben más; los rangos máximos no cambian. Los elixires de estadísticas de 30 minutos pasan a durar 1 hora y los frascos, elixires y pociones de banda piden menos hierbas.
+
+- ▲ Mejora: **Barrera de hielo**: Rangos 1 y 2 +20 %, rango 3 +10 %.
+- ▲ Mejora: **Escudo de maná**: Rangos 1 a 4 +20 %, rango 5 +8 %.
+- ▲ Mejora: **Custodia de Fuego / Custodia de Escarcha**: Rangos 1 a 3 +30 %, rango 4 +15 %.
+
+- **Datos afectados:** Barrera de hielo, Escudo de maná, Custodia de Fuego / Custodia de Escarcha, Escudo de maná, Custodia de Fuego / Custodia de Escarcha
+- **Fuentes:** [WoW: Forever Hotfixes (December 2026)](https://us.forums.blizzard.com/en/wow/t/2403040) (Blizzard Entertainment)
+
+## 2026-12-10
+
+### [Juego] El conjunto de banda del Mago suma daño de hechizos
+
+Según los datos del juego que lee ForeverChanges, el bonus de 4 piezas de Manaflare Regalia suma +14 al daño de hechizos, además de +21 contra elementales. Blizzard no lo menciona en sus notas.
+
+- **Datos afectados:** ForeverChanges — Hotfix, December 10, 2026, Manaflare Regalia — WoW Forever item set
+- **Fuentes:** [ForeverChanges — Hotfix, December 10, 2026](https://foreverchanges.pro/patch-notes) (ForeverChanges), [Manaflare Regalia — WoW Forever item set](https://www.wowhead.com/forever/item-set=2098/manaflare-regalia) (Wowhead)
 
 ## 2026-12-08
 

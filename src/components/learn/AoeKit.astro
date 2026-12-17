@@ -1,60 +1,80 @@
 ---
 /**
- * What an AoE farmer casts, with a level slider: the spells you have not learned
- * yet go grey and a line says what you can do at that level. Levels come from
- * abilities.json, so they follow the toolkit.
+ * What an AoE farmer casts, with a level slider from 10 to 60: the spells you
+ * have not learned yet go grey and a line says what you can do at that level.
+ * Trainer levels come from abilities.json; the talents (Ice Block, Cold Snap,
+ * Ice Barrier) take the level at which the solo AoE build (frost-leveling)
+ * spends its first point on them, so both follow the data.
  */
 import GameIcon from './GameIcon.astro';
 import '../../styles/learn.css';
 import { getLocale } from '../../i18n/locale';
-import { abilities } from '../../lib/data';
+import { abilities, getBuild, getTalent } from '../../lib/data';
 import { localSpellName } from '../../lib/names';
 
 const locale = getLocale(Astro);
 const es = locale === 'es';
-const SPELLS = ['frost-nova', 'arcane-explosion', 'flamestrike', 'mana-shield', 'blink', 'blizzard', 'cone-of-cold', 'conjure-mana-gem'];
-const list = SPELLS.map((id) => abilities.find((a) => a.id === id)!);
-const WHEN = es
-  ? {
-      'frost-nova': 'Congela al grupo',
-      'arcane-explosion': 'Remata a tu alrededor',
-      flamestrike: 'Daño sobre los congelados',
-      'mana-shield': 'Aguanta los golpes',
-      blink: 'Sales si algo falla',
-      blizzard: 'Solo en la rotación de Ventisca',
-      'cone-of-cold': 'Los ralentiza al soltarse',
-      'conjure-mana-gem': 'Maná para el siguiente grupo',
-    }
-  : {
-      'frost-nova': 'Freezes the pack',
-      'arcane-explosion': 'Finishes them around you',
-      flamestrike: 'Damage on the frozen pack',
-      'mana-shield': 'Soaks the hits',
-      blink: 'Your way out if it goes wrong',
-      blizzard: 'Only in the Blizzard rotation',
-      'cone-of-cold': 'Slows them as they break free',
-      'conjure-mana-gem': 'Mana for the next pack',
-    };
+const SPELLS = ['frost-nova', 'arcane-explosion', 'flamestrike', 'mana-shield', 'blink', 'evocation', 'blizzard', 'cone-of-cold', 'conjure-mana-gem', 'mage-armor'];
+const TALENTS = ['ice-block', 'cold-snap', 'ice-barrier'];
+const build = getBuild('frost-leveling');
+/** The first talent point is spent at level 10. */
+const talentLevel = (id: string) => 10 + (build.order ?? []).indexOf(id);
+const list = [
+  ...SPELLS.map((id) => {
+    const ability = abilities.find((a) => a.id === id)!;
+    return { id, name: ability.name, level: ability.level ?? 1 };
+  }),
+  ...TALENTS.map((id) => ({ id, name: getTalent(id).name, level: talentLevel(id) })),
+].sort((a, b) => a.level - b.level);
+const WHEN: Record<string, { es: string; en: string }> = {
+  'frost-nova': { es: 'Congela al grupo', en: 'Freezes the pack' },
+  'arcane-explosion': { es: 'Remata a tu alrededor', en: 'Finishes them around you' },
+  flamestrike: { es: 'Daño sobre los congelados', en: 'Damage on the frozen pack' },
+  'mana-shield': { es: 'Aguanta los golpes', en: 'Soaks the hits' },
+  blink: { es: 'Sales si algo falla', en: 'Your way out if it goes wrong' },
+  evocation: { es: 'Maná a mitad de farmeo', en: 'Mana mid-session' },
+  blizzard: { es: 'Rotación de Ventisca y tirones grandes', en: 'Blizzard rotation and big pulls' },
+  'cone-of-cold': { es: 'Los ralentiza al soltarse', en: 'Slows them as they break free' },
+  'conjure-mana-gem': { es: 'Maná para el siguiente grupo', en: 'Mana for the next pack' },
+  'mage-armor': { es: 'Regeneras mientras lanzas', en: 'Regen while casting' },
+  'ice-block': { es: 'Junta al grupo y salva el tirón', en: 'Stacks the pack, saves the pull' },
+  'cold-snap': { es: 'Segunda Nova y segundo Bloqueo', en: 'Second Nova and second Ice Block' },
+  'ice-barrier': { es: 'El escudo más fuerte', en: 'Your strongest shield' },
+};
+const level = (id: string) => list.find((spell) => spell.id === id)!.level;
 const stages = es
   ? [
       { from: 10, text: 'Todavía no: tu primer hechizo de área llega al nivel 14. Sigue con misiones.' },
       { from: 14, text: 'Puedes empezar con Deflagración Arcana y grupos muy pequeños.' },
       { from: 16, text: 'Fogonazo se suma: ya puedes congelar y hacer daño de área sobre el grupo.' },
-      { from: 20, text: 'Escudo de maná y Traslación hacen la rotación corta mucho más segura.' },
+      { from: 20, text: 'Escudo de maná, Traslación y Evocación hacen la rotación corta mucho más segura.' },
       { from: 22, text: 'La rotación de Ventisca ya es viable, si tienes Ventisca mejorada 3/3.' },
       { from: 26, text: 'Con Cono de frío la rotación corta está completa.' },
-      { from: 28, text: 'Tienes la rotación completa y la gema de maná para encadenar grupos.' },
+      { from: level('ice-block'), text: 'Gema de maná y, con la build de área, Bloqueo de hielo: puedes juntar grupos más grandes y salvar los tirones que se tuercen.' },
+      { from: level('cold-snap'), text: 'Mordedura helada te da una segunda Nova o un segundo Bloqueo en el mismo tirón.' },
+      { from: 34, text: 'Armadura de mago: parte de tu regeneración sigue mientras lanzas.' },
+      { from: 40, text: 'Con montura atraes más rápido y gastas menos maná.' },
+      { from: level('ice-barrier'), text: 'Barrera de hielo: el escudo que más aguanta, y +15 % de daño de Escarcha mientras dura su bufo.' },
+      { from: 55, text: 'Los enemigos de nivel 55 a 58 de la Vega de Cristal ya son un farmeo de oro sin límite de entradas.' },
+      { from: 60, text: 'A nivel 60, el tirón de mazmorra: las hienas de La Masacre Norte, con Bloqueo de hielo y Ventisca.' },
     ]
   : [
       { from: 10, text: 'Not yet: your first area spell comes at level 14. Stick to questing.' },
       { from: 14, text: 'You can start with Arcane Explosion and very small packs.' },
       { from: 16, text: 'Flamestrike joins in: you can now freeze and deal area damage on the pack.' },
-      { from: 20, text: 'Mana Shield and Blink make the short rotation much safer.' },
+      { from: 20, text: 'Mana Shield, Blink and Evocation make the short rotation much safer.' },
       { from: 22, text: 'The Blizzard rotation becomes viable, if you have Improved Blizzard 3/3.' },
       { from: 26, text: 'With Cone of Cold the short rotation is complete.' },
-      { from: 28, text: 'You have the full rotation, plus the mana gem to chain packs.' },
+      { from: level('ice-block'), text: 'Mana gem and, with the AoE build, Ice Block: you can stack bigger packs and save pulls that go wrong.' },
+      { from: level('cold-snap'), text: 'Cold Snap gives you a second Nova or a second Ice Block in the same pull.' },
+      { from: 34, text: 'Mage Armor: part of your regeneration keeps going while you cast.' },
+      { from: 40, text: 'With a mount you pull faster and spend less mana.' },
+      { from: level('ice-barrier'), text: 'Ice Barrier: your strongest shield, and +15% Frost damage while its buff lasts.' },
+      { from: 55, text: 'The level 55 to 58 enemies of the Crystal Vale are now a gold farm with no entry limit.' },
+      { from: 60, text: 'At level 60, the dungeon pull: the Dire Maul North hyenas, with Ice Block and Blizzard.' },
     ];
-const initial = 26;
+stages.sort((a, b) => a.from - b.from);
+const initial = 30;
 const levelWord = es ? 'Nivel' : 'Level';
 ---
 
@@ -62,17 +82,17 @@ const levelWord = es ? 'Nivel' : 'Level';
   {/* `for` is needed: without it the label would name the <output>, its first labelable child. */}
   <label class="kit__level" for="aoe-kit-level">
     <span>{es ? 'Tu nivel' : 'Your level'}: <output data-level>{initial}</output></span>
-    <input id="aoe-kit-level" type="range" min="10" max="30" value={initial} />
+    <input id="aoe-kit-level" type="range" min="10" max="60" value={initial} />
   </label>
   <p class="kit__stage" data-stage aria-live="polite">{stages.findLast((s) => s.from <= initial)!.text}</p>
   <ul class="kit__spells">
     {
-      list.map((ability) => (
-        <li class="kit__spell" data-at={ability.level} data-on={String((ability.level ?? 0) <= initial)}>
-          <GameIcon spell={ability.name} size={48} />
-          <span class="kit__name">{localSpellName(ability.name, locale)}</span>
-          <span class="kit__when">{WHEN[ability.id as keyof typeof WHEN]}</span>
-          <span class="kit__at">{levelWord} {ability.level}</span>
+      list.map((spell) => (
+        <li class="kit__spell" data-at={spell.level} data-on={String(spell.level <= initial)}>
+          <GameIcon spell={spell.name} size={48} />
+          <span class="kit__name">{localSpellName(spell.name, locale)}</span>
+          <span class="kit__when">{WHEN[spell.id]![locale]}</span>
+          <span class="kit__at">{levelWord} {spell.level}</span>
         </li>
       ))
     }

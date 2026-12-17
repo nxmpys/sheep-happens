@@ -28,6 +28,7 @@ export const PAGE_IDS = [
   'leveling',
   'spells',
   'aoe-farming',
+  'gold',
   'level-60',
   'raid-prep',
   'gear',
@@ -95,6 +96,8 @@ export const ROUTES: Record<PageId, RouteDef> = {
   spells: { id: 'spells', slug: { es: 'hechizos', en: 'spells' }, parent: 'learn' },
   // AoE farming moved from Builds to Guides (26 Oct 2026) keeping its slug.
   'aoe-farming': { id: 'aoe-farming', slug: { es: 'farmeo-aoe', en: 'aoe-farming' }, parent: 'guides' },
+  // How a Mage makes gold at each level (17 Dec 2026): gold per hour by method, portals and conjured food, professions, a goal calculator.
+  gold: { id: 'gold', slug: { es: 'oro', en: 'gold' }, parent: 'guides' },
   // What to do once you reach the level cap (25 Nov 2026): gear before raids, gold, attunement, Legacy.
   'level-60': { id: 'level-60', slug: { es: 'nivel-maximo', en: 'max-level' }, parent: 'guides' },
   // Everything a Mage needs for the raids (7 Dec 2026): the three raid builds, their sets, enchants and consumables.
@@ -151,7 +154,7 @@ export const PRIMARY_NAV: readonly NavGroup[] = [
   {
     key: 'guides',
     page: 'guides',
-    items: ['level-60', 'raid-prep', 'aoe-farming', 'races', 'professions', 'legacy', 'gear', 'library', 'pvp'],
+    items: ['level-60', 'raid-prep', 'aoe-farming', 'gold', 'races', 'professions', 'legacy', 'gear', 'library', 'pvp'],
   },
   { key: 'builds', page: 'builds' },
   {

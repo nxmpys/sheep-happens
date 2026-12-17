@@ -1,5 +1,139 @@
 [
   {
+    "id": "2026-12-17-review",
+    "date": "2026-12-17",
+    "type": "guide",
+    "title": {
+      "es": "Puesta al día: hotfixes hasta el 16 de diciembre, Farmeo AoE y Oro con el Mago",
+      "en": "Update: hotfixes up to 16 December, AoE farming and Mage gold"
+    },
+    "body": {
+      "es": "Repaso de toda la guía con los hotfixes oficiales hasta el 16 de diciembre: escudos de rango bajo, Escalofrío del invierno, bandas más fáciles, consumibles más baratos y la fecha del reino Hardcore. Farmeo AoE separa subir de nivel y hacer oro, llega al nivel 60 con el tirón de La Masacre Norte y la Vega de Cristal, avisa de los tirones de cornisa y recoge el límite de entradas. Página nueva: Oro con el Mago.",
+      "en": "A review of the whole guide against Blizzard’s hotfixes up to 16 December: low-rank shields, Winter’s Chill, easier raids, cheaper consumables and the Hardcore ruleset date. AoE farming splits leveling from gold, reaches level 60 with the Dire Maul North pull and the Crystal Vale, warns about ledge pulls and covers the entry limit. New page: Mage gold."
+    },
+    "pages": [
+      "aoe-farming",
+      "gold",
+      "changes",
+      "raid-prep",
+      "level-60",
+      "home",
+      "pvp",
+      "legacy",
+      "professions",
+      "gear",
+      "talents-frost",
+      "leveling",
+      "builds"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-12",
+      "blizzard-raid-adjustments-2026-12-16",
+      "blizzard-hardcore-announcement",
+      "conquestcapped-mage-aoe-farming",
+      "warcrafttavern-forever-mage-aoe",
+      "foreverchanges-hotfix-2026-12-10"
+    ],
+    "refs": [
+      "change:winters-chill",
+      "change:ice-barrier",
+      "change:arcane-concentration",
+      "change:mana-shield",
+      "change:fire-frost-ward",
+      "ability:mana-shield",
+      "ability:fire-frost-ward",
+      "fact:raid-unlock",
+      "fact:hardcore",
+      "fact:dungeon-entries",
+      "build:raid-arcane-fire",
+      "build:raid-arcane",
+      "build:raid-fire"
+    ]
+  },
+  {
+    "id": "2026-12-16-raid-adjustments-hardcore",
+    "date": "2026-12-16",
+    "type": "game",
+    "title": {
+      "es": "Bandas más fáciles y Hardcore el 4 de febrero",
+      "en": "Easier raids and Hardcore on 4 February"
+    },
+    "body": {
+      "es": "Del 15 al 16 de diciembre, Blizzard recorta la vida y el daño de casi todos los encuentros de Barrow Deeps y Hyjal Summit, y de sus enemigos normales; Onyxia también pierde vida. Admite que el coste en consumibles era demasiado alto. Los jefes de Shaper’s Terrace sueltan reales deslustrados. El reino Hardcore abre el 4 de febrero y ya está en el PTR 1.60.2.",
+      "en": "On 15 and 16 December Blizzard cuts the health and damage of almost every Barrow Deeps and Hyjal Summit encounter and of their regular enemies; Onyxia loses health too. It admits the consumable cost was too high. Shaper’s Terrace bosses drop Tarnished Undermine Reals. The Hardcore ruleset opens on 4 February and is already on the 1.60.2 PTR."
+    },
+    "pages": [
+      "raid-prep",
+      "level-60",
+      "home"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-12",
+      "blizzard-raid-adjustments-2026-12-16",
+      "blizzard-hardcore-announcement"
+    ],
+    "refs": [
+      "fact:raid-unlock",
+      "fact:hardcore",
+      "source:blizzard-raid-adjustments-2026-12-16",
+      "source:blizzard-hardcore-announcement"
+    ],
+    "items": [
+      {
+        "ref": "fact:raid-unlock",
+        "impact": "buff",
+        "text": {
+          "es": "Menos vida y daño en las bandas: menos consumibles por noche.",
+          "en": "Less health and damage in the raids: fewer consumables per night."
+        }
+      },
+      {
+        "ref": "fact:hardcore",
+        "impact": "neutral",
+        "text": {
+          "es": "Fecha de un reino nuevo; no cambia al Mago.",
+          "en": "Date of a new ruleset; the Mage does not change."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-winters-chill-raid-loot",
+    "date": "2026-12-14",
+    "type": "game",
+    "title": {
+      "es": "Escalofrío del invierno y botín de banda",
+      "en": "Winter’s Chill and raid loot"
+    },
+    "body": {
+      "es": "Los rangos rápidos de Descarga de Escarcha aplican Escalofrío del invierno con menos probabilidad: cargarlo tarda lo mismo con cualquier rango. La mayoría del botín de Barrow Deeps, Hyjal Summit y la Guarida de Onyxia mejora, y las piezas del conjunto de banda suben de nivel de objeto.",
+      "en": "Faster Frostbolt ranks apply Winter’s Chill less often: stacking it takes as long with any rank. Most loot from Barrow Deeps, Hyjal Summit and Onyxia’s Lair improves, and the raid set pieces go up in item level."
+    },
+    "pages": [
+      "talents-frost",
+      "changes",
+      "raid-prep"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-12",
+      "wowhead-forever-manaflare"
+    ],
+    "refs": [
+      "change:winters-chill",
+      "source:blizzard-hotfixes-2026-12"
+    ],
+    "items": [
+      {
+        "ref": "change:winters-chill",
+        "impact": "nerf",
+        "text": {
+          "es": "Bajar de rango la Descarga de Escarcha ya no carga Escalofrío más rápido.",
+          "en": "Downranking Frostbolt no longer stacks Winter’s Chill faster."
+        }
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-sources-review",
     "date": "2026-12-11",
     "type": "guide",
@@ -34,6 +168,85 @@
       "build:frost-leveling-deep",
       "build:frost-dungeons-aoe",
       "source:blizzard-hotfixes-2026-11"
+    ]
+  },
+  {
+    "id": "2026-12-11-low-rank-shields",
+    "date": "2026-12-11",
+    "type": "game",
+    "title": {
+      "es": "Escudos de rango bajo más fuertes y elixires de 1 hora",
+      "en": "Stronger low-rank shields and 1-hour elixirs"
+    },
+    "body": {
+      "es": "Los rangos bajos de Barrera de hielo, Escudo de maná, Custodia de Fuego y Custodia de Escarcha absorben más; los rangos máximos no cambian. Los elixires de estadísticas de 30 minutos pasan a durar 1 hora y los frascos, elixires y pociones de banda piden menos hierbas.",
+      "en": "The lower ranks of Ice Barrier, Mana Shield, Fire Ward and Frost Ward absorb more; the top ranks do not change. 30-minute stat elixirs now last 1 hour, and raid flasks, elixirs and potions need fewer herbs."
+    },
+    "pages": [
+      "aoe-farming",
+      "raid-prep",
+      "changes",
+      "leveling"
+    ],
+    "sources": [
+      "blizzard-hotfixes-2026-12"
+    ],
+    "refs": [
+      "change:ice-barrier",
+      "change:mana-shield",
+      "change:fire-frost-ward",
+      "ability:mana-shield",
+      "ability:fire-frost-ward"
+    ],
+    "items": [
+      {
+        "ref": "change:ice-barrier",
+        "impact": "buff",
+        "text": {
+          "es": "Rangos 1 y 2 +20 %, rango 3 +10 %.",
+          "en": "Ranks 1 and 2 +20%, rank 3 +10%."
+        }
+      },
+      {
+        "ref": "change:mana-shield",
+        "impact": "buff",
+        "text": {
+          "es": "Rangos 1 a 4 +20 %, rango 5 +8 %.",
+          "en": "Ranks 1 to 4 +20%, rank 5 +8%."
+        }
+      },
+      {
+        "ref": "change:fire-frost-ward",
+        "impact": "buff",
+        "text": {
+          "es": "Rangos 1 a 3 +30 %, rango 4 +15 %.",
+          "en": "Ranks 1 to 3 +30%, rank 4 +15%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-manaflare-set",
+    "date": "2026-12-10",
+    "type": "game",
+    "title": {
+      "es": "El conjunto de banda del Mago suma daño de hechizos",
+      "en": "The Mage raid set adds spell damage"
+    },
+    "body": {
+      "es": "Según los datos del juego que lee ForeverChanges, el bonus de 4 piezas de Manaflare Regalia suma +14 al daño de hechizos, además de +21 contra elementales. Blizzard no lo menciona en sus notas.",
+      "en": "According to the game data ForeverChanges reads, the Manaflare Regalia 4-piece bonus adds +14 spell damage on top of +21 against Elementals. Blizzard’s notes do not mention it."
+    },
+    "pages": [
+      "raid-prep"
+    ],
+    "sources": [
+      "foreverchanges-hotfix-2026-12-10",
+      "wowhead-forever-manaflare"
+    ],
+    "refs": [
+      "source:foreverchanges-hotfix-2026-12-10",
+      "source:wowhead-forever-manaflare"
     ]
   },
   {

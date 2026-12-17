@@ -39,14 +39,48 @@
       "en": "Level 60 raids"
     },
     "value": {
-      "es": "Las bandas Profundidades de Barrow (Barrow Deeps), Cumbre Hyjal (Hyjal Summit) y la Guarida de Onyxia se abren el 9 de diciembre. Para entrar en la de Onyxia hace falta el Amuleto de Dracofuego (Drakefire Amulet).",
-      "en": "Barrow Deeps, Hyjal Summit and Onyxia's Lair unlock on 9 December. Entering Onyxia's Lair requires the Drakefire Amulet."
+      "es": "Abrieron el 9 de diciembre: Profundidades de Barrow (Barrow Deeps), Cumbre Hyjal (Hyjal Summit) y la Guarida de Onyxia. Para entrar en la de Onyxia hace falta el Amuleto Pirodraco (Drakefire Amulet). Del 10 al 16 de diciembre, Blizzard bajó la vida y el daño de casi todos los encuentros y mejoró el botín.",
+      "en": "They opened on 9 December: Barrow Deeps, Hyjal Summit and Onyxia’s Lair. Entering Onyxia’s Lair requires the Drakefire Amulet. From 10 to 16 December Blizzard cut the health and damage of almost every encounter and improved the loot."
     },
     "status": "verified",
     "sources": [
-      "blizzard-raid-overview"
+      "blizzard-raid-overview",
+      "blizzard-hotfixes-2026-12",
+      "blizzard-raid-adjustments-2026-12-16"
     ],
-    "updated": "2026-10-21"
+    "updated": "2026-12-17"
+  },
+  {
+    "id": "hardcore",
+    "label": {
+      "es": "Reino Hardcore",
+      "en": "Hardcore ruleset"
+    },
+    "value": {
+      "es": "Abre el 4 de febrero de 2027 a las 15:00 PST (00:00 del 5 en la España peninsular): una sola vida, modo Self-Found opcional y su propio Legado. Ya se puede probar en el PTR.",
+      "en": "Opens on 4 February 2027 at 3:00 PM PST: one life, optional Self-Found mode and a Legacy of its own. It can already be tried on the PTR."
+    },
+    "status": "verified",
+    "sources": [
+      "blizzard-hardcore-announcement"
+    ],
+    "updated": "2026-12-17"
+  },
+  {
+    "id": "dungeon-entries",
+    "label": {
+      "es": "Entradas a mazmorras",
+      "en": "Dungeon entries"
+    },
+    "value": {
+      "es": "Desde el 20 de noviembre, puedes reiniciar y entrar en cada mazmorra como mucho 5 veces por hora (eran 10).",
+      "en": "Since 20 November you can reset and enter each dungeon at most 5 times per hour (was 10)."
+    },
+    "status": "verified",
+    "sources": [
+      "blizzard-hotfixes-2026-11"
+    ],
+    "updated": "2026-12-17"
   },
   {
     "id": "level-cap",

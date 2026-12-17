@@ -1,0 +1,213 @@
+---
+/**
+ * How long until a gold goal: the gold you have, a goal (with presets for the
+ * big costs) and a farm, whose gold per hour comes as the range its source
+ * gives, or your own figure. Logic: src/lib/gold.ts. Rendered at build time
+ * for the first preset and farm, so the answer reads without JavaScript.
+ */
+import SourceRefs from './SourceRefs.astro';
+import StatusBadge from './StatusBadge.astro';
+import { getLocale } from '../../i18n/locale';
+import { formatHours, goldPlan } from '../../lib/gold';
+
+const locale = getLocale(Astro);
+const es = locale === 'es';
+/** Gold per hour as each source gives it (ConquestCapped: late November Auction House prices, guides updated 7 and 16 December 2026). */
+const methods = [
+  { id: 'mastiffs', min: 35, max: 50, label: es ? 'Hienas de La Masacre Norte, con Desollar' : 'Dire Maul North hyenas, with Skinning' },
+  { id: 'vale', min: 25, max: 35, label: es ? 'La Vega de Cristal, Silithus' : 'The Crystal Vale, Silithus' },
+  { id: 'group', min: 24, max: 24, label: es ? 'Mazmorras de nivel 60 en grupo' : 'Level 60 dungeons in a group' },
+  { id: 'custom', min: 0, max: 0, label: es ? 'Mi propia cifra' : 'My own figure' },
+];
+const goals = [
+  { id: 'riding', gold: 1000, label: es ? 'Equitación de oficial (1000)' : 'Journeyman Riding (1000)' },
+  { id: 'riding-honored', gold: 900, label: es ? 'Equitación de oficial con Honorable (900)' : 'Journeyman Riding at Honored (900)' },
+  { id: 'custom', gold: 0, label: es ? 'Otra cantidad' : 'Another amount' },
+];
+const text = {
+  have: es ? 'Oro que tienes' : 'Gold you have',
+  goal: es ? 'Objetivo' : 'Goal',
+  amount: es ? 'Cantidad' : 'Amount',
+  method: es ? 'Cómo lo farmeas' : 'How you farm it',
+  rate: es ? 'Tu oro por hora' : 'Your gold per hour',
+  missing: es ? 'Te falta' : 'Still missing',
+  time: es ? 'Tiempo' : 'Time',
+  gold: es ? 'de oro' : 'gold',
+  to: es ? 'a' : 'to',
+  none: es ? 'Pon cuánto oro sacas por hora.' : 'Enter how much gold you make per hour.',
+  done: es ? 'Ya lo tienes.' : 'You already have it.',
+};
+const first = goldPlan(0, goals[0]!.gold, methods[0]!)!;
+const range = (fastest: number, slowest: number) => (fastest === slowest ? formatHours(fastest) : `${formatHours(fastest)} ${text.to} ${formatHours(slowest)}`);
+---
+
+<gold-calculator data-methods={JSON.stringify(methods)} data-strings={JSON.stringify(text)} data-pagefind-ignore>
+  <form class="calc" onsubmit="return false">
+    <div class="calc__inputs">
+      <label class="field">
+        <span class="field__label">{text.have}</span>
+        <input type="number" name="have" min="0" step="1" value="0" inputmode="numeric" />
+      </label>
+      <label class="field">
+        <span class="field__label">{text.goal}</span>
+        <select name="goal">
+          {goals.map((goal) => <option value={goal.gold}>{goal.label}</option>)}
+        </select>
+      </label>
+      <label class="field" data-amount hidden>
+        <span class="field__label">{text.amount}</span>
+        <input type="number" name="amount" min="0" step="1" value="500" inputmode="numeric" />
+      </label>
+      <label class="field">
+        <span class="field__label">{text.method}</span>
+        <select name="method">
+          {methods.map((method) => <option value={method.id}>{method.label}{method.max > 0 && ` · ${method.min === method.max ? method.min : `${method.min}-${method.max}`}/h`}</option>)}
+        </select>
+      </label>
+      <label class="field" data-rate hidden>
+        <span class="field__label">{text.rate}</span>
+        <input type="number" name="rate" min="1" step="1" value="30" inputmode="numeric" />
+      </label>
+    </div>
+
+    <div class="calc__result" aria-live="polite">
+      <p class="result__main">
+        <span class="result__label">{text.time}</span>
+        <strong data-time>{range(first.fastest, first.slowest)}</strong>
+      </p>
+      <p class="result__line">
+        {text.missing}: <strong data-missing>{first.missing} {text.gold}</strong>
+      </p>
+    </div>
+  </form>
+  <p class="calc__sources">
+    <StatusBadge status="reported" />
+    <SourceRefs ids={['conquestcapped-mage-aoe-farming', 'conquestcapped-solo-dungeon-farming']} />
+  </p>
+</gold-calculator>
+
+<script>
+  import { formatHours, goldPlan } from '../../lib/gold';
+
+  class GoldCalculator extends HTMLElement {
+    connectedCallback() {
+      const form = this.querySelector('form')!;
+      const methods = JSON.parse(this.dataset.methods ?? '[]') as { id: string; min: number; max: number }[];
+      const text = JSON.parse(this.dataset.strings ?? '{}') as Record<string, string>;
+      const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
+      const amount = this.querySelector<HTMLElement>('[data-amount]')!;
+      const rateField = this.querySelector<HTMLElement>('[data-rate]')!;
+      const update = () => {
+        const goalValue = Number(field('goal').value);
+        amount.hidden = goalValue !== 0;
+        const target = goalValue === 0 ? Number(field('amount').value) : goalValue;
+        const method = methods.find((m) => m.id === field('method').value) ?? methods[0]!;
+        rateField.hidden = method.id !== 'custom';
+        const rate = method.id === 'custom' ? { min: Number(field('rate').value), max: Number(field('rate').value) } : method;
+        const plan = goldPlan(Number(field('have').value), target, rate);
+        const time = this.querySelector('[data-time]')!;
+        const missing = this.querySelector('[data-missing]')!;
+        if (!plan) {
+          time.textContent = text['none'] ?? '';
+          missing.textContent = '—';
+          return;
+        }
+        missing.textContent = `${plan.missing} ${text['gold']}`;
+        if (plan.missing === 0) time.textContent = text['done'] ?? '';
+        else if (plan.fastest === plan.slowest) time.textContent = formatHours(plan.fastest);
+        else time.textContent = `${formatHours(plan.fastest)} ${text['to']} ${formatHours(plan.slowest)}`;
+      };
+      form.addEventListener('input', update);
+      form.addEventListener('change', update);
+      update();
+    }
+  }
+
+  customElements.define('gold-calculator', GoldCalculator);
+</script>
+
+<style>
+  gold-calculator {
+    display: block;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface-1);
+    padding: var(--space-5);
+  }
+  .calc {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: var(--space-5);
+    align-items: start;
+  }
+  .calc__inputs {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .field {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0;
+    min-width: 0;
+  }
+  .field[hidden] {
+    display: none;
+  }
+  .field__label {
+    font-weight: 600;
+    font-size: var(--step--1);
+    color: var(--text-muted);
+  }
+  select,
+  input[type='number'] {
+    min-height: 44px;
+    width: 100%;
+    max-width: 22rem;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--surface-2);
+    color: var(--text);
+    font: inherit;
+  }
+  .calc__result {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-4);
+    border-radius: var(--radius);
+    background: var(--surface-2);
+  }
+  .result__main {
+    display: grid;
+    gap: var(--space-1);
+    margin: 0;
+  }
+  .result__label {
+    font-size: var(--step--1);
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+  .result__main strong {
+    font-family: var(--font-display);
+    font-size: var(--step-2);
+    color: var(--accent);
+    line-height: 1.2;
+  }
+  .result__line {
+    margin: 0;
+    font-size: var(--step--1);
+  }
+  .calc__sources {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    margin: var(--space-4) 0 0;
+    font-size: var(--step--1);
+  }
+  @media (max-width: 40rem) {
+    .calc {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

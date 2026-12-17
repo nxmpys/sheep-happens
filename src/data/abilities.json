@@ -286,7 +286,8 @@
     "role": "defense",
     "level": 20,
     "changeIds": [
-      "arcane-shielding"
+      "arcane-shielding",
+      "mana-shield"
     ],
     "spell": 1463,
     "summary": {
@@ -297,7 +298,8 @@
     "sources": [
       "wiki-mage-abilities-classic",
       "blizzard-deep-dive-mage-es"
-    ]
+    ],
+    "updated": "2026-12-17"
   },
   {
     "id": "frost-armor",
@@ -329,7 +331,11 @@
     "status": "classic",
     "sources": [
       "wiki-mage-abilities-classic"
-    ]
+    ],
+    "changeIds": [
+      "fire-frost-ward"
+    ],
+    "updated": "2026-12-17"
   },
   {
     "id": "evocation",
